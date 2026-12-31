@@ -8,7 +8,9 @@
     "media": "node cong-cu/nen-media.mjs",
     "build": "node cong-cu/xay.mjs",
     "xem": "node thu/may-chu.mjs 4327",
-    "test": "node --test kiem-thu/noi-dung.test.mjs"
+    "test": "node --test kiem-thu/noi-dung.test.mjs kiem-thu/cloudflare.test.mjs",
+    "cf:xem": "wrangler dev",
+    "cf:len": "node cong-cu/truoc-khi-dua-len.mjs && npm run build && npm test && wrangler deploy"
   },
   "dependencies": {
     "gsap": "3.15.1",
@@ -17,6 +19,7 @@
   },
   "devDependencies": {
     "sharp": "0.35.6",
-    "vite": "8.4.5"
+    "vite": "8.4.5",
+    "wrangler": "4.177.0"
   }
 }

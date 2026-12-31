@@ -1,5 +1,5 @@
 // ĐÓNG GÓI: Vite dựng JS/CSS, rồi ghi HTML từng trang vào dist/. node cong-cu/xay.mjs
-import fs from 'node:fs/promises'; import { existsSync, readFileSync } from 'node:fs'; import { build } from 'vite'; import { createHash } from 'node:crypto'; import sharp from 'sharp'
+import fs from 'node:fs/promises'; import { existsSync, readFileSync } from 'node:fs'; import { build } from 'vite'; import { createHash } from 'node:crypto'; import sharp from 'sharp'; import { tieuDe } from './tieu-de-cloudflare.mjs'
 // RA: thư mục kết quả. Máy này để ngoài vùng Google Drive đồng bộ cho nhanh: RA=D:/_tre-lang-tam/dist
 const t0 = Date.now(), RA = process.env.RA || 'dist'
 for (const d of ['assets', 'bai']) await fs.rm(`${RA}/${d}`, { recursive: true, force: true })
@@ -27,5 +27,8 @@ for (const f of await fs.readdir(RA + '/anh')) if (!dung.has(f)) await fs.rm(`${
 await Promise.all([...dung].map(f => existsSync(`${RA}/anh/${f}`) || fs.copyFile('cong/anh/' + f, `${RA}/anh/${f}`)))
 for (const d of ['giong']) if (existsSync('cong/' + d)) await fs.cp('cong/' + d, RA + '/' + d, { recursive: true, filter: f => !f.endsWith('desktop.ini') })
 for (const f of ['favicon.ico', 'icon-180.png', 'icon-192.png']) await fs.copyFile('src/media/bieu-tuong/' + f, `${RA}/${f}`); // Bản đã dựng đưa thẳng lên Vercel nên không cần dựng lại
-await fs.writeFile(RA + '/vercel.json', JSON.stringify({ ...JSON.parse(readFileSync('vercel.json', 'utf8')), buildCommand: null, installCommand: null, outputDirectory: '.' }, null, 1)); await fs.writeFile(RA + '/robots.txt', 'User-agent: *\nAllow: /\n')
+await fs.writeFile(RA + '/vercel.json', JSON.stringify({ ...JSON.parse(readFileSync('vercel.json', 'utf8')), buildCommand: null, installCommand: null, outputDirectory: '.' }, null, 1)); 
+// Cloudflare: tiêu đề bảo mật, và các tệp không đưa lên
+await fs.writeFile(RA + '/_headers', tieuDe(JSON.parse(readFileSync('vercel.json', 'utf8')))); await fs.writeFile(RA + '/.assetsignore', 'vercel.json\ndesktop.ini\n.vercel\n')
+await fs.writeFile(RA + '/robots.txt', 'User-agent: *\nAllow: /\n')
 console.log(ghi.length, 'trang,', (n / 1e6).toFixed(2) + 'MB HTML,', dung.size, 'tệp ảnh,', ((Date.now() - t0) / 1000).toFixed(1) + 's')

@@ -23,6 +23,8 @@ npm run xem
 
 **Vercel:** nối kho này với dự án Vercel. Lệnh dựng và thư mục kết quả đã khai báo trong `vercel.json`. Đặt biến môi trường `GOC_WEB`.
 
+**Cloudflare Workers:** xem `trien-khai/cloudflare/README.md` (nhánh `cloudflare`, dùng wrangler).
+
 **Máy chủ riêng:** chép `dist/` lên máy chủ và dùng `trien-khai/nginx.conf`. Tệp này có sẵn địa chỉ không đuôi `.html`, bộ nhớ đệm và các tiêu đề bảo mật.
 
 ## Trước khi phát hành chính thức

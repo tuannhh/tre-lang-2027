@@ -94,3 +94,8 @@
 ### 11. Một lề chung cho logo và tiêu đề (31/12/2026)
 **Yêu cầu:** logo trên thanh đầu trang và các tiêu đề lớn còn sát mép, dịch sang phải nữa.
 **Đã làm:** thêm biến `--le`, dùng cho thanh đầu trang, mục lục, các phần trang bìa, đầu bài, chân trang. Tiêu đề lớn nhỏ lại một chút để không chạm hình hạt bên phải.
+
+### 12. Nhánh `cloudflare`: chạy trên Cloudflare Workers (31/12/2026)
+**Yêu cầu:** tạo nhánh cloudflare, chuyển sang chạy trên Cloudflare serverless bằng wrangler.
+**Đã làm:** `wrangler.jsonc`, Worker cho giọng đọc (Range), `_headers` sinh từ `vercel.json`, kiểm thử riêng. Mã trang không đổi, nên nhánh này chỉ thêm tệp và gộp từ `main` sang được dễ dàng.
+**Why Worker chỉ lo `/giong/` và `/assets/`:** trang và ảnh trả thẳng từ kho tệp tĩnh thì nhanh hơn và không tính lượt gọi. Tài liệu Cloudflare không nói rõ kho tệp tĩnh có hỗ trợ Range, mà Safari cần Range để phát âm thanh.

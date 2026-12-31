@@ -1,0 +1,16 @@
+{
+  // Trang Tre Làng chạy trên Cloudflare Workers. Hướng dẫn: trien-khai/cloudflare/README.md
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tre-lang-2027",
+  "main": "trien-khai/cloudflare/worker.js",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash", // /bai/ten-bai, không có đuôi .html
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/giong/*", "/assets/*"] // chỉ giọng đọc và mã JS, CSS đi qua Worker; trang và ảnh trả thẳng, không tính lượt gọi
+  },
+  "observability": { "enabled": true }
+}

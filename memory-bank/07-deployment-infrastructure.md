@@ -3,6 +3,7 @@
 | Môi trường | Trạng thái | Ghi chú |
 |---|---|---|
 | Vercel (demo) | Đang chạy từ 31/12/2026 | https://tre-lang-2027.vercel.app |
+| Cloudflare Workers | Đã chạy thử trên máy bằng wrangler, chưa đưa lên | Nhánh `cloudflare`, `trien-khai/cloudflare/README.md` |
 
 ## Biến môi trường lúc dựng
 

@@ -6,7 +6,7 @@ Không áp dụng: mọi trang công khai, không có đăng nhập, không có 
 
 ## Biện pháp đang dùng
 
-- Chính sách nội dung (CSP) trong `vercel.json`: chỉ chạy mã của chính trang và của Zalo.
+- Chính sách nội dung (CSP) trong `vercel.json`: chỉ chạy mã của chính trang và của Zalo. Bản Cloudflare dùng `_headers`, sinh ra từ chính tệp này lúc dựng.
 - `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`.
 - Mọi chữ đưa vào HTML đi qua `esc()` hoặc `kd()`.
 

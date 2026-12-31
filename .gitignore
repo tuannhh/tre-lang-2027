@@ -12,3 +12,6 @@ nguon/ban-in/ban-goc.pdf
 # Kết quả dò ảnh tạm trên máy làm việc
 nguon/khop.json
 giong/loi/
+# Dữ liệu tạm và khoá của wrangler
+.wrangler/
+.dev.vars*
