@@ -1,17 +1,17 @@
-import { D, MUC, GIONG, anh, icon, kd, kt, esc, tieuDe, phut, lienKet, chuAI, duong } from './chu.js'
+import { khungAnh, D, MUC, GIONG, anh, icon, kd, kt, esc, tieuDe, phut, lienKet, chuAI, duong } from './chu.js'
 import { quangCao } from './khoi.js'
 import { nutChia, GOC } from './khung.js'
 import { nutNghe } from './trang-bai.js'
 const bai = id => D.bai.find(b => b.id === id), qc = id => quangCao(D.qc.find(q => q.id === id))
 const tg = b => GIONG[b.id] ? `<time>${icon('nghe')}${phut(GIONG[b.id].s)}</time>` : ''
-const theBai = (b, { lop = '', co = 'nua', mota = false } = {}) => `<a class="tb ${lop}" href="${lienKet(b)}" style="--mau:${b.mau}"><span class="tb-anh">${anh(b.anh, '', { co })}</span><span class="tb-chu"><b>${kt(b.ten)}</b>${mota ? `<span class="tb-mota">${kd(mota)}</span>` : ''}<span class="tb-duoi">${b.nguoi || b.tg ? `<i>${kd(b.nguoi ? b.nguoi[0] : b.tg)}</i>` : ''}${tg(b)}</span></span></a>`
+const theBai = (b, { lop = '', co = 'nua', mota = false } = {}) => `<a class="tb ${lop}" href="${lienKet(b)}" style="--mau:${b.mau}"><span class="tb-anh"${khungAnh(b.anh)}>${anh(b.anh, '', { co })}</span><span class="tb-chu"><b>${kt(b.ten)}</b>${mota ? `<span class="tb-mota">${kd(mota)}</span>` : ''}<span class="tb-duoi">${b.nguoi || b.tg ? `<i>${kd(b.nguoi ? b.nguoi[0] : b.tg)}</i>` : ''}${tg(b)}</span></span></a>`
 // mỗi chuyên mục có một dáng tre 3D riêng (xem src/gl/dang-tre.js)
 const DANG = { 'dinh-huong': 2, 'dau-an': 3, 'tieng-vong': 4, 'ky-su': 5, 'van-hoa': 6 }
 const dauMuc = m => `<header class="mm" id="muc-${m.id}" data-dang="${DANG[m.id]}"><div class="mm-dinh"><div class="mm-chu"><span class="mm-so">${MUC[m.id].so}</span><h2>${kd(m.ten)}</h2><p>${kd(m.mo)}</p></div></div></header>`
-// Phần kết: thông điệp 2027 (như trang Dấu ấn MISA), mascot và nhân viên mặc áo phông vàng. Thứ tự từ ngoài vào giữa; s = hàng sau.
-const DOI = [['ao-cthdqt', 's'], ['nv-nam2', 's'], ['ao-nhansu', 's'], ['nv-nu1', 's'], ['ao-it', 's'], ['nv-nu2', 's'], ['ao-sanxuat', 's'], ['ao-avachat'], ['nv-nam1'], ['ao-banhang'], ['ao-ceo'], ['ao-ketoan'], ['ao-dieuhanh'], ['nv-nam3'], ['ao-cskh']]
-const ket = () => `<section class="ket" id="ket" data-dang="7"><div class="ket-chu"><h2><span class="k1">Bước vào năm 2027,</span><span class="k2">mục tiêu mới,</span><span class="k2">hành động mới</span></h2><ul><li>Tận tâm phụng sự</li><li>Làm chủ AI</li><li>Phát triển bền vững</li></ul><p class="ket-duoi">Tiếp nối niềm tự hào và viết tiếp những dấu ấn mới!</p><div class="ket-chia"><span>Gửi Tre Làng đến bạn bè, đồng nghiệp</span>${nutChia(GOC + '/')}</div></div>
-<div class="ket-doi" role="img" aria-label="Mascot và nhân viên MISA mặc áo phông vàng chào năm mới 2027">${['s', undefined].map(h => `<div class="hang ${h ? 'sau' : 'truoc'}">${DOI.filter(d => d[1] === h).map(([f], i) => `<span style="--k:${i}" class="${f}">${anh(f, '', { co: '(min-width:900px) 210px, 26vw' })}</span>`).join('')}</div>`).join('')}<span class="bay">${anh('ao-ava', '', { co: '(min-width:900px) 200px, 30vw' })}</span></div></section>`
+// Phần kết: ba thông điệp hành động 2027 là chủ thể. Cuộn tới đâu, từng thông điệp phóng lớn giữa màn hình rồi cùng hội tụ (xem ket() trong main.js).
+const BA = [[['Tận tâm', 'l'], ['phụng sự', 'n']], [['Làm chủ', 'l'], ['AI', 'ai']], [['Phát triển', 'n'], ['bền vững', 'l']]]
+const phuBa = i => D.bai.find(x => x.id === 'tan-tam-phung-su-lam-chu-ai-phat-trien-ben-vung').noi.filter(x => x.k === 'h')[i].b
+const ket = () => `<section class="ket" id="ket" data-dang="7"><div class="ket-dinh"><i class="ket-tia" aria-hidden="true"></i><div class="ket-chu"><p class="ket-mo"><span>Bước vào năm 2027,</span> <span>mục tiêu mới, hành động mới</span></p><h2>${BA.map((d, i) => `<span class="kb"><span class="kb-lon">${d.map(([t, k]) => k === 'ai' ? chuAI() : `<span class="kb-${k}">${t}</span>`).join(' ')}</span><span class="kb-phu">${kd(phuBa(i))}</span></span>`).join(' ')}</h2><div class="ket-chia"><span>Gửi Tre Làng đến bạn bè, đồng nghiệp</span>${nutChia(GOC + '/')}</div></div><div class="ket-nhom">${anh('doi-ket', 'Nhân viên MISA và các nhân sự số trong áo phông vàng, cùng nhìn về phía trước', { co: '(min-width:900px) 46vw, 100vw' })}</div></div></section>`
 export function dungBia() {
   const B = Object.fromEntries(D.muc.map(m => [m.id, D.bai.filter(b => b.muc === m.id)])), M = D.muc
   const tin = bai('dau-an-misa-15-tin-noi-bat'), lua = bai('dieu-gi-giu-ngon-lua-tan-tam-phung-su'), vh = B['van-hoa'][0], ht = bai('mot-thap-ky-hun-duc-ban-linh-ho-tuong-misa'), dc = bai('misa-dat-chuan-van-hoa-kinh-doanh-viet-nam')
@@ -29,10 +29,11 @@ ${qc('ava-ban-hang')}
 <section class="muc muc-dau-an">${dauMuc(M[1])}<div class="da"><div class="da-luoi">${B['dau-an'].filter(b => b !== tin).map((b, i) => theBai(b, { lop: 'da' + i, co: i ? 'ba' : 'rong' })).join('')}</div><div class="da-tin"><div class="da-tindau"><h3>15 tin nổi bật</h3><div><button class="tron" data-truot="-1" aria-label="Tin trước">${icon('trai')}</button><button class="tron" data-truot="1" aria-label="Tin sau">${icon('phai')}</button></div></div><ol class="truot" tabindex="0" aria-label="15 tin nổi bật">${tin.noi.map((x, i) => `<li><a href="${lienKet(tin)}#tin-${i + 1}">${anh(x.f, '', { co: 'tin' })}<i>${String(i + 1).padStart(2, '0')}</i><b>${kt(x.t)}</b></a></li>`).join('')}</ol></div></div></section>
 ${qc('oneai')}
 <section class="muc muc-tieng-vong">${dauMuc(M[2])}<div class="tv">${B['tieng-vong'].map((b, i) => theBai(b, { lop: 'tv' + i, co: i < 2 ? 'nua' : 'ba', mota: i < 2 ? b.noi[0].t : false })).join('')}</div></section>
-<div class="qc-doi">${qc('amis')}${qc('ihos')}</div>
+${qc('ihos')}
 <section class="muc muc-ky-su">${dauMuc(M[3])}<div class="ks">${theBai(dc, { lop: 'ks0' })}<a class="ks-lua" href="${lienKet(lua)}"><span class="ks-vong">${lua.noi.filter(x => x.k === 'nguoi').map((x, i) => `<span style="--k:${i}">${anh(x.f + '-tach', x.ten, { co: '170px' })}</span>`).join('')}</span><span class="ks-chu"><b>${kt(lua.ten)}</b><span>${kd(lua.noi[0].t)}</span><span class="tb-duoi"><i>${kd(lua.tg)}</i>${tg(lua)}</span></span></a>${theBai(ht, { lop: 'ks2', co: 'toan' })}</div></section>
-${qc('igov-edu')}
+${qc('amis')}
 <section class="muc muc-van-hoa">${dauMuc(M[4])}<div class="vh"><div class="vh-dai" aria-hidden="true">${[0, 1].map(h => `<div class="vh-hang h${h}">${[0, 1].map(() => Array.from({ length: 7 }, (_, i) => anh(`the-thao-${String(i + 1 + h * 7).padStart(2, '0')}`, '', { co: '360px' })).join('')).join('')}</div>`).join('')}</div>${theBai(vh, { lop: 'vh0', co: 'toan', mota: vh.noi[0].t })}</div></section>
-<section class="hst" data-qc style="--h:#5cc0ff"><div class="qc-canh">${anh('qc-canh-hst', 'Hệ sinh thái kết nối: ngân hàng, thuế, bảo hiểm, VNeID, thương mại điện tử, kế toán', { co: '(min-width:900px) 100vw, 160vw' })}<i class="qc-quet"></i></div><div class="hst-chu"><h2><span>Hệ sinh thái</span> Kết nối toàn diện</h2><p>${kd(D.qc[5].dong)}</p><div class="qc-nut"><a class="nut" href="${D.qc[5].url}" target="_blank" rel="noopener">Đến trang MISA ${icon('ngoai')}</a></div></div></section>
+${qc('igov-edu')}
+<section class="hst" data-qc style="--h:#5cc0ff"><div class="qc-canh">${anh('qb-hst', 'Hệ sinh thái kết nối: ngân hàng, thuế, bảo hiểm, VNeID, thương mại điện tử, kế toán', { co: '(min-width:900px) 100vw, 160vw' })}<canvas data-bui="#8fd0ff" aria-hidden="true"></canvas><i class="qc-quet"></i></div><div class="hst-chu"><h2><span>Hệ sinh thái</span> Kết nối toàn diện</h2><p>${kd(D.qc[5].dong)}</p><div class="qc-nut"><a class="nut" href="${D.qc[5].url}" target="_blank" rel="noopener">Đến trang MISA ${icon('ngoai')}</a></div></div></section>
 ${ket()}`
 }

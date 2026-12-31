@@ -14,8 +14,8 @@ const bao = (() => { let t; return s => { const b = $('.bao'); b.textContent = s
 /* ---------- từng trang ---------- */
 let don = []
 function hienDan() {
-  const ds = $$('.tb,.ld-o,.qc-chu>*,.mm-chu>*,.thu-chu>*,.chu-chay>*,.chuong-dau>*,.dau-rieng,.mo-bai>*,blockquote,.noi>:is(.tin-o,.nguoi-o,.the-ds,.bang,.so-lieu,.chuyen-kh,.hop,.shine,h2,h3),.hst-chu>*,.da-tindau,.vh-dai,.ks-lua,.tiep a').filter(e => e.getBoundingClientRect().top > innerHeight * .92); if (tinh) return
-  const kh = $$('.noi .hinh,.noi .bo-luoi').filter(e => e.getBoundingClientRect().top > innerHeight * .92); kh.forEach(e => e.classList.add('mo-khung'))
+  const ds = $$('.tb,.ld-o,.qc-chu>*,.mm-chu>*,.thu-chu>*,.chu-chay>*,.chuong-dau>*,.dau-rieng,.mo-bai>*,blockquote,.noi>:is(.tin-o,.nguoi-o,.the-ds,.bang,.so-lieu,.chuyen-kh,.hop,.shine,h2,h3),.hst-chu>*,.qc-y,.bo-tuong .khung,.da-tindau,.vh-dai,.ks-lua,.tiep a').filter(e => e.getBoundingClientRect().top > innerHeight * .92); if (tinh) return
+  const kh = $$('.noi .hinh,.noi .bo:not(.bo-tuong) .bo-luoi').filter(e => e.getBoundingClientRect().top > innerHeight * .92); kh.forEach(e => e.classList.add('mo-khung'))
   const ik = new IntersectionObserver(x => x.forEach(({ target: e, isIntersecting: b, boundingClientRect: r }) => { if (!b && r.top > 0) return; ik.unobserve(e); e.classList.add('ra'); setTimeout(() => e.classList.remove('mo-khung', 'ra'), 1500) }), { rootMargin: '0px 0px -14% 0px' }); kh.forEach(e => ik.observe(e)); don.push(() => ik.disconnect())
   ds.forEach(e => { e.classList.add('hien'); const i = [...e.parentElement.children].indexOf(e); if (!e.closest('.noi') || e.closest('.chuong-dau')) e.style.setProperty('--tre', Math.min(i, 5) * .07 + 's') })
   const io = new IntersectionObserver(x => x.forEach(({ target: e, isIntersecting: b, boundingClientRect: r }) => { if (b || r.top < 0) { e.classList.add('ra'); io.unobserve(e); setTimeout(() => { e.classList.remove('hien', 'ra'); e.style.removeProperty('--tre') }, 1700) } }), { rootMargin: '0px 0px -7% 0px' }); ds.forEach(e => io.observe(e)); don.push(() => io.disconnect())
@@ -65,20 +65,37 @@ function trichDan() {
   const f = () => { for (const d of ds) { const b = d.p.getBoundingClientRect(); if (b.top > innerHeight * 1.2 || b.bottom < -200) { if (b.bottom < -200 && d.n < d.w.length) { d.w.forEach(e => e.classList.add('s')); d.n = d.w.length } continue } const p = (innerHeight * .86 - b.top) / (b.height + innerHeight * .26), n = Math.max(d.n, Math.min(d.w.length, Math.ceil(p * d.w.length))); if (n !== d.n) { d.w.forEach((e, i) => e.classList.toggle('s', i < n)); d.n = n } } }
   addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f))
 }
-/** Phần kết: thông điệp 2027 nổ ra từ giữa rồi xếp thành hai dòng; rê chuột thì chữ nhô lên, bấm thì nổ lại. */
+/** Phần kết: mỗi thông điệp chiếm trọn màn hình, từng chữ dựng lên rồi lao qua người xem; cuối cùng cả ba hội tụ cùng đội ngũ. Chạy theo cuộn. */
 function ket() {
-  const k = $('.ket'); if (!k || tinh) return; const h = $('h2', k), chu = []; h.setAttribute('aria-label', h.textContent.replace(/\s+/g, ' '))
-  $$('.k2', h).forEach(d => { const t = d.textContent; d.textContent = ''; d.setAttribute('aria-hidden', 'true'); t.split(' ').forEach((w, i) => { if (i) d.append(' '); const u = document.createElement('span'); u.className = 'tu'; for (const c of w) { const e = document.createElement('span'); e.className = 'ch'; e.textContent = c; u.append(e); chu.push(e) } d.append(u) }) })
-  const no = () => { const b = h.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height * .6; chu.forEach(e => { e.style.transition = 'none' }); gsap.fromTo(chu, { x: (i, e) => { const r = e.getBoundingClientRect(); return cx - r.left - r.width / 2 }, y: (i, e) => cy - e.getBoundingClientRect().top - 30, scale: .1, opacity: 0, rotation: () => gsap.utils.random(-120, 120) }, { x: 0, y: 0, scale: 1, opacity: 1, rotation: 0, duration: 1.35, ease: 'expo.out', stagger: { each: .018, from: 'center' }, overwrite: true, onComplete() { chu.forEach(e => { e.style.transition = '' }); gsap.set(chu, { clearProps: 'transform,opacity' }) } }) }
-  k.classList.add('cho-ket'); gsap.set(chu, { opacity: 0 }); const io = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; io.disconnect(); k.classList.remove('cho-ket'); no() }, { threshold: .28 }); io.observe(k)
-  h.addEventListener('pointermove', e => { const c = e.target.closest('.ch'); if (!c || e.pointerType === 'touch') return; c.classList.add('nang'); clearTimeout(c._t); c._t = setTimeout(() => c.classList.remove('nang'), 420) }); h.addEventListener('click', no); don.push(() => { io.disconnect(); gsap.killTweensOf(chu) })
+  const k = $('.ket'); if (!k || tinh) return; k.classList.add('dien'); const S = $('.ket-dinh', k), mo = $('.ket-mo', k), kb = $$('.kb', k), tia = $('.ket-tia', k), nhom = $('.ket-nhom', k), chia = $('.ket-chia', k)
+  const to = kb.map(e => { const d = document.createElement('div'); d.className = 'kt'; d.setAttribute('aria-hidden', 'true'); for (const x of $('.kb-lon', e).children) { if (x.matches('.t-ai')) { d.append(x.cloneNode(true)); continue } const s = document.createElement('span'); s.className = x.matches('.kb-l') ? 'to' : 'be'; x.textContent.split(' ').forEach((w, i) => { if (i) s.append(' '); for (const c of w) { const u = document.createElement('span'); u.className = 'ch'; u.style.display = 'inline-block'; u.textContent = c; s.append(u) } }); d.append(s) } const p = document.createElement('span'); p.className = 'phu'; p.textContent = $('.kb-phu', e).textContent; d.append(p); S.append(d); return d })
+  let tl, rong = 0; const dung = () => {
+    tl?.kill(); gsap.set([mo, ...kb, nhom, chia, tia, ...to, ...$$('.ch,.t-ai,.phu', S)], { clearProps: 'transform,opacity' }); const s = S.getBoundingClientRect(), b = mo.getBoundingClientRect(), z = Math.min(s.width * .8 / b.width, 3)
+    tl = gsap.timeline({ paused: true, defaults: { ease: 'none' } }).set(mo, { x: s.left + (s.width - b.width * z) / 2 - b.left, y: s.top + s.height / 2 - b.top - b.height / 2, scale: z }, 0).set(kb, { opacity: 0 }, 0).set(nhom, { opacity: 0, y: 90 }, 0).set(chia, { opacity: 0, y: 24 }, 0)
+      .to(mo, { opacity: 0, y: '-=90', duration: .45, ease: 'power1.in' }, .4)
+    to.forEach((e, i) => { const t = .8 + i * 1.5, c = $$('.ch,.t-ai', e), p = $('.phu', e)
+      tl.set(e, { opacity: 1 }, t).fromTo(e, { scale: .8 }, { scale: 1, duration: 1.1, ease: 'power2.out' }, t).fromTo(c, { opacity: 0, yPercent: 45 }, { opacity: 1, yPercent: 0, duration: .3, ease: 'power2.out', stagger: .45 / c.length }, t).fromTo(p, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .3 }, t + .45)
+        .fromTo(tia, { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: .8, duration: .4, ease: 'power2.out', immediateRender: false }, t).to(tia, { opacity: 0, duration: .4 }, t + .4)
+        .to(e, { scale: 1.5, opacity: 0, duration: .36, ease: 'power2.in' }, t + 1.2) })
+    const c = 5.2; tl.set(mo, { x: 0, y: 24, scale: 1 }, c).to(mo, { opacity: 1, y: 0, duration: .4 }, c); kb.forEach((e, i) => tl.fromTo(e, { x: -50, opacity: 0 }, { x: 0, opacity: 1, duration: .5, ease: 'power2.out', immediateRender: false }, c + .06 + i * .16))
+    tl.to(nhom, { opacity: 1, y: 0, duration: .75, ease: 'power2.out' }, c + .15).to(chia, { opacity: 1, y: 0, duration: .4 }, c + .6).set(chia, {}, c + 1.6); f(true)
+  }
+  const f = ngay => { const b = k.getBoundingClientRect(); if (b.top > innerHeight * 1.5 && ngay !== true) return; const p = Math.min(1, Math.max(0, -b.top / (b.height - innerHeight))); ngay === true ? tl.progress(p) : gsap.to(tl, { progress: p, duration: .45, ease: 'power2.out', overwrite: true }) }, r = () => { if (innerWidth !== rong) { rong = innerWidth; dung() } }
+  rong = innerWidth; dung(); document.fonts?.ready.then(() => k.isConnected && dung()); addEventListener('scroll', f, { passive: true }); addEventListener('resize', r); don.push(() => { removeEventListener('scroll', f); removeEventListener('resize', r); gsap.killTweensOf(tl); tl.kill() })
+}
+/** Bụi sáng bay lên trong banner, chỉ vẽ khi banner đang ở trong màn hình. */
+function bui() {
+  if (tinh) return; const ds = $$('[data-bui]').map(c => { const [r, g, b] = c.dataset.bui.match(/\w\w/g).map(x => parseInt(x, 16)), n = nhe ? 26 : 54, h = document.createElement('canvas'), x = h.getContext('2d'); h.width = h.height = 48; const q = x.createRadialGradient(24, 24, 0, 24, 24, 24); q.addColorStop(0, '#fff'); q.addColorStop(.16, `rgba(${r},${g},${b},.8)`); q.addColorStop(1, `rgba(${r},${g},${b},0)`); x.fillStyle = q; x.fillRect(0, 0, 48, 48)
+    return { c, x: c.getContext('2d'), h, cha: c.closest('[data-qc]'), w: 0, p: Array.from({ length: n }, () => ({ x: .3 + Math.random() * .7, y: Math.random(), v: .018 + Math.random() * .05, s: 3 + Math.random() ** 3 * 20, a: Math.random() * 6.3 })) } }); if (!ds.length) return
+  let cu = 0; const ve = t => { const dt = Math.min(.05, t - cu); cu = t; for (const d of ds) { if (!d.cha.classList.contains('song')) continue; const W = d.c.clientWidth, H = d.c.clientHeight; if (d.w !== W) { d.w = d.c.width = W; d.c.height = H } d.x.clearRect(0, 0, W, H); for (const p of d.p) { p.y -= p.v * dt; if (p.y < -.05) { p.y = 1.05; p.x = .3 + Math.random() * .7 } d.x.globalAlpha = .28 + .62 * Math.max(0, Math.sin(t * 1.1 + p.a)); const s = p.s; d.x.drawImage(d.h, (p.x + Math.sin(t * .35 + p.a) * .012) * W - s / 2, p.y * H - s / 2, s, s) } } }
+  gsap.ticker.add(ve); don.push(() => gsap.ticker.remove(ve))
 }
 function zalo() {
   const n = $$('.zalo-share-button'); if (!n.length) return; if (window.ZaloSocialSDK) { try { window.ZaloSocialSDK.reload() } catch { } return }
   if ($('#zalo-sdk')) return; const nap = () => { if ($('#zalo-sdk')) return; const s = document.createElement('script'); s.id = 'zalo-sdk'; s.src = 'https://sp.zalo.me/plugins/sdk.js'; s.async = true; document.head.append(s) }
   addEventListener('load', () => setTimeout(nap, 2500), { once: true }); if (document.readyState === 'complete') setTimeout(nap, 2500); n.forEach(e => e.addEventListener('pointerenter', nap, { once: true }))
 }
-function vaoTrang() { trichDan(); ket(); song(); hienDan(); demSo(); soDo(); tienDo(); bia(); truot(); dauTrang(); zalo(); batCanh() }
+function vaoTrang() { trichDan(); ket(); bui(); song(); hienDan(); demSo(); soDo(); tienDo(); bia(); truot(); dauTrang(); zalo(); batCanh() }
 /* ---------- chuyển trang ---------- */
 const kho = new Map(); let dangDi = 0
 const lay = p => { if (!kho.has(p)) kho.set(p, fetch(p).then(r => { if (!r.ok) throw r.status; return r.text() }).catch(e => { kho.delete(p); throw e })); return kho.get(p) }

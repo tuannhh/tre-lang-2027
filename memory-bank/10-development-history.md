@@ -52,3 +52,19 @@
 **Phối hợp:** Codex vẽ nhân vật, cảnh banner, dê, nền ảnh chia sẻ (`cong-cu/ve-moi.py`). Antigravity không vẽ được vì lệnh cần quyền bị từ chối.
 
 **Why:** góp ý trực tiếp của người phụ trách.
+
+### 7. Làm lại banner, phần kết, canh khuôn mặt (31/12/2026)
+
+**Yêu cầu:** đẩy chữ đầu bài vào trong; tre bớt lá, công nghệ hơn; vẽ mới banner vì xấu và sai vật dụng; không cắt mặt người; logo Tre Làng âm bản ở đầu trang; ba thông điệp hành động là nội dung chính của phần kết, bớt mascot và người.
+
+**Đã làm:**
+- Đầu bài nằm trong khung 1440px ở giữa; màn hình từ 1700px chữ lớn hơn 12,5%.
+- Bỏ các chùm lá lớn ở góc, giảm khoảng 80% số lá, lá chỉ còn nét viền sáng.
+- Sáu cảnh banner mới, mỗi sản phẩm một cảnh (`cong-cu/ve-moi.py`, mã `qb-*`).
+- Dò khuôn mặt tự động và phép kiểm tra trên mọi trang; làm lại cả ảnh chia sẻ.
+- Phần kết chạy theo cuộn quanh ba thông điệp, còn một nhóm năm nhân vật (`doi-ket`).
+- Dê số có số 2027 và ảnh chia sẻ trang bìa (`og-nen`) do Codex vẽ. Bỏ các ảnh `qc-canh-*`, `qc-nv-*`, `ao-*`, `nv-*` không còn dùng.
+
+**Bài học:** không đưa hình tạm (cảnh đổi màu dùng chung) lên bản người dùng xem.
+
+**Why:** góp ý trực tiếp của người phụ trách.

@@ -32,7 +32,7 @@ void main(){float u=abs(vQ.x),v=abs(vQ.y);float day=smoothstep(2.,7.,vPx);
   float I=(mep*(ong+mat*1.4)+quang)*vS*(1.+chay*3.5);float cuoi=smoothstep(1.,.985,v);
   if(vLa>.5){float q=vQ.y*.5+.5,rg=pow(q,.5)*pow(1.-q,.85)/.418,aa=1.3/max(vPx,1.3);   // lá: thon, rộng nhất gần cuống, có gân giữa và mép sáng
     float tr=smoothstep(rg+aa*.5,rg-aa,u),gan=smoothstep(aa*1.1+.03,0.,u)*(1.-q*.7),me=smoothstep(rg-aa*2.6-.12,rg-aa*.3,u)*tr;float nua=vQ.x>0.?1.:.66;
-    I=vS*tr*(nua*(.26+.34*q)+gan*.75+me*.4*day);cuoi=1.;mep=tr*.75;}
+    I=vS*tr*(nua*.1+gan*.95+me*1.05);cuoi=1.;mep=tr*max(gan,me);}
   vec3 lam=mix(vec3(.07,.24,.95),vec3(.38,.66,1.),smoothstep(.05,.55,vS)),c=mix(lam,vec3(.86,.94,1.),smoothstep(.45,1.15,vS*(1.+chay))*mep);
   c=mix(c,vec3(1.,.69,.25),vHo);float ngoai=smoothstep(uKhung.x,uKhung.x+uKhung.z,gl_FragCoord.y)*(1.-smoothstep(uKhung.y-uKhung.z,uKhung.y,gl_FragCoord.y));   // chỉ sáng trong khung của trạm, không lấn sang đoạn đọc chữ
   gl_FragColor=vec4(c*I*cuoi*uMo*ngoai,0.);}`

@@ -22,7 +22,7 @@ main{outline:0;display:block}
 .tron{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:1.5px solid currentColor;transition:background .3s,color .3s}.tron:hover{background:#fff;color:#0b1b45;border-color:#fff}
 /* thanh đầu trang */
 .dt{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 var(--lv);color:#fff}.dt::before{content:'';position:absolute;inset:0;z-index:-1;background:#040c32;border-bottom:1px solid var(--net);opacity:0;transition:opacity .35s}.dt.dac::before{opacity:1}
-.dt-logo{display:flex;align-items:center;gap:16px;min-height:48px}.dt-logo img{width:auto;height:44px;object-fit:contain;background:none!important}.dt-logo span{display:block;padding-left:16px;border-left:1px solid rgba(255,255,255,.35);opacity:0;transition:opacity .4s}.dt-logo span img{height:36px;filter:drop-shadow(0 0 1px rgba(255,255,255,.75)) drop-shadow(0 0 7px rgba(150,190,255,.45))}
+.dt-logo{display:flex;align-items:center;gap:16px;min-height:48px}.dt-logo img{width:auto;height:44px;object-fit:contain;background:none!important}.dt-logo span{display:block;padding-left:16px;border-left:1px solid rgba(255,255,255,.35);opacity:0;transition:opacity .4s}.dt-logo span img{height:38px}
 .dt.dac .dt-logo span,.trang-bai .dt-logo span{opacity:1}
 .dt-nut{display:flex;align-items:center;gap:.6em;min-height:48px;padding:0 18px;font-weight:650;font-size:1rem;clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);background:#1a2f7a;transition:background .3s}.dt-nut:hover{background:#2a49b0}
 /* mục lục */

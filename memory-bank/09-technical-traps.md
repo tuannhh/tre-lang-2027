@@ -47,3 +47,9 @@
 **Triệu chứng:** thanh ẩn hiện liên tục khi lăn chuột.
 **Nguyên nhân:** ẩn hiện theo chiều cuộn, trong khi cuộn mượt đổi chiều rất nhỏ ở cuối mỗi lần lăn.
 **Cách xử lý:** thanh luôn cố định; chỉ đổi nền một lần khi qua 40px.
+
+## 9. Khối cao không hiện ra khi cuộn tới
+
+**Triệu chứng:** bộ ảnh dài để trống một lúc lâu dù đã nằm trong màn hình.
+**Nguyên nhân:** `clip-path` thu khối về một vạch ở giữa, `IntersectionObserver` tính theo phần còn thấy nên chỉ báo khi vạch đó vào màn hình.
+**Bài học:** hiệu ứng mở bằng `clip-path` chỉ dùng cho khối thấp hơn một màn hình; bộ ảnh dài thì theo dõi từng ảnh.

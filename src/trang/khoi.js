@@ -61,7 +61,7 @@ export function khoi(x, i, b) {
     case 'h3': return `<h3${d} id="m${i}">${kt(x.t)}</h3>`
     case 'img': { const c = x.kieu || 'rong'; return `<figure class="hinh ${c}"${d}><span class="khung-o nghieng"><button class="khung"${mo(x.f, x.cap || x.alt)} aria-label="Phóng to ảnh">${anh(x.f, x.alt || x.cap, { co: x.hep ? 'nua' : 'rong' })}</button><i class="khung-vach"></i></span>${chuthich(x.cap)}</figure>` }
     case 'q': return `<blockquote${d} class="${x.t.length > 300 ? 'dai' : ''}"><p data-chu-sang>${kd(x.t)}</p>${x.by ? `<footer><b>${kd(x.by)}</b><span>${kd(x.vt)}</span></footer>` : ''}</blockquote>`
-    case 'gal': return `<figure class="bo bo-${x.kieu}"${d}><div class="bo-luoi">${x.x.map((y, k) => `<button class="khung" style="--k:${k}"${mo(y.f, x.cap || y.cap || y.alt)} aria-label="Phóng to ảnh ${k + 1}">${anh(y.f, y.alt || y.cap || x.cap || '', { co: x.x.length > 3 ? 'ba' : 'nua' })}</button>`).join('')}</div>${chuthich(x.cap)}</figure>`
+    case 'gal': return `<figure class="bo bo-${x.kieu}"${d}><div class="bo-luoi">${x.x.map((y, k) => `${(HANG[x.kieu] || []).includes(k) ? '<i class="ngat"></i>' : ''}<button class="khung" style="--k:${k};--tl:${(ANH[y.f].w / ANH[y.f].h).toFixed(3)}"${mo(y.f, x.cap || y.cap || y.alt)} aria-label="Phóng to ảnh ${k + 1}">${anh(y.f, y.alt || y.cap || x.cap || '', { co: x.x.length > 3 ? 'ba' : 'nua' })}</button>`).join('')}</div>${chuthich(x.cap)}</figure>`
     case 'the': return `<ul class="the-ds${x.so ? ' co-so' : ''} n${x.x.length}"${d}>${x.x.map(([t, s, c], k) => `<li${x.so ? ` style="${mauO(BAC[k % 6])}"` : ''}>${x.so ? `<i>${k + 1}</i>` : icon(c)}<b>${kd(t)}</b><p>${kd(s)}</p></li>`).join('')}</ul>`
     case 'bang': return `<div class="bang"${d}>${x.ten ? `<h3>${kd(x.ten)}</h3>` : ''}<table><thead><tr><th scope="col">${kd(x.dau[0])}</th><th class="giua" scope="col">${x.dau[1] === 'VS' ? '<i class="vs">VS</i>' : `<span class="an">Tiêu chí</span>${icon('phai')}`}</th><th scope="col">${kd(x.dau[2])}</th></tr></thead><tbody>${x.x.map(h => `<tr><td data-dau="${esc(x.dau[0])}">${kd(h[0])}</td><th scope="row">${kd(h[1])}</th><td data-dau="${esc(x.dau[2])}">${kd(h[2])}</td></tr>`).join('')}</tbody></table></div>`
     case 'so': return `<div class="so-lieu"${d}><ul>${x.x.map(([n, t]) => `<li><b data-dem="${esc(n)}">${kd(n)}</b><span>${kd(t)}</span></li>`).join('')}</ul>${x.nguon ? `<p class="nguon">${kd(x.nguon)}</p>` : ''}</div>`
@@ -105,13 +105,18 @@ export function boCuc(b) {
   xa(); if (dau) ra.push(layDau()); return ra.join('\n')
 }
 /* ---------- Banner quảng cáo: cảnh sản phẩm, nhân vật mascot nổi khỏi khung, thẻ lợi ích bay quanh ---------- */
+// ảnh trong một bộ xếp thành hàng cao bằng nhau theo đúng tỉ lệ gốc nên không ảnh nào bị cắt; số ở đây là ảnh mở đầu mỗi hàng mới
+const HANG = { '1-2': [1], 6: [3], 4: [4], tuong: [2, 5, 7, 10, 12] }
 const QC = {
   'ava-ban-hang': { ma: 'ava', m: '#a48bff', ic: ['chat', 'nhanh', 'sach', 'tim'] }, oneai: { ma: 'oneai', m: '#ff9a55', ic: ['o', 'viec', 'nguoi'] }, amis: { ma: 'amis', m: '#5cc0ff', ic: ['nao', 'tang'] },
   ihos: { ma: 'ihos', m: '#45e0c8', ic: ['viec', 'kho', 'nhanh'] }, 'igov-edu': { ma: 'igov', m: '#5fe39a', ic: ['bat', 'hoc', 'nguoi', 'can'] }
 }
+// cụm ngắn giữa hai gạch nối không bị ngắt đôi khi xuống dòng
+const lien = t => t.split(/( [–-] )/).map(c => c.trim().split(' ').length <= 4 && !/^ [–-] $/.test(c) ? c.replace(/ /g, '\u00a0') : c).join('')
+/** Banner quảng cáo: một cảnh lớn vẽ riêng cho từng sản phẩm, bụi sáng chuyển động, chữ bên trái, dải lợi ích ở chân. */
 export function quangCao(q, lop = '') {
-  const c = QC[q.id], ten = kd(q.ten)
-  return `<aside class="qc qc-${q.id} ${lop}" style="--h:${c.m}" aria-label="Quảng cáo ${esc(q.ten)}" data-qc><div class="qc-canh">${anh('qc-canh-' + c.ma, '', { co: '(min-width:900px) 92vw, 150vw' })}<i class="qc-quet"></i><svg class="qc-vong" viewBox="0 0 600 600" aria-hidden="true"><ellipse cx="300" cy="300" rx="280" ry="92"/><ellipse class="chay" cx="300" cy="300" rx="280" ry="92" pathLength="100"/><ellipse cx="300" cy="300" rx="220" ry="250"/><ellipse class="chay c2" cx="300" cy="300" rx="220" ry="250" pathLength="100"/></svg></div>
-<div class="qc-nv">${anh('qc-nv-' + c.ma, `Nhân vật mascot giới thiệu ${q.ten}`, { co: '(min-width:900px) 40vw, 70vw' })}</div><span class="qc-nhan">Quảng cáo</span>
-<div class="qc-chu"><h3>${ten}</h3>${q.phu ? `<b>${kd(q.phu)}</b>` : ''}<p>${kd(q.dong)}</p>${q.y.length ? `<ul>${q.y.map((t, i) => `<li style="--k:${i}">${icon(c.ic[i] ?? 'sao')}<span>${kd(t)}</span></li>`).join('')}</ul>` : ''}<div class="qc-nut"><a class="nut" href="${q.url}" target="_blank" rel="noopener sponsored" aria-label="Tìm hiểu thêm về ${esc(q.ten)}">Tìm hiểu thêm ${icon('ngoai')}</a><button class="nut vien" data-phong="${q.to}" data-chu="${esc(q.ten)}">Xem chi tiết</button></div></div></aside>`
+  const c = QC[q.id]
+  return `<aside class="qc qc-${c.ma} ${lop}" style="--h:${c.m}" aria-label="Quảng cáo ${esc(q.ten)}" data-qc><div class="qc-canh">${anh('qb-' + c.ma, '', { co: '(min-width:900px) 94vw, 150vw' })}<canvas data-bui="${c.m}" aria-hidden="true"></canvas><i class="qc-quet"></i></div><span class="qc-nhan">Quảng cáo</span>
+<div class="qc-chu"><h3>${anh('logo-sp-' + c.ma, '', { co: '64px' })}<span>${kd(q.ten)}</span></h3><b>${kt(q.phu)}</b><p>${kd(lien(q.dong))}</p><div class="qc-nut"><a class="nut" href="${q.url}" target="_blank" rel="noopener sponsored" aria-label="Tìm hiểu thêm về ${esc(q.ten)}">Tìm hiểu thêm ${icon('ngoai')}</a><button class="nut vien" data-phong="${q.to}" data-chu="${esc(q.ten)}">Xem chi tiết</button></div></div>
+<ul class="qc-y">${q.y.map((t, i) => `<li style="--k:${i};--n:${q.y.length}">${icon(c.ic[i] ?? 'sao')}<span>${kd(t)}</span></li>`).join('')}</ul></aside>`
 }

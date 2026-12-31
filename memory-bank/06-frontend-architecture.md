@@ -57,7 +57,21 @@
 
 ## Banner quảng cáo
 
-Mỗi banner gồm cảnh `qc-canh-<mã>`, mascot `qc-nv-<mã>` nổi khỏi khung, vòng sáng và danh sách lợi ích. Màu nhấn đặt ở `--h`. Chữ lấy nguyên từ trang quảng cáo in. Nút "Tìm hiểu thêm" dẫn tới trang sản phẩm; "Xem chi tiết" mở trang quảng cáo gốc.
+- Mỗi sản phẩm có một cảnh vẽ riêng `qb-<mã>`: đúng vật dụng của sản phẩm, mascot đứng trong cảnh, nửa trái để tối cho chữ. Không dùng chung cảnh rồi đổi màu.
+- Biểu tượng sản phẩm `logo-sp-<mã>` cắt từ trang quảng cáo in. Màu nhấn đặt ở `--h`. Chữ lấy nguyên từ bản in.
+- Chuyển động: cảnh trôi theo cuộn, bụi sáng (`bui()` trong `main.js`), vệt sáng, thanh chạy lần lượt trên từng lợi ích.
+- "Tìm hiểu thêm" dẫn tới trang sản phẩm; "Xem chi tiết" mở trang quảng cáo gốc.
+
+## Không cắt mặt người
+
+1. `cong-cu/do-mat.py` dò khuôn mặt trong mọi ảnh, ghi `src/media/mat.json`. Chạy lại khi thêm ảnh.
+2. `canhMat()` trong `chu.js` đổi vùng mặt thành `object-position`. Khung cắt kiểu nào cũng giữ trọn vùng mặt khi còn đủ chỗ.
+3. `khungAnh()`: ảnh tập thể có người sát hai mép thì khung theo đúng tỉ lệ ảnh. Bộ ảnh trong bài xếp hàng theo tỉ lệ gốc (`--tl`, bảng `HANG`), không cắt.
+4. Kiểm tra: `sh thu/soi.sh <cỡ> <cổng>` báo ảnh cắt mặt và chữ tràn ngang trên mọi trang.
+
+## Phần kết
+
+Ba thông điệp "Tận tâm phụng sự, Làm chủ AI, Phát triển bền vững" là chủ thể. `ket()` trong `main.js` gắn lớp `.dien`: phần này cao 540svh, sân khấu đứng yên, cuộn tới đâu từng thông điệp phóng lớn tới đó rồi hội tụ cùng nhóm nhân vật `doi-ket`. Câu phụ lấy từ tựa đề trong bài của Chủ tịch. Tắt chuyển động hoặc không có JavaScript thì hiện thẳng khung cuối.
 
 ## Khuôn mẫu lặp lại
 
