@@ -2,7 +2,7 @@
 
 | Môi trường | Trạng thái | Ghi chú |
 |---|---|---|
-| Vercel (demo) | @@TT@@ | @@URL@@ |
+| Vercel (demo) | Đang chạy từ 31/12/2026 | https://tre-lang-2027.vercel.app |
 
 ## Biến môi trường lúc dựng
 
@@ -30,7 +30,7 @@ Thiếu `media-goc/anh` hoặc `cong/giong` (không có trong git) thì phải c
 2. Chạy `npm test`.
 3. Chép kết quả ra một thư mục riêng, bỏ `desktop.ini`.
 4. Trong thư mục đó: `vercel deploy --prod --yes`.
-5. Mở địa chỉ thật, thử trang bìa, một bài, giọng đọc, hai nút chia sẻ.
+5. Kiểm tra trang thật: `node thu/that.mjs` (ảnh, giọng đọc, thẻ chia sẻ, trường hợp không có 3D).
 
 Quay lại bản trước: `vercel rollback`.
 

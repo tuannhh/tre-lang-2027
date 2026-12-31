@@ -1,6 +1,6 @@
 /* Sơ đồ vẽ lại bằng mã, có chuyển động */
 .so-do{margin-block:2.8em!important;border:1px solid var(--net);border-radius:0;padding:clamp(18px,2.6vw,38px);font-size:1rem;line-height:1.5;background:linear-gradient(#0a2178,#071856)}
-.so-do h4{font-size:1.06rem;line-height:1.38;letter-spacing:-.014em}.sd-ten{font-size:clamp(1.5rem,2.7vw,2.4rem);font-weight:720;line-height:1.2;letter-spacing:-.03em;text-align:center;color:#fff;margin:0 0 24px}
+.so-do h4{font-size:1.06rem;line-height:1.38;letter-spacing:-.014em}.sd-ten{font-size:clamp(1.5rem,2.7vw,2.4rem);font-weight:720;line-height:1.2;letter-spacing:-.018em;word-spacing:.06em;text-align:center;color:#fff;margin:0 0 24px}
 .so-do svg text{font-family:Inter,sans-serif;font-weight:700;fill:var(--chu,#fff);text-anchor:middle}.vien{fill:none;stroke:rgba(152,186,255,.3);stroke-width:1.5}.chay{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-dasharray:90 700;animation:chay 7s linear infinite;transform-origin:50% 50%}@keyframes chay{to{transform:rotate(360deg)}}
 .manh{transition:transform .6s var(--dai),opacity .4s;transform-origin:50% 50%;cursor:pointer}.manh>path:first-child{fill:var(--m);stroke:#071856;stroke-width:4}.co-chon .manh{opacity:.5}.co-chon .manh.chon{opacity:1;transform:scale(1.045)}.manh.chon>path:first-child{fill:#3f74f5}
 /* con người và AI Agent */

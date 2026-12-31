@@ -22,7 +22,7 @@ Tính năng chính:
 | Môi trường | Địa chỉ | Cơ sở dữ liệu | Ghi chú |
 |---|---|---|---|
 | Phát triển | http://127.0.0.1:4327 | Không có | `npm run build` rồi `npm run xem` |
-| Demo | @@URL@@ | Không có | Vercel, chưa cho máy tìm kiếm lập chỉ mục |
+| Demo | https://tre-lang-2027.vercel.app | Không có | Vercel, chưa cho máy tìm kiếm lập chỉ mục |
 | Sản xuất | Chưa xác định | | |
 
 ## Đối tượng sử dụng

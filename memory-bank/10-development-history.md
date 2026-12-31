@@ -30,3 +30,10 @@
 **Đã làm:** bỏ thành phố 3D, tre nhiều màu, AVA 3D, cúp vàng, 5 tranh chuyên mục của Codex. Thay bằng một cảnh ánh sáng duy nhất chạy suốt trang (tệp 06). Tách chân dung khỏi mảng nền màu. Dê ở thư chúc Tết đổi thành nét sáng trên nền tối.
 
 **Why:** góp ý trực tiếp của người phụ trách. Trang Dấu ấn MISA là tham khảo về cách làm, không phải mẫu để chép.
+
+### 5. Đưa bản demo lên Vercel (31/12/2026)
+
+**Đã làm:** đưa lên https://tre-lang-2027.vercel.app sau khi Codex và Antigravity nhận xét ảnh chụp giao diện.
+**Đã sửa theo nhận xét:** ánh sáng chỉ nằm trong khung của từng cảnh, chữ mục lục lớn hơn, các thẻ thẳng hàng, không tách từ ghép.
+**Không theo:** đổi logo MISA sang bản không nền trắng, bỏ chữ viết tay trong tiêu đề. Cả hai là của bản in.
+**Kiểm tra:** chữ và nền ở mọi trang đạt chuẩn ở hai cỡ màn hình. Bảy nhãn trong vòng tròn của bài "MISA tiên phong phát triển AI Agent" bị phép đo báo nhầm vì là chữ SVG; tính từ màu nền thì đạt 4,8 đến 10.
