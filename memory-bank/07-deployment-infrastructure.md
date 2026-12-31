@@ -34,8 +34,11 @@ Thiếu `media-goc/anh` hoặc `cong/giong` (không có trong git) thì phải c
 
 Quay lại bản trước: `vercel rollback`.
 
+## Mã nguồn
+
+Kho GitHub riêng tư: https://github.com/tuannhh/tre-lang-2027, nhánh `main`. Ảnh gốc đã tách và giọng đọc không có trong kho vì nặng.
+
 ## Việc còn treo
 
 - Trang đang gắn `noindex`. Bỏ thẻ này trong `src/trang/khung.js` khi phát hành chính thức.
-- Kho git chưa có bản trên GitHub.
 - Tốc độ đo trên máy có RTX 3050, màn hình 1920×1080: 60 khung hình/giây ở mọi cảnh. Chưa đo trên điện thoại thật.

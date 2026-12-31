@@ -47,7 +47,7 @@
 **Quyết định:**
 - Dê ghi số **2027**, không phải 2026 như tin nhắn: Đinh Mùi là năm 2027, trùng với số báo và thông điệp.
 - Nhân viên ở phần kết là nhân vật dựng, không phải người thật, để không thay đổi hình ảnh của ai.
-- Nút của iGOV Giáo dục dẫn về https://igov.misa.vn/ như trang quảng cáo in. Menu misa.vn mục Giáo dục lại dẫn về https://emis.misa.vn/.
+- Nút của iGOV Giáo dục dẫn về https://emis.misa.vn/ như menu misa.vn, theo chỉ định của người phụ trách. Trang quảng cáo in ghi igov.misa.vn.
 
 **Phối hợp:** Codex vẽ nhân vật, cảnh banner, dê, nền ảnh chia sẻ (`cong-cu/ve-moi.py`). Antigravity không vẽ được vì lệnh cần quyền bị từ chối.
 
