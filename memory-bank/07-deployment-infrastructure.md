@@ -37,7 +37,7 @@ Quay lại bản trước: `vercel rollback`.
 
 ## Mã nguồn
 
-Kho GitHub riêng tư: https://github.com/tuannhh/tre-lang-2027, nhánh `main`. Kho có đủ mã, ảnh, giọng đọc. Hướng dẫn cho devops: `README.md`. Cấu hình máy chủ riêng: `trien-khai/nginx.conf`.
+Kho GitHub công khai (từ 31/12/2026, không đưa khoá hay tệp nội bộ vào): https://github.com/tuannhh/tre-lang-2027, nhánh `main`. Kho có đủ mã, ảnh, giọng đọc. Hướng dẫn cho devops: `README.md`. Cấu hình máy chủ riêng: `trien-khai/nginx.conf`.
 
 Tệp duy nhất không có trong kho là bản in gốc `nguon/ban-in/ban-goc.pdf` (169 MB, vượt mức 100 MB mỗi tệp của GitHub). Dựng trang không cần tệp này.
 
