@@ -1,0 +1,16 @@
+[Montserrat-Bold 8.0 #000000 x43 y711] 40
+[Montserrat-Medium 6.0 #000000 x65 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x65 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x57 y25] TIẾNG VỌNG MISA
+[Barlow-Bold 21.0 #24af8c x129 y46] BỆNH VIỆN ĐẠI HỌC Y HÀ NỘI
+[Barlow-ExtraBold 25.0 #24af8c x65 y75] CHUYỂN ĐỔI SỐ CÔNG TÁC NHÂN SỰ
+[Barlow-Bold 25.0 #ffffff x126 y112] VỚI NỀN TẢNG MISA iHOS
+[TimesNewRomanPS-BoldMT 12.0 #23ae8b x43 y430] Từ nghiệp vụ thủ công đến quản trị trên hệ thống
+[TimesNewRomanPSMT 52.3 #24af8c x43 y460] T
+[TimesNewRomanPSMT 10.0 #000000 x75 y476] rước khi ứng dụng MISA iHOS, bệnh viện chủ yếu tính lương bằng công cụ Excel; nhiều công việc giữa các khoa, phòng được trao đổi qua điện thoại, mạng xã hội hoặc trực tiếp. Dù một số nghiệp vụ đã thực hiện trên hệ thống e-office, dữ liệu và quy trình vẫn chưa đồng bộ.
+[TimesNewRomanPSMT 10.0 #000000 x43 y574] Công tác tính lương có nhiều đặc thù: thu nhập của y, bác sĩ gồm nhiều khoản, được tính theo quy chế chi tiêu nội bộ với các chỉ tiêu như hệ số, ngày công trực, giờ làm thêm, doanh thu và chi phí. Dữ liệu nằm ở Hệ thống thông tin bệnh viện (HIS), Kế toán, Nhân sự; một số trường hợp tính thuế thu nhập cá nhân cần đối chiếu thông tin từ nhiều nơi khác. Có kỳ lương, cán bộ phụ trách phải làm đến nửa đêm, tăng ca nhiều ngày để kịp tiến độ.
+[TimesNewRomanPSMT 10.0 #000000 x270 y432] Trước yêu cầu đó, bệnh viện lựa chọn MISA iHOS để chuyển đổi công tác nhân sự theo từng giai đoạn. Cuối năm 2025, Tập đoàn MISA và Bệnh viện Đại học Y Hà Nội ký biên bản ghi nhớ hợp tác toàn diện. Bệnh viện kỳ vọng hai bên phát triển các giải pháp phù hợp với đặc thù ngành y tế, đồng thời nghiên cứu ứng dụng AI để tối ưu luồng khám chữa bệnh và hạn chế quá tải.
+[TimesNewRomanPS-BoldMT 11.0 #000000 x45 y378] Với hơn 3.000 cán bộ, nhân viên, 3 cơ sở khám chữa bệnh và 63 khoa, phòng, Bệnh viện Đại học Y Hà Nội đang từng bước chuyển đổi số công tác nhân sự cùng nền tảng quản trị bệnh viện thông minh MISA iHOS.
+[Barlow-Bold 8.0 #000000 x444 y363] Huyền Anh
+[TimesNewRomanPS-Italic 8.0 #000000 x144 y346] Tập đoàn MISA và Bệnh viện Đại học Y Hà Nội chính thức ký kết hợp tác
+[TimesNewRomanPS-Italic 8.0 #000000 x266 y693] Đoàn lãnh đạo Bệnh viện Đại học Y Hà Nội trải nghiệm robot tại MISA

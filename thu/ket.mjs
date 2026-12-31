@@ -1,0 +1,3 @@
+import { moChrome, ngu } from './cdp.mjs'
+const c=await moChrome({W:1440,H:900}); await c.gui('Debugger.enable'); c.ws.addEventListener('message',e=>{const m=JSON.parse(e.data); if(m.method==='Debugger.paused'){console.log(m.params.callFrames.slice(0,6).map(f=>`${f.functionName} ${f.url.split('/').pop()}:${f.location.lineNumber}:${f.location.columnNumber}`).join('\n'));process.exit()}})
+c.gui('Page.navigate',{url:'http://127.0.0.1:4327'+process.argv[2]}); await ngu(4000); console.log('dừng', await Promise.race([c.gui('Debugger.pause'),ngu(3000).then(()=>'không đáp')])); const v=await Promise.race([c.gui('Page.getLayoutMetrics'),ngu(3000).then(()=>'bố cục không đáp')]); console.log(JSON.stringify(v)?.slice(0,300)); await ngu(3000); process.exit()

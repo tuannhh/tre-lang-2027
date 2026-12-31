@@ -1,0 +1,17 @@
+[Montserrat-Medium 6.0 #000000 x425 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x490 y712] 11
+[Montserrat-Medium 8.0 #217fff x374 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x57 y50] TỪ PHẦN MỀM HỖ TRỢ ĐẾN MÔ HÌNH DOANH NGHIỆP
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x56 y93] TỰ VẬN HÀNH 24/7
+[SanFranciscoDisplay-Re 9.5 #000000 x283 y131] khách hàng, AI Agent tiếp nhận, xử lý tự động các yêu cầu hỗ trợ. Tương tự, trong nhân sự và điều hành, các nhân viên AI có thể hỗ trợ xử lý hồ sơ, tổng hợp báo cáo, phân tích thông tin và cung cấp dữ liệu phục vụ ra quyết định.
+[SanFranciscoDisplay-Re 9.5 #000000 x283 y215] Hướng tới mô hình Agentic Enterprise, MISA tập trung phát triển hệ sinh thái giải pháp phần mềm và các nhân viên AI chuyên biệt cho từng bộ phận, từng nghiệp vụ, giúp doanh nghiệp từng bước tự động hóa quy trình và nâng cao năng lực vận hành. Điểm khác biệt quan trọng là AI không chỉ giúp tiết kiệm chi phí, mà còn tạo điều kiện để doanh nghiệp xử lý khối lượng công việc lớn hơn, phục vụ khách hàng tốt hơn và tạo ra nhiều giá trị hơn với cùng nguồn lực.
+[SanFranciscoDisplay-Re 9.5 #000000 x283 y355] Khi mô hình “Human + AI” được triển khai rộng rãi, con người được giải phóng khỏi các tác vụ lặp lại để tập trung vào chiến lược, sáng tạo và những công việc có giá trị cao hơn. Đây chính là nền tảng để doanh nghiệp bứt phá năng suất lao động, nâng cao năng lực cạnh tranh và hình thành những động lực tăng trưởng mới.
+[Montserrat-Medium 6.0 #000000 x426 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x490 y713] 11
+[SanFranciscoDisplay-Re 51.5 #000000 x55 y117] S
+[SanFranciscoDisplay-Re 9.5 #000000 x84 y130] ự phát triển của AI, đặc biệt là AI Agent, đang mở ra một mô hình vận hành doanh nghiệp hoàn toàn mới: Agentic Enterprise – doanh nghiệp tự vận hành với sự cộng tác giữa con người (human) và AI. Trong mô hình này, mỗi vị trí trong doanh nghiệp đều có thể được hỗ trợ bởi một AI Agent có khả năng tự lập kế hoạch, xử lý tác vụ và phối hợp với các AI Agent khác để giải quyết những công việc phức tạp.
+[SanFranciscoDisplay-Re 9.5 #000000 x57 y270] Khác với mô hình vận hành truyền thống phụ thuộc vào thời gian làm việc của con người, các AI Agent có thể hoạt động liên tục 24/7, không giới hạn bởi ca làm việc, cuối tuần hay ngày lễ. Nhờ đó, doanh nghiệp có
+[SanFranciscoDisplay-Bo 9.5 #f58220 x57 y326] thể duy trì trạng thái “doanh nghiệp không ngủ” – luôn vận hành, luôn phản hồi, luôn tạo ra giá trị.
+[SanFranciscoDisplay-Re 9.5 #000000 x57 y368] Theo định hướng của MISA, các AI Agent sẽ từng bước tham gia vào những nghiệp vụ cốt lõi của doanh nghiệp. Trong bán hàng, AI Agent đảm nhận hoạt động tư vấn và hỗ trợ chốt đơn 24/7. Trong kế toán – tài chính, AI Agent hỗ trợ xử lý hóa đơn, chứng từ, đối chiếu và phân tích dữ liệu. Trong chăm sóc

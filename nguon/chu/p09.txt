@@ -1,0 +1,9 @@
+[Montserrat-Medium 6.0 #000000 x425 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x491 y712] 9
+[Montserrat-Medium 8.0 #217fff x374 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Re 9.5 #000000 x80 y157] Ba định hướng “Tận tâm phụng sự – Làm chủ AI – Phát triển bền vững” thống nhất trong một chiến lược xuyên suốt: lấy trách nhiệm phục vụ làm nền tảng, làm chủ công nghệ để nâng cao giá trị mang lại cho khách hàng và xây dựng năng lực quản trị vững chắc để phát triển lâu dài.
+[SanFranciscoDisplay-Re 9.5 #000000 x80 y213] Bước vào năm 2027, MISA quyết tâm hiện thực hóa chiến lược ấy bằng những kết quả thiết thực: sản phẩm thông minh, hiệu quả hơn; dịch vụ ngày càng chuyên nghiệp, tận tâm hơn; mọi cam kết với khách hàng được thực hiện đến cùng.
+[SanFranciscoDisplay-Re 9.5 #000000 x80 y269] Bởi thước đo quan trọng nhất của MISA phát triển trường tồn không chỉ là quy mô hay tốc độ tăng trưởng, mà còn là sự hài lòng, niềm tin và lựa chọn đồng hành lâu dài của khách hàng, đối tác. Đó chính là giá trị MISA kiên định vun đắp trên hành trình phụng sự xã hội.
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x80 y62] KIÊN ĐỊNH MỘT MỤC TIÊU
+[1FTVVIPNeusharp-Bold 18.0 #1966cc x80 y91] Phát triển MISA từ sự tin tưởng và hài lòng của khách hàng

@@ -1,0 +1,12 @@
+[Montserrat-Bold 8.0 #000000 x487 y712] 37
+[Montserrat-Medium 6.0 #000000 x428 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x417 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x405 y25] TIẾNG VỌNG MISA
+[TimesNewRomanPSMT 10.0 #000000 x100 y344] Xã Bình Tân, tỉnh Đồng Nai đã cấp 95 tài khoản MISA OneAI cho các khối Đảng, chính quyền, Mặt trận Tổ quốc và các tổ chức đoàn thể. Cán bộ đánh giá cao khả năng tích hợp nhiều mô hình AI trên cùng nền tảng, từ đó linh hoạt lựa chọn hoặc kết hợp công cụ theo yêu cầu nhiệm vụ.
+[TimesNewRomanPSMT 10.0 #000000 x100 y414] Trên cơ sở đó, Bình Tân đang từng bước xây dựng trợ lý AI chuyên biệt cho từng lĩnh vực. Mỗi trợ lý được cung cấp tài liệu, dữ liệu và câu lệnh phù hợp với nhiệm vụ phụ trách. Chẳng hạn, trợ lý hỗ trợ lĩnh vực giáo dục có thể được bổ sung tài liệu chuyên ngành để phục vụ tra cứu, tổng hợp thông tin, giúp phản hồi chính xác hơn.
+[TimesNewRomanPSMT 10.0 #000000 x100 y484] Anh Nghiêm Văn Nam, Trưởng phòng Văn hóa - Xã hội xã Bình Tân, cho biết AI có thể hỗ trợ rà soát tờ trình, dự án và hồ sơ chuyên môn có dung lượng lớn, phát hiện điểm chưa thống nhất hoặc nội dung cần lưu ý. Nhóm phụ trách truyền thông cũng sử dụng MISA OneAI để hỗ trợ xây dựng video, hình ảnh và infographic. Một số đơn vị thử nghiệm chuyển ghi âm cuộc họp thành văn bản nhằm giảm thời gian ghi chép, tổng hợp.
+[TimesNewRomanPSMT 10.0 #000000 x100 y568] Xã Bình Tân không chỉ đưa AI đến với cán bộ mà còn hướng tới giúp mỗi người khai thác công cụ hiệu quả với lĩnh vực, nhiệm vụ của mình.
+[TimesNewRomanPSMT 10.0 #000000 x100 y610] Thực tế tại Thanh Nưa, Kiến Xương và Bình Tân cho thấy, khi được hướng dẫn và chia sẻ kinh nghiệm, cán bộ có thể khai thác MISA OneAI phù hợp với từng nhiệm vụ. AI không thay thế cán bộ mà hỗ trợ giải phóng cán bộ khỏi các công việc thủ công, giúp họ có thêm thời gian cho công tác chuyên môn sâu và phục vụ người dân. Từ những bước đi ban đầu ấy, MISA OneAI đang từng bước đồng hành cùng các địa phương trên hành trình chuyển đổi số và làm chủ công nghệ trí tuệ nhân tạo.
+[Montserrat-Bold 20.0 #f74c2e x100 y288] Từng bước xây dựng
+[Montserrat-Bold 16.0 #f74c2e x100 y315] trợ lý AI theo lĩnh vực
+[TimesNewRomanPS-Italic 8.0 #000000 x58 y220] MISA tập huấn, bồi dưỡng chuyên sâu kỹ năng ứng dụng MISA OneAI tại xã Kiến Xương.

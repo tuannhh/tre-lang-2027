@@ -1,0 +1,16 @@
+[Montserrat-Bold 8.0 #000000 x43 y711] 42
+[Montserrat-Medium 6.0 #000000 x64 y709] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x64 y717] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] MISA KÝ SỰ
+[TimesNewRomanPS-BoldMT 10.0 #000000 x44 y273] Tại Công an xã Đông Thạnh (TP. Hồ Chí Minh) và Trung tâm Phục vụ hành chính công xã Long Cang (Tây Ninh), người dân đến làm thủ tục hành chính có thêm một “người hướng dẫn” đặc biệt. Đó là Robot lễ tân MISA, với khả năng giao tiếp, giải đáp thắc mắc và hướng dẫn chuẩn bị hồ sơ. Sự hiện diện của robot đang mang đến những thay đổi thiết thực trong cách thức phục vụ người dân ngay từ cấp cơ sở.
+[TimesNewRomanPS-BoldMT 14.0 #000000 x43 y334] Người dân không còn phải xếp hàng chỉ để hỏi thủ tục
+[TimesNewRomanPSMT 52.3 #243d97 x42 y368] M
+[TimesNewRomanPSMT 10.0 #000000 x88 y384] ỗi ngày, bộ phận một cửa Công an xã Đông Thạnh tiếp đón hàng trăm lượt người dân đến liên hệ giải quyết công việc. Cần chuẩn bị những giấy tờ gì? Nộp hồ sơ tại đâu? Lệ phí bao nhiêu và bao lâu được nhận kết quả? Những câu hỏi quen thuộc ấy có thể lặp lại nhiều lần trong ngày, chiếm không ít thời gian của cán bộ, nhất là vào các khung giờ cao điểm.
+[TimesNewRomanPSMT 10.0 #000000 x43 y650] Kể từ khi Robot lễ tân MISA được đưa vào vận hành, người dân có thể chủ động tìm hiểu những thông tin cần thiết ngay khi đến liên hệ. Thông qua trao đổi trực tiếp với robot, người dân được hướng dẫn lấy số thứ
+[TimesNewRomanPSMT 10.0 #000000 x270 y336] tự, đến đúng quầy tiếp nhận và tra cứu thông tin về thành phần hồ sơ, lệ phí, thời hạn giải quyết của từng thủ tục. Việc nắm rõ các yêu cầu ngay từ đầu giúp người dân chuẩn bị giấy tờ đầy đủ hơn, hạn chế phải đi lại, bổ sung hồ sơ nhiều lần.
+[TimesNewRomanPSMT 10.0 #000000 x270 y566] Theo anh Sơn Hải, Công an viên Công an xã Đông Thạnh, một trong những thay đổi đáng ghi nhận là người dân đã có thêm sự chủ động, thoải mái khi
+[TimesNewRomanPS-Italic 10.0 #000000 x270 y608] tìm hiểu thông tin. “Trước đây, người dân muốn hỏi thủ tục phải xếp hàng chờ cán bộ hướng dẫn, một số người, đặc biệt là người lớn tuổi, còn e ngại khi đặt câu hỏi. Nay người dân có thể hỏi trực tiếp Robot và nhận được câu trả lời ngay. Điều này giúp công tác tiếp đón thuận tiện, thân thiện hơn và góp phần nâng cao sự hài lòng của người dân”, anh Hải chia sẻ.
+[TimesNewRomanPS-Italic 8.0 #000000 x61 y622] Robot lễ tân MISA được triển khai tại bộ phận một cửa Công an xã Đông Thạnh
+[TimesNewRomanPS-Italic 8.0 #000000 x301 y543] Robot lễ tân MISA hỗ trợ hướng dẫn người dân tại xã Đông Thạnh
+[Montserrat-SemiBold 8.0 #ffffff x56 y24] TIẾNG VỌNG MISA
+[Barlow-Bold 8.0 #000000 x447 y258] Kim Ngân

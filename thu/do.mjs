@@ -1,0 +1,3 @@
+import { moChrome, ngu } from './cdp.mjs'
+const t=Date.now(),l=(...a)=>console.log(((Date.now()-t)/1000).toFixed(1),...a); const c=await moChrome({W:1440,H:900}); l('mở'); const han=(p,n)=>Promise.race([p,ngu(4000).then(()=>'KẸT '+n)])
+l(JSON.stringify(await han(c.gui('Page.navigate',{url:'http://127.0.0.1:4327'+process.argv[2]}),'đi'))?.slice(0,90)); await ngu(1500); l(await han(c.js('document.readyState+" "+performance.getEntriesByType("resource").filter(r=>!r.responseEnd).length'),'js')); l(await han(c.js('document.documentElement.scrollHeight'),'bố cục')); await c.gui('Page.bringToFront'); l(await han(c.js('new Promise(r=>requestAnimationFrame(()=>r("khung hình")))'),'raf')); l(await han(c.chup('thu/anh/thu.jpg'),'chụp')); l(c.loi); process.exit()

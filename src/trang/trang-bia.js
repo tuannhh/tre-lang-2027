@@ -1,0 +1,34 @@
+import { D, MUC, GIONG, anh, icon, kd, kt, esc, tieuDe, phut, lienKet, chuAI, duong } from './chu.js'
+import { quangCao } from './khoi.js'
+import { nutChia, GOC } from './khung.js'
+import { nutNghe } from './trang-bai.js'
+const bai = id => D.bai.find(b => b.id === id), qc = id => quangCao(D.qc.find(q => q.id === id))
+const tg = b => GIONG[b.id] ? `<time>${icon('nghe')}${phut(GIONG[b.id].s)}</time>` : ''
+const theBai = (b, { lop = '', co = 'nua', mota = false } = {}) => `<a class="tb ${lop}" href="${lienKet(b)}" style="--mau:${b.mau}"><span class="tb-anh">${anh(b.anh, '', { co })}</span><span class="tb-chu"><b>${kt(b.ten)}</b>${mota ? `<span class="tb-mota">${kd(mota)}</span>` : ''}<span class="tb-duoi">${b.nguoi || b.tg ? `<i>${kd(b.nguoi ? b.nguoi[0] : b.tg)}</i>` : ''}${tg(b)}</span></span></a>`
+// mỗi chuyên mục có một dáng tre 3D riêng (xem src/gl/dang-tre.js)
+const DANG = { 'dinh-huong': 2, 'dau-an': 3, 'tieng-vong': 4, 'ky-su': 5, 'van-hoa': 6 }
+const dauMuc = m => `<header class="mm" id="muc-${m.id}" data-dang="${DANG[m.id]}"><div class="mm-dinh"><div class="mm-chu"><span class="mm-so">${MUC[m.id].so}</span><h2>${kd(m.ten)}</h2><p>${kd(m.mo)}</p></div></div></header>`
+export function dungBia() {
+  const B = Object.fromEntries(D.muc.map(m => [m.id, D.bai.filter(b => b.muc === m.id)])), M = D.muc
+  const tin = bai('dau-an-misa-15-tin-noi-bat'), lua = bai('dieu-gi-giu-ngon-lua-tan-tam-phung-su'), vh = B['van-hoa'][0], ht = bai('mot-thap-ky-hun-duc-ban-linh-ho-tuong-misa'), dc = bai('misa-dat-chuan-van-hoa-kinh-doanh-viet-nam')
+  return `<canvas id="gl" aria-hidden="true"></canvas><div class="mo" id="mo" data-dang="0"><div class="mo-dinh">
+<section class="bia" id="bia" aria-label="Trang bìa"><h1 class="an">Tre Làng, bản tin Tập đoàn MISA, số Tết Đinh Mùi 2027: Bứt tốc trong kỷ nguyên Agentic AI</h1>
+<div class="bia-ten"><p><span>Bản tin</span><span>Tập đoàn MISA</span><span>Số Tết Đinh Mùi 2027</span></p>${anh('chu-trelang', 'Tre Làng', { co: '(min-width:900px) 60vw, 92vw', gap: true, lop: 'l-chu' })}</div>
+<div class="bia-canh">${anh('bia-canh', 'Cán bộ MISA và các nhân sự số cùng xây dựng Chính phủ số, Kinh tế số, Xã hội số', { co: '(min-width:900px) 62vw, 140vw', gap: true, lop: 'l-canh' })}</div>
+<div class="bia-chu"><p class="bc-chinh" aria-hidden="true"><span class="b1">Bứt tốc</span><span class="b2">trong kỷ nguyên</span><span class="b3">Agentic ${chuAI()}</span></p></div>
+<div class="bia-phai"><ul class="bc-ba"><li>Tận tâm phụng sự</li><li>Làm chủ AI</li><li>Phát triển bền vững</li></ul><ul class="bc-tin"><li><a href="/bai/con-nguoi-cung-ai-kien-tao-phuong-thuc-van-hanh-moi">AI đổi mới phương thức vận hành nền hành chính công</a></li><li><a href="/bai/misa-tien-phong-phat-trien-ai-agent">Thúc đẩy “doanh nghiệp không ngủ” cùng AI&nbsp;Agent</a></li><li><a href="/bai/misa-duoc-vinh-danh-asocio-2026">Giải thưởng ASOCIO 2026 doanh nghiệp phát triển AI vì lợi ích cộng đồng</a></li></ul></div>
+<a class="bia-cuon" href="#lang"><i></i><span>Cuộn để mở báo</span></a></section></div></div>
+<section class="lang" id="lang" aria-label="Mục lục" data-dang="1"><div class="lang-dinh"><h2 class="an">Mục lục</h2><ol class="lang-cot">${M.map((m, i) => `<li><a href="#muc-${m.id}" data-cay="${i}"><i>${i + 1}</i><b>${kd(m.ten)}</b><span>${kd(m.mo)}</span></a></li>`).join('')}</ol></div></section>
+<section class="thu" id="thu" data-dang="0" data-sang=".3"><div class="thu-de"><canvas data-canh="de" aria-hidden="true"></canvas>${anh('de-dem', 'Tranh dê vàng xanh và hoa mai của số Tết Đinh Mùi', { co: '(min-width:1000px) 44vw, 80vw', lop: 'de-anh' })}</div><div class="thu-chu"><h2>Thư chúc Tết</h2>${nutNghe('thu-chuc-tet', 'Nghe thư')}<p class="chao" data-t="0">${kd(D.thu.chao)}</p>${D.thu.doan.map((t, i) => `<p data-t="${i + 1}">${kd(t)}</p>`).join('')}<div class="thu-ky" data-t="9"><span>${D.thu.ky[0]}</span><span>${D.thu.ky[1]}</span>${anh('p02-1', 'Chữ ký Tổng Giám đốc Lê Hồng Quang', { co: '220px' })}<b>${D.thu.ky[2]}</b></div></div></section>
+<section class="muc muc-dinh-huong">${dauMuc(M[0])}<div class="ld">${B['dinh-huong'].map((b, i) => `<a class="ld-o ld${i}" href="${lienKet(b)}"><span class="ld-anh">${anh(b.anh + '-tach', `${b.nguoi[1]} ${b.nguoi[0]}`, { co: 'nua' })}</span><span class="ld-chu"><i>${kd(b.nguoi[1])}</i><b>${kd(b.nguoi[0])}</b><span>${kt(b.ten)}</span>${tg(b)}</span></a>`).join('')}</div></section>
+${qc('ava-ban-hang')}
+<section class="muc muc-dau-an">${dauMuc(M[1])}<div class="da"><div class="da-luoi">${B['dau-an'].filter(b => b !== tin).map((b, i) => theBai(b, { lop: 'da' + i, co: i ? 'ba' : 'rong' })).join('')}</div><div class="da-tin"><div class="da-tindau"><h3>15 tin nổi bật</h3><div><button class="tron" data-truot="-1" aria-label="Tin trước">${icon('trai')}</button><button class="tron" data-truot="1" aria-label="Tin sau">${icon('phai')}</button></div></div><ol class="truot" tabindex="0" aria-label="15 tin nổi bật">${tin.noi.map((x, i) => `<li><a href="${lienKet(tin)}#tin-${i + 1}">${anh(x.f, '', { co: 'tin' })}<i>${String(i + 1).padStart(2, '0')}</i><b>${kt(x.t)}</b></a></li>`).join('')}</ol></div></div></section>
+${qc('oneai')}
+<section class="muc muc-tieng-vong">${dauMuc(M[2])}<div class="tv">${B['tieng-vong'].map((b, i) => theBai(b, { lop: 'tv' + i, co: i < 2 ? 'nua' : 'ba', mota: i < 2 ? b.noi[0].t : false })).join('')}</div></section>
+<div class="qc-doi">${qc('amis')}${qc('ihos')}</div>
+<section class="muc muc-ky-su">${dauMuc(M[3])}<div class="ks">${theBai(dc, { lop: 'ks0' })}<a class="ks-lua" href="${lienKet(lua)}"><span class="ks-vong">${lua.noi.filter(x => x.k === 'nguoi').map((x, i) => `<span style="--k:${i}">${anh(x.f + '-tach', x.ten, { co: '170px' })}</span>`).join('')}</span><span class="ks-chu"><b>${kt(lua.ten)}</b><span>${kd(lua.noi[0].t)}</span><span class="tb-duoi"><i>${kd(lua.tg)}</i>${tg(lua)}</span></span></a>${theBai(ht, { lop: 'ks2', co: 'toan' })}</div></section>
+${qc('igov-edu')}
+<section class="muc muc-van-hoa">${dauMuc(M[4])}<div class="vh"><div class="vh-dai" aria-hidden="true">${[0, 1].map(h => `<div class="vh-hang h${h}">${[0, 1].map(() => Array.from({ length: 7 }, (_, i) => anh(`the-thao-${String(i + 1 + h * 7).padStart(2, '0')}`, '', { co: '360px' })).join('')).join('')}</div>`).join('')}</div>${theBai(vh, { lop: 'vh0', co: 'toan', mota: vh.noi[0].t })}</div></section>
+<section class="hst"><div class="hst-anh">${anh('qc-hst', 'Hệ sinh thái kết nối: ngân hàng, thuế, bảo hiểm, VNeID, thương mại điện tử, kế toán', { co: '(min-width:900px) 60vw, 100vw' })}</div><div class="hst-chu"><h2><span>Hệ sinh thái</span> Kết nối toàn diện</h2><p>${kd(D.qc[5].dong)}</p><div class="qc-nut"><a class="nut" href="${D.qc[5].url}" target="_blank" rel="noopener">Đến trang MISA ${icon('ngoai')}</a></div></div></section>
+<section class="chia-bia" data-dang="7"><h2>Gửi Tre Làng đến bạn bè, đồng nghiệp</h2>${nutChia(GOC + '/')}</section>`
+}

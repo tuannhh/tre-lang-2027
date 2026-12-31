@@ -1,0 +1,20 @@
+[Montserrat-Bold 8.0 #000000 x486 y712] 43
+[Montserrat-Medium 6.0 #000000 x428 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x417 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x405 y25] TIẾNG VỌNG MISA
+[TimesNewRomanPS-BoldMT 14.0 #000000 x57 y38] Mở rộng kênh phục vụ ngoài giờ hành chính
+[TimesNewRomanPSMT 10.0 #000000 x57 y80] Tại Công an xã Đông Thạnh, việc ứng dụng trí tuệ nhân tạo (AI) còn được mở rộng từ trụ sở tiếp dân lên môi trường trực tuyến thông qua chatbot tích hợp trên Facebook và Zalo OA của đơn vị. Với khả năng hoạt động 24/7, chatbot hỗ trợ hướng dẫn thủ tục hành chính, tiếp nhận tin báo về an ninh, trật tự và tuyên truyền pháp luật. Người dân có thể tìm hiểu thông tin ngay tại nhà, kể cả ngoài giờ hành chính. Khả năng giao tiếp đa ngôn ngữ cũng tạo thuận lợi cho người nước ngoài khi liên hệ với cơ quan công an.
+[TimesNewRomanPSMT 10.0 #000000 x57 y230] Một điểm đáng chú ý của giải pháp là tính năng huấn luyện trợ lý AI. Cán bộ có thể chủ động bổ sung, cập nhật nội dung trả lời theo các quy định mới mà không cần am hiểu chuyên sâu về công nghệ. Đây là yếu tố thiết thực trong lĩnh vực hành chính công, nơi thông tin hướng dẫn người dân luôn đòi hỏi tính chính xác và kịp thời.
+[TimesNewRomanPS-Italic 10.0 #000000 x57 y338] “Robot AI và Chatbot đảm nhận những phần việc lặp lại ở khâu tiếp đón, hướng dẫn người dân, giúp cán bộ tập trung hơn vào công tác tiếp nhận và giải quyết
+[TimesNewRomanPSMT 10.0 #000000 x57 y380] hồ sơ”, anh Sơn Hải cho biết.
+[TimesNewRomanPS-BoldMT 14.0 #000000 x57 y402] Robot hỗ trợ để có thêm thời gian cho những hồ sơ cần hỗ trợ trực tiếp
+[TimesNewRomanPSMT 10.0 #000000 x57 y444] Tại Tây Ninh, từ cuối tháng 5/2026, xã Long Cang đã triển khai mô hình giải quyết thủ tục hành chính ngoài giờ, đồng thời vận hành thử nghiệm robot lễ tân và kiosk AI tại Trung tâm Phục vụ hành chính công xã.
+[TimesNewRomanPSMT 10.0 #000000 x57 y536] Theo kết quả sơ kết được địa phương công bố vào tháng 10/2026, robot lễ tân đã đón tiếp 925 người dân truy cập, tìm hiểu các thủ tục hành chính. Con số này cho thấy người dân đang từng bước làm quen với hình thức tra cứu thông tin mới ngay tại cơ quan hành chính.
+[TimesNewRomanPSMT 10.0 #000000 x57 y644] Là người trực tiếp tham gia công tác phục vụ hành chính công tại địa phương, chị Hoài Thương - chuyên viên của Trung tâm, nhận thấy sự thay đổi rõ nét
+[TimesNewRomanPSMT 10.0 #000000 x283 y40] trong cách phân bổ thời gian làm việc của cán bộ kể từ khi có Robot lễ tân MISA.
+[TimesNewRomanPSMT 10.0 #000000 x283 y76] Trước đây, với mỗi lượt người dân đến liên hệ, cán bộ thường phải dành thời gian giải đáp những câu hỏi tương tự nhau về giấy tờ, trình tự thực hiện hay lệ phí. Nay, phần lớn những thông tin cơ bản này có thể được tra cứu thông qua robot. “Robot hỗ trợ giải đáp
+[TimesNewRomanPS-Italic 10.0 #000000 x283 y146] những câu hỏi thường gặp, còn cán bộ có thêm thời gian để tập trung vào các trường hợp thực sự cần sự
+[TimesNewRomanPSMT 10.0 #000000 x283 y174] hỗ trợ trực tiếp”, chị Hoài Thương chia sẻ. . Khoảng thời gian tiết kiệm được từ những công việc lặp lại giúp cán bộ tập trung hơn vào khâu tiếp nhận, kiểm tra, xử lý hồ sơ và hướng dẫn các trường hợp có vướng mắc về thủ tục. Theo chị Hoài Thương, đây là một bước tiến trong ứng dụng công nghệ vào cải cách hành chính tại địa phương.
+[TimesNewRomanPSMT 10.0 #000000 x283 y290] Từ Đông Thạnh đến Long Cang, hiệu quả bước đầu của Robot lễ tân MISA được thể hiện qua những thay đổi gần gũi với đời sống thường ngày. Người dân có thể chủ động tìm hiểu thủ tục, bớt thời gian chờ đợi. Cán bộ có thêm thời gian lắng nghe, giải đáp và hỗ trợ từng trường hợp cụ thể.
+[TimesNewRomanPSMT 10.0 #000000 x283 y384] Trong hành trình đưa trí tuệ nhân tạo vào hoạt động hành chính cơ sở, đó cũng là một giá trị đáng ghi nhận của công nghệ – cán bộ có thêm thời gian để phục vụ nhân dân tốt hơn.
+[TimesNewRomanPS-Italic 8.0 #000000 x273 y682] Robot lễ tân MISA hỗ trợ người dân tìm hiểu thông tin thủ tục tại Trung tâm Phục vụ hành chính công xã Long Cang

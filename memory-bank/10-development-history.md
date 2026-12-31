@@ -1,0 +1,32 @@
+# 10. Lịch sử phát triển
+
+### 1. Dựng e-magazine số Tết Đinh Mùi 2027 (30/12/2026)
+
+**Yêu cầu:** trang e-magazine phong cách công nghệ, hình chủ đạo lấy từ bìa in, giữ nguyên chữ và ảnh, ít nhất ngang trang Dấu ấn MISA.
+
+**Đã làm:** toàn bộ trang bìa 3D, 22 bài, sơ đồ động, giọng đọc, chia sẻ, banner quảng cáo, nén ảnh.
+
+**Phối hợp:**
+- Codex: vẽ nền bìa, 5 cảnh chuyên mục, cây tre; dựng AVA và thành phố 3D; soát chữ một phần.
+- Antigravity: soát chữ các trang tin và trang cuối.
+- Claude: phần còn lại, ghép và kiểm tra.
+
+**Why:** yêu cầu trực tiếp của người phụ trách.
+
+### 2. Dùng ảnh từ bản in chất lượng cao (30/12/2026)
+
+**Đã làm:** đổi màu CMYK sang RGB theo hồ sơ màu trong tệp in, lệch 1 đến 3 trên thang 255 so với bản web.
+**Why:** người phụ trách gửi bản in vì ảnh nét hơn.
+
+### 3. Font Inter, vẽ lại sơ đồ có chuyển động (30/12/2026)
+
+**Đã làm:** Inter cho tiêu đề và nội dung, giãn chữ và giãn dòng theo từng cấp; đo tương phản tự động; giữ cụm từ khi ngắt dòng.
+**Why:** góp ý trực tiếp của người phụ trách.
+
+### 4. Vẽ lại toàn bộ hình ảnh nền: "Lũy tre ánh sáng" (31/12/2026)
+
+**Yêu cầu:** bản đầu "màu mè, sến súa". Cần công nghệ, đơn giản, sang trọng, tinh tế. Chỉ phải giữ ảnh và chữ, nền được đổi cho đồng nhất.
+
+**Đã làm:** bỏ thành phố 3D, tre nhiều màu, AVA 3D, cúp vàng, 5 tranh chuyên mục của Codex. Thay bằng một cảnh ánh sáng duy nhất chạy suốt trang (tệp 06). Tách chân dung khỏi mảng nền màu. Dê ở thư chúc Tết đổi thành nét sáng trên nền tối.
+
+**Why:** góp ý trực tiếp của người phụ trách. Trang Dấu ấn MISA là tham khảo về cách làm, không phải mẫu để chép.

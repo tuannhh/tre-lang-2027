@@ -1,0 +1,40 @@
+[Montserrat-Medium 6.0 #000000 x425 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x488 y712] 19
+[Montserrat-Medium 8.0 #217fff x374 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Se 9.5 #25408f x77 y43] Năm 2027, AI trở thành một lực lượng lao động mới: bên cạnh con người, doanh nghiệp có thêm những “nhân sự số” – các AI Agent – cùng làm việc. Với khách hàng của MISA, đó là cách để làm được nhiều việc hơn với cùng một nguồn lực, phục vụ khách hàng nhanh hơn và ra quyết định dựa trên số liệu kịp thời.
+[SanFranciscoDisplay-Re 9.5 #000000 x76 y187] AI thông thường chủ yếu trả lời câu hỏi của con người, còn AI Agent được giao mục tiêu hoặc nhiệm vụ cụ thể, như tư vấn khách hàng hay theo dõi và thu hồi công nợ. AI Agent có thể tự lập kế hoạch, chủ động thực hiện công việc và chỉ cần con người can thiệp khi cần thiết. Vì vậy, AI Agent được xem như một “nhân sự số” có khả năng làm việc tự chủ.
+[SanFranciscoDisplay-Re 9.5 #000000 x76 y436] Bán hàng, chăm sóc khách hàng, tuyển dụng là những việc tốn nhiều công sức nhất khi làm việc với bên ngoài; chậm một nhịp có thể mất một đơn hàng. Đây là nơi AI Agent tạo khác biệt rõ nhất.
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x75 y129] AI và AI AGENT
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x75 y158] CÓ MẶT TRONG MỌI SẢN PHẨM MISA
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x75 y381] NHÂN SỰ SỐ LÀM VIỆC
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x75 y409] VỚI KHÁCH HÀNG, ỨNG VIÊN, ĐỐI TÁC
+[SanFranciscoDisplay-Bo 12.0 #4060ac x163 y473] Vì sao nên dùng AI Agent trong bán hàng?
+[1FTVVIPNeusharp-Bold 11.0 #ffffff x80 y107] 01. XU HƯỚNG TRỌNG TÂM
+[1FTVVIPNeusharp-Bold 11.0 #ffffff x80 y354] 02 · CHUYỂN DỊCH BÊN NGOÀI
+[TimesNewRomanPS-Italic 8.0 #000000 x100 y693] Nguồn: Salesforce, State of Sales 2026.
+[SanFranciscoDisplay-Re 9.5 #000000 x283 y188] Đây là định hướng đầu tư trọng tâm của MISA, có mặt trong toàn bộ sản phẩm, dịch vụ. Khách hàng không phải mua thêm phần mềm riêng, không mất công tích hợp phức tạp hay cần đội ngũ công nghệ: nhân sự số có sẵn ngay trong ứng dụng đang dùng, cho cả nhu cầu bên ngoài lẫn bên trong doanh nghiệp.
+[SanFranciscoDisplay-Bo 9.5 #0c205d x104 y308] Thiết kế sẵn
+[SanFranciscoDisplay-Re 9.5 #000000 x104 y320] cho từng nghiệp vụ.
+[SanFranciscoDisplay-Bo 9.5 #0c205d x244 y308] Tích hợp ngay
+[SanFranciscoDisplay-Re 9.5 #000000 x244 y322] trong ứng dụng sẵn có.
+[SanFranciscoDisplay-Bo 9.5 #ffffff x380 y308] Bật lên là dùng
+[SanFranciscoDisplay-Re 9.5 #ffffff x380 y322] không cần rành kỹ thuật.
+[Montserrat-ExtraBold 10.0 #ffffff x269 y499] VS
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x118 y500] Nhân viên tư vấnAI Agent bán hàng
+[SanFranciscoDisplay-Re 9.0 #000000 x78 y520] Đào tạo từng người, người mới lại bắt đầu từ đầu
+[SanFranciscoDisplay-Re 9.0 #000000 x78 y550] Làm theo ca, theo kíp; ngoài giờ khó phản hồi
+[SanFranciscoDisplay-Re 9.0 #000000 x78 y582] Phụ thuộc người mới hay người cũ
+[SanFranciscoDisplay-Re 9.0 #000000 x78 y609] Dễ bỏ lỡ khách khi quá tải
+[SanFranciscoDisplay-Re 9.0 #ffffff x312 y524] Đào tạo một lần ban đầu, dùng lâu dài
+[SanFranciscoDisplay-Re 9.0 #ffffff x312 y552] Liên tục 24/7, cả ngày nghỉ, lễ Tết
+[SanFranciscoDisplay-Re 9.0 #ffffff x312 y578] Đồng đều theo chuẩn tư vấn của doanh nghiệp
+[SanFranciscoDisplay-Re 9.0 #ffffff x312 y608] Không bỏ lỡ khách, tăng doanh số
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x259 y525] Đào tạo
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x254 y552] Thời gian
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x250 y580] Chất lượng
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x257 y611] Kết quả
+[SanFranciscoDisplay-Bo 20.0 #0b1f5c x64 y631] 87% 1,7 lần94%
+[SanFranciscoDisplay-Re 9.0 #000000 x64 y654] tổ chức bán hàng đã dùng AI trong công việc.
+[SanFranciscoDisplay-Re 9.0 #000000 x210 y654] đội bán hàng dẫn đầu dùng AI Agent nhiều hơn đội gặp khó.
+[SanFranciscoDisplay-Re 9.0 #000000 x353 y654] lãnh đạo bán hàng đã dùng AI Agent cho rằng Agent là thiết yếu để đáp ứng nhu cầu kinh doanh.

@@ -1,0 +1,15 @@
+[SVN-HemiHead 24.0 #1966cc x228 y68] MỤC LỤC
+[SVN-Aguda 48.0 #1966cc x200 y112] 4 22
+[SVN-Aguda 48.0 #1966cc x161 y279] 35
+[SVN-Aguda 48.0 #1966cc x162 y372] 50
+[SVN-Aguda 48.0 #1966cc x161 y467] 56
+[SVN-AgudaBold 20.0 #58595b x257 y204] Dấu ấn MISA
+[SVN-AgudaBold 20.0 #58595b x257 y121] Định hướng phát triển
+[SVN-AgudaBold 20.0 #58595b x257 y290] Tiếng vọng MISA
+[SVN-AgudaBold 20.0 #58595b x257 y388] MISA Ký sự
+[SVN-AgudaBold 20.0 #58595b x257 y476] Văn hoá thể thao
+[SanFranciscoDisplay-Re 9.0 #333333 x258 y149] Tầm nhìn và những định hướng chiến lược của MISA trong kỷ nguyên AI, mở ra phương thức làm việc, quản trị và vận hành mới cho các doanh nghiệp, tổ chức.
+[SanFranciscoDisplay-Re 9.0 #333333 x258 y233] Nhìn lại những dấu mốc nổi bật trong hành trình đổi mới sáng tạo, làm chủ công nghệ và khẳng định vị thế của MISA trong nước và trên trường quốc tế.
+[SanFranciscoDisplay-Re 9.0 #333333 x258 y321] Từ công sở đến trường học, bệnh viện và doanh nghiệp, những câu chuyện thực tế của khách hàng cho thấy giá trị của công nghệ qua từng đổi thay trong công việc hằng ngày.
+[SanFranciscoDisplay-Re 9.0 #333333 x258 y418] Phía sau những sản phẩm, dịch vụ là câu chuyện về văn hóa, bản lĩnh và những nguồn lực nuôi dưỡng tinh thần tận tâm phụng sự của người MISA.
+[SanFranciscoDisplay-Re 9.0 #333333 x258 y506] Những sắc màu của đời sống tinh thần, nơi người MISA cùng rèn luyện, gắn kết, theo đuổi đam mê và tiếp thêm năng lượng cho hành trình phía trước.

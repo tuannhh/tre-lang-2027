@@ -1,0 +1,20 @@
+[Montserrat-Bold 8.0 #000000 x43 y711] 50
+[Montserrat-Medium 6.0 #000000 x64 y709] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x64 y717] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] MISA KÝ SỰ
+[Barlow-Bold 21.0 #ed4762 x181 y48] MISA ĐẠT CHUẨN
+[Barlow-Bold 28.0 #034ea2 x55 y70] VĂN HÓA KINH DOANH VIỆT NAM
+[Barlow-Bold 21.0 #034ea2 x118 y106] Ở CẤP ĐỘ CAO NHẤT – DẪN DẮT
+[TimesNewRomanPSMT 52.3 #ed4762 x42 y205] L
+[TimesNewRomanPSMT 10.0 #000000 x74 y221] ễ vinh danh diễn ra ngày 08/11/2026 tại Hà Nội, trong khuôn khổ Diễn đàn quốc gia thường niên “Văn hóa với doanh nghiệp”, nhân kỷ niệm 10 năm Ngày Văn hóa doanh nghiệp Việt Nam và Cuộc vận động “Xây dựng văn hóa doanh nghiệp Việt Nam”.
+[TimesNewRomanPSMT 10.0 #000000 x42 y313] Chương trình do Hiệp hội Phát triển Văn hóa doanh nghiệp Việt Nam (VNABC) tổ chức dưới sự chỉ đạo của Bộ Văn hóa, Thể thao và Du lịch (VH, TT & DL), Bộ Công Thương và Ban Tổ chức triển khai Cuộc vận động (Ban tổ chức 248), với sự tham dự của đại diện nhiều bộ, ngành cùng hơn 400 doanh nghiệp.
+[TimesNewRomanPSMT 10.0 #000000 x42 y404] Phát biểu tại Diễn đàn, Ủy viên Trung ương Đảng, Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch Lâm Thị Phương Thanh nhấn mạnh yêu cầu đưa văn hóa kinh doanh trở thành năng lực quản trị và động lực phát triển của doanh nghiệp.
+[TimesNewRomanPSMT 10.0 #000000 x42 y652] Theo bộ tiêu chí mới năm 2026, bên cạnh các điều kiện bắt buộc về tuân thủ pháp luật, doanh nghiệp được đánh giá trên năm nhóm tiêu chí về lãnh đạo và
+[TimesNewRomanPSMT 10.0 #000000 x269 y222] văn hóa tổ chức, bản sắc dân tộc trong kinh doanh, đạo đức kinh doanh, trách nhiệm xã hội, khả năng lan tỏa và tiếp biến văn hóa kinh doanh. MISA được công nhận ở tầng Dẫn dắt, cao nhất trong ba tầng Cơ bản, Tiến bộ và Dẫn dắt.
+[TimesNewRomanPSMT 10.0 #000000 x269 y298] Suốt hơn ba thập kỷ phát triển, MISA luôn kiên định với sứ mệnh “Phụng sự xã hội”. Những giá trị “Tin cậy – Tiện ích – Tận tình” đã trở thành nền tảng trong quản trị, phát triển con người và định hướng sáng tạo các sản phẩm công nghệ phục vụ khách hàng, cộng đồng và đất nước.
+[TimesNewRomanPSMT 10.0 #000000 x269 y556] Cũng tại Diễn đàn, bà Đinh Thị Thúy - Phó Chủ tịch HĐQT MISA, vinh dự nhận Bằng khen của Bộ Văn hóa, Thể thao và Du lịch, ghi nhận những đóng góp tích cực trong Cuộc vận động “Xây dựng văn hóa doanh nghiệp Việt Nam”.
+[TimesNewRomanPSMT 10.0 #000000 x269 y636] Sự ghi nhận ở cấp độ Dẫn dắt là niềm tự hào, đồng thời là động lực để MISA tiếp tục phát huy bản sắc văn hóa, tiên phong đổi mới sáng tạo và góp phần lan tỏa những giá trị tốt đẹp của văn hóa kinh doanh Việt Nam.
+[TimesNewRomanPS-BoldMT 11.0 #000000 x44 y153] Bốn năm sau khi được công nhận là “Doanh nghiệp đạt chuẩn văn hóa kinh doanh Việt Nam” năm 2022, Tập đoàn MISA tiếp tục được vinh danh ở cấp độ cao nhất của chương trình năm 2026 – Dẫn dắt. Đây là dấu mốc ý nghĩa, ghi nhận những nỗ lực bền bỉ của MISA trong hành trình xây dựng và lan tỏa văn hóa doanh nghiệp.
+[Barlow-Bold 8.0 #000000 x439 y134] Ngà Nguyễn
+[TimesNewRomanPS-Italic 8.0 #000000 x59 y622] Toàn cảnh Diễn đàn quốc gia thường niên “Văn hóa với doanh nghiệp” năm 2026
+[TimesNewRomanPS-Italic 8.0 #000000 x270 y510] MISA nhận danh hiệu “Doanh nghiệp đạt chuẩn văn hóa kinh doanh Việt Nam” năm 2026 từ bà Trịnh Thị Thủy – Thứ trưởng Bộ VH, TT & DL và ông Hồ Anh Tuấn – Trưởng Ban tổ chức 248, Chủ tịch VNABC

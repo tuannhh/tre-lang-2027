@@ -1,0 +1,12 @@
+[Verdana-Bold 8.0 #000000 x42 y713] 32
+[Montserrat-Medium 6.0 #000000 x64 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x64 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] DẤU ẤN MISA
+[Verdana-Bold 8.0 #ffffff x39 y709] 32
+[Montserrat-Bold 8.0 #1966cc x38 y19] DẤU ẤN MISA
+[Montserrat-Bold 5.5 #ffffff x59 y715] SỐ TẾT QUÝ TỴ 2025
+[Montserrat-Medium 6.0 #ffffff x59 y708] TRE LÀNG MISA
+[Verdana-Bold 8.0 #ffffff x43 y710] 32
+[Montserrat-Medium 6.0 #ffffff x65 y709] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #ffffff x65 y717] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #ffffff x57 y22] DẤU ẤN MISA

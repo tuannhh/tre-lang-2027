@@ -1,0 +1,12 @@
+[Montserrat-Medium 6.0 #000000 x425 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x488 y712] 13
+[Montserrat-Medium 8.0 #217fff x374 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Re 9.5 #000000 x56 y431] Bước vào năm 2027, MISA tiếp tục định hướng phát triển hệ sinh thái AI Agent chuyên biệt cho từng vị trí, từng lĩnh vực và từng quy mô doanh nghiệp, hướng tới mục tiêu giúp mọi doanh nghiệp Việt Nam, dù lớn hay nhỏ, đều có cơ hội tiếp cận mô hình Agentic Enterprise.
+[SanFranciscoDisplay-Re 9.5 #000000 x56 y529] Đây cũng là nền tảng để hiện thực hóa mô hình doanh nghiệp 01 người vận hành mà Nghị quyết số 86/NQ-CP về “Chiến lược quốc gia về khởi nghiệp sáng tạo” đã được Chính phủ ban hành.
+[SanFranciscoDisplay-Re 9.5 #000000 x56 y599] Theo lộ trình phát triển, MISA sẽ tiếp tục mở rộng hệ sinh thái AI Agent trong năm 2027, bao phủ các nghiệp vụ trọng yếu của doanh nghiệp. Ngay trong quý I/2027, MISA dự kiến ra mắt các nhân viên AI hỗ trợ khách hàng, chấm công, tiền lương, văn thư, quản lý dữ liệu, sản xuất, kho hàng, mua hàng và quản lý tài nguyên,.... Sang quý II/2027, hệ sinh thái tiếp tục được
+[SanFranciscoDisplay-Re 9.5 #000000 x283 y431] bổ sung các AI Agent chuyên biệt trong nhân sự, hỗ trợ công nghệ thông tin và đánh giá nhân viên. Cùng với các nhân viên AI đã và đang được phát triển trong lĩnh vực bán hàng, kế toán, tài chính và điều hành, MISA hướng tới hình thành hệ sinh thái nhân viên AI toàn diện, có khả năng phối hợp thực hiện công việc xuyên suốt các bộ phận. Qua đó, doanh nghiệp có thể từng bước giao những nhiệm vụ phù hợp cho AI, tiến gần hơn tới mô hình doanh nghiệp tự vận hành 24/7.
+[SanFranciscoDisplay-Re 9.5 #000000 x283 y571] MISA kêu gọi cộng đồng doanh nghiệp mạnh dạn thay đổi tư duy, chủ động ứng dụng AI vào các nghiệp vụ cụ thể và bắt đầu từ những bài toán thiết thực nhất trong vận hành hằng ngày. Đồng thời, MISA kỳ vọng khi các doanh nghiệp Việt Nam được nâng cao năng lực bằng AI, năng suất lao động quốc gia sẽ được cải thiện, năng lực cạnh tranh của nền kinh tế sẽ được củng cố và mục tiêu tăng trưởng hai con số của đất nước sẽ có thêm động lực mạnh mẽ để hiện thực hóa.
+[1FTVVIPNeusharp-Bold 14.0 #1966cc x57 y377] THÚC ĐẨY NĂNG SUẤT & NĂNG LỰC TĂNG TRƯỞNG
+[1FTVVIPNeusharp-Bold 18.0 #1966cc x58 y398] CỦA DOANH NGHIỆP VIỆT
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x57 y346] PHỔ CẬP AI AGENT

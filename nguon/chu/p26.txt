@@ -1,0 +1,14 @@
+[Verdana-Bold 8.0 #000000 x42 y713] 26
+[Montserrat-Medium 6.0 #000000 x64 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x64 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] DẤU ẤN MISA
+[TimesNewRomanPSMT 52.3 #0f4746 x43 y356] N
+[TimesNewRomanPSMT 10.0 #333333 x81 y371] gày 16/10/2026, hai nền tảng số MISA AMIS và MISA ASP đã được vinh danh tại Lễ công bố sản phẩm đạt Thương hiệu quốc gia Việt Nam 2026. Đây là sự ghi nhận cho những đóng góp và thành tựu nổi bật của MISA trong lĩnh vực công nghệ thông tin, đồng thời khẳng định năng lực của các giải pháp số Việt trong tiến trình chuyển đổi số quốc gia.
+[TimesNewRomanPSMT 10.0 #333333 x43 y488] Dấu ấn này được tạo nên từ năng lực công nghệ và những giá trị thiết thực mà các nền tảng MISA mang lại cho cộng đồng doanh nghiệp. Trong đó, MISA AMIS cung cấp hệ sinh thái quản trị toàn diện, hỗ trợ hơn 500.000 doanh nghiệp vận hành hiệu quả với những kết quả tích cực như tiết kiệm 25% chi phí, tăng 47% năng suất và 32% lợi nhuận. MISA cũng định hướng tích hợp AI Agent nhằm tự động hóa công việc, giảm thao tác lặp lại và nâng cao năng suất. Đây là chìa khóa để hình thành mô hình “doanh nghiệp không ngủ” tự vận hành 24/7, luôn sẵn sàng tiếp nhận thông tin, xử lý công việc và tạo ra giá trị.
+[TimesNewRomanPSMT 10.0 #333333 x43 y664] Bên cạnh đó, MISA ASP đóng vai trò cầu nối giữa các đơn vị kế toán dịch vụ, đại lý thuế với doanh nghiệp và hộ kinh doanh. Nền tảng ứng dụng AI và tự động
+[TimesNewRomanPSMT 10.0 #333333 x270 y372] hóa vào nhiều nghiệp vụ như xử lý hóa đơn, cảnh báo rủi ro, hạch toán và lập tờ khai thuế. Nhờ đó, năng suất kế toán dịch vụ có thể tăng gấp 10 lần, với tới 90% quy trình được tự động hóa.
+[TimesNewRomanPSMT 10.0 #333333 x270 y442] Nối tiếp sự công nhận Thương hiệu quốc gia Việt Nam từ năm 2024, MISA cam kết tiếp tục đổi mới sáng tạo để cung cấp các giải pháp số đột phá, thúc đẩy mạnh mẽ hành trình chuyển đổi số toàn diện cho các tổ chức, doanh nghiệp, cá nhân. Từ đó, cùng góp phần xây dựng nền kinh tế số vững mạnh và phồn thịnh cho đất nước trong kỷ nguyên Agentic AI.
+[Barlow-SemiBold 8.0 #000000 x441 y120] Khánh Linh
+[Montserrat-ExtraBold 20.0 #005c3a x190 y39] MISA TỰ HÀO
+[Montserrat-ExtraBold 23.0 #005c3a x90 y63] LÀ THƯƠNG HIỆU QUỐC GIA
+[Montserrat-ExtraBold 20.0 #ffffff x182 y95] VIỆT NAM 2026

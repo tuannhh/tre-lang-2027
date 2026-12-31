@@ -1,0 +1,35 @@
+[Montserrat-Medium 6.0 #000000 x425 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x488 y712] 21
+[Montserrat-Medium 8.0 #217fff x374 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Bo 9.0 #4060ac x77 y154] Ví dụ tiêu biểu – Agent kế toán:
+[SanFranciscoDisplay-He 18.0 #4060ac x77 y165] KẾ TOÁN TỰ VẬN HÀNH
+[SanFranciscoDisplay-Re 9.5 #000000 x77 y194] Trước đây: mua phần mềm kế toán để bạn làm việc. Từ 2027: mua phần mềm kế toán làm việc cho bạn.
+[SanFranciscoDisplay-Re 9.5 #000000 x80 y488] Khi nhân sự số đảm nhận việc lặp lại, con người không bị thay thế mà được nâng tầm để làm việc giá trị cao hơn. Người kế toán là ví dụ rõ nhất; với các vị trí như bán hàng, chăm sóc khách hàng, nhân sự, mỗi người cũng cần nắm bắt kỹ năng và công cụ AI để chuyển dịch tương ứng.
+[SanFranciscoDisplay-Re 9.5 #000000 x67 y667] AI Agent là xu hướng mọi doanh nghiệp cần chuyển dịch. MISA đồng hành bằng giải pháp AI tích hợp sẵn, dễ
+[SanFranciscoDisplay-Bo 9.5 #000000 x67 y681] dùng, đúng tinh thần “Tận tâm phụng sự – Làm chủ AI – Phát triển bền vững”.
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x81 y431] MỖI NGƯỜI LAO ĐỘNG CẦN
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x81 y453] LÀM MỚI KỸ NĂNG CỦA MÌNH
+[1FTVVIPNeusharp-Bold 11.0 #ffffff x85 y406] 04 · CON NGƯỜI DỊCH CHUYỂN
+[SanFranciscoText-Itali 7.0 #000000 x73 y377] AVA phân tích dữ liệu và gợi ý việc nên tự động hóa
+[SanFranciscoDisplay-Bo 9.5 #1966cc x292 y281] KHÁCH HÀNG ĐƯỢC GÌ?
+[SanFranciscoDisplay-Re 9.5 #000000 x292 y295] Tiết kiệm công sức: Agent đảm nhận phần việc lặp lại mỗi ngày. Giảm sai sót: AI phát hiện, cảnh báo chênh lệch trước khi thành lỗi. Số liệu luôn sẵn sàng: lãnh đạo ra quyết định nhanh hơn.
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x118 y547] Thời thủ côngThời tự vận hành
+[SanFranciscoDisplay-Re 9.0 #000000 x76 y572] Nhập liệu, ghi chép, hạch toán thủ công
+[SanFranciscoDisplay-Re 9.0 #000000 x76 y601] Người trực tiếp thực hiện
+[SanFranciscoDisplay-Re 9.0 #000000 x76 y630] Nắm vững nghiệp vụ
+[SanFranciscoDisplay-Re 9.0 #ffffff x327 y573] Kích hoạt, thiết lập, vận hành Agent kế toán
+[SanFranciscoDisplay-Re 9.0 #ffffff x327 y599] Kiểm tra, giám sát, tư vấn vận hành
+[SanFranciscoDisplay-Re 9.0 #ffffff x327 y626] Nghiệp vụ + công nghệ, nâng tỷ lệ tự động hóa
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x253 y573] Công việc
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x262 y600] Vai trò
+[SanFranciscoDisplay-Bo 10.0 #0b1f5c x259 y630] Kỹ năng
+[SanFranciscoDisplay-Bo 12.0 #4060ac x75 y49] Doanh nghiệp cần làm gì?
+[SanFranciscoDisplay-Bo 9.5 #217fff x70 y77] 01. Rà soát
+[SanFranciscoDisplay-Re 9.5 #000000 x70 y91] tìm những việc lặp lại, tốn thời gian có thể giao cho Agent.
+[SanFranciscoDisplay-Bo 9.5 #d71920 x367 y77] 03. Dịch chuyển
+[SanFranciscoDisplay-Re 9.5 #000000 x367 y91] bắt đầu từ việc tốn công nhất, đo năng suất rồi mở rộng.
+[SanFranciscoDisplay-Bo 9.5 #f58220 x217 y77] 02. Lựa chọn
+[SanFranciscoDisplay-Re 9.5 #000000 x217 y91] tự xây dựng, huấn luyện Agent theo đặc thù riêng, hoặc dùng Agent dựng sẵn của MISA, chỉ cần chọn và kích hoạt.
+[SanFranciscoDisplay-Re 9.5 #000000 x77 y213] Phần mềm kế toán MISA chuyển dịch theo dạng Agent: các Agent kế toán tự nhập liệu, hạch toán, đối chiếu và xử lý công việc hằng ngày. Kế toán chỉ tham gia ở những bước cần thiết để kiểm soát kết quả.
+[SanFranciscoDisplay-Re 9.5 #000000 x283 y213] Từ dữ liệu thực tế của từng doanh nghiệp, trợ lý AVA Kế toán tự phân tích, gợi ý việc có thể tự động hóa và số ngày công tiết kiệm được. Người dùng chỉ cần bật kết nối theo gợi ý.

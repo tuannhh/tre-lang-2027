@@ -1,0 +1,17 @@
+[Montserrat-Bold 8.0 #000000 x486 y712] 47
+[Montserrat-Medium 6.0 #000000 x428 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x417 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x405 y25] TIẾNG VỌNG MISA
+[Barlow-Bold 18.0 #ffffff x82 y49] TRƯỜNG TIỂU HỌC & TRUNG HỌC CƠ SỞ QUANG TRUNG
+[Barlow-SemiBold 8.0 #000000 x57 y328] Đoan Trinh
+[TimesNewRomanPS-BoldMT 10.0 #000000 x59 y347] Từ những bảng Excel và dữ liệu rời rạc, Trường Tiểu học và Trung học cơ sở Quang Trung (xã Quảng Phú, tỉnh Đắk Lắk) từng bước số hóa công tác tài chính, kế toán cùng các phần mềm MISA. Với chị Trần Thị Bảo Châu - kế toán nhà trường, thay đổi không chỉ nằm ở thời gian làm báo cáo đã giảm tải đáng kể, mà còn ở sự thuận tiện và yên tâm trong công việc.
+[TimesNewRomanPSMT 52.3 #684ca0 x57 y457] T
+[TimesNewRomanPSMT 10.0 #000000 x89 y473] rước đây, việc hạch toán, theo dõi thu chi và kiểm kê tài sản chủ yếu thực hiện thủ công trên Excel hoặc các công cụ riêng lẻ. Số liệu phải nhập nhiều lần, đối chiếu mất thời gian và dễ sai sót. Vào mùa quyết toán, kế toán thường phải tăng ca để tổng hợp, rà soát chứng từ và hoàn thiện báo cáo.
+[TimesNewRomanPSMT 10.0 #000000 x59 y567] Năm đầu tiên sau sáp nhập, nhà trường có hơn 1.300 học sinh ở hai cấp học. Quy mô ấy khiến việc lập danh sách thu, theo dõi công nợ và quản lý biên lai càng thêm áp lực.
+[TimesNewRomanPSMT 10.0 #000000 x59 y635] Để tháo gỡ khó khăn, trường đưa các phần mềm Kế toán HCSN MISA Mimosa, MISA iGOV Tài sản và MISA EMIS Khoản thu vào sử dụng đồng bộ. Công tác quản lý khoản thu được xử lý nhanh gọn hơn, thuận tiện cho việc đối chiếu với kế toán.
+[TimesNewRomanPSMT 10.0 #000000 x283 y382] Đồng hành cùng nhà trường, đội ngũ MISA hỗ trợ chuẩn hóa dữ liệu cũ, đưa lên hệ thống và hướng dẫn thao tác theo từng phân hệ. Các buổi tập huấn giúp kế toán không chỉ làm quen với phần mềm mà còn hiểu cách khai thác dữ liệu giữa các nghiệp vụ.
+[TimesNewRomanPSMT 10.0 #000000 x283 y466] Khi gặp vướng mắc, chị Châu được hướng dẫn thông qua các kênh hỗ trợ của MISA. Đặc biệt trong mùa quyết toán, sự nhiệt tình, nhẫn nại của nhân viên MISA giúp công việc không bị gián đoạn.
+[TimesNewRomanPSMT 10.0 #000000 x283 y536] Theo chị Châu, thời gian hạch toán, lập báo cáo tài chính, kiểm kê tài sản và quyết toán đã giảm hơn một nửa so với trước. Việc đối chiếu thuận tiện hơn, lãnh đạo có thể chủ động tra cứu thông tin thu chi, biến động tài sản để phục vụ quản lý.
+[TimesNewRomanPSMT 10.0 #000000 x283 y620] Từ những kết quả ấy, nhà trường đã quyết định đăng ký triển khai thêm phần mềm quản lý tiền lương MISA SalaGov. Với chị Châu, sự đồng hành của MISA giúp giảm áp lực sổ sách, dành thêm thời gian kiểm tra nghiệp vụ và nâng cao chất lượng quản trị tài chính nhà trường.
+[Barlow-Bold 23.0 #ffffff x80 y92] GIẢM HƠN MỘT NỬA THỜI GIAN HẠCH TOÁN CÙNG MISA
+[TimesNewRomanPS-Italic 8.0 #ffffff x68 y296] Chị Trần Thị Bảo Châu - Kế toán Trường Tiểu học và Trung học cơ sở Quang Trung

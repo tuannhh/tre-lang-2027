@@ -1,0 +1,12 @@
+[Montserrat-Bold 8.0 #000000 x42 y712] 6
+[Montserrat-Medium 6.0 #000000 x63 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x63 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Re 9.5 #000000 x76 y497] Theo đó, tận tâm phụng sự phải bắt đầu từ những việc làm cụ thể: tư vấn trung thực, đúng nhu cầu; cung cấp sản phẩm và dịch vụ đúng cam kết; chủ động lắng nghe phản hồi; hỗ trợ kịp thời và giải quyết đến cùng những vấn đề khách hàng gặp phải.
+[SanFranciscoDisplay-Re 9.5 #000000 x76 y553] Điều khách hàng cần không chỉ là giải pháp công nghệ, mà còn là sự an tâm khi lựa chọn, sử dụng sản phẩm dịch vụ của MISA. Mỗi yêu cầu được xử lý thấu đáo, mỗi cam kết được thực hiện đầy đủ chính là cơ sở để xây dựng niềm tin lâu dài về MISA.
+[SanFranciscoDisplay-Re 9.5 #000000 x76 y609] Đặc biệt, sự hài lòng của khách hàng cần được coi là thước đo xuyên suốt hoạt động của toàn Tập đoàn. Từ nghiên cứu sản phẩm, phát triển công nghệ đến tư vấn, bán hàng và hỗ trợ sau bán, mọi hoạt động đều phải hướng tới nâng cao trải nghiệm và giá trị khách hàng nhận được. Với MISA, tăng trưởng chỉ thực sự có ý nghĩa khi đi cùng sự hài lòng, tin tưởng và lựa chọn đồng hành lâu dài của các đối tác, khách hàng.
+[SanFranciscoDisplay-Re 9.5 #000000 x75 y151] Thông điệp được Chủ tịch HĐQT Lữ Thành Long đặc biệt nhấn mạnh là yêu cầu đưa văn hóa tận tâm phụng sự trở thành chuẩn mực hành động trong toàn Tập đoàn.
+[SVN-AgudaBold 13.0 #ffffff x292 y230] Lời hứa về sứ mệnh phụng sự xã hội của MISA chỉ có ý nghĩa khi chuyển hóa thành cam kết hành động cụ thể và kỷ luật sắt”.
+[GoogleSans-Black 65.0 #ffffff x264 y194] “
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x75 y53] TẬN TÂM PHỤNG SỰ
+[1FTVVIPNeusharp-Bold 18.0 #1966cc x75 y82] Lấy sự hài lòng của khách hàng làm thước đo thành công

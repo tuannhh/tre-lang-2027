@@ -1,0 +1,12 @@
+[Montserrat-Bold 8.0 #000000 x42 y712] 16
+[Montserrat-Medium 6.0 #000000 x63 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x63 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Se 9.5 #000000 x43 y120] Sự phát triển của AI hiện nay thể hiện rõ qua hai hình thức ứng dụng: AI Assistant và AI Agent.
+[SanFranciscoDisplay-Re 9.5 #000000 x43 y162] Với AI Assistant, AI đóng vai trò như một trợ lý thông minh, hỗ trợ cán bộ, công chức, viên chức trong các công việc hằng ngày như tìm kiếm văn bản, tra cứu thông tin, tổng hợp tài liệu, kiểm tra chứng từ, lập báo cáo và hướng dẫn sử dụng. Nhờ đó, những công việc thường xuyên, mất nhiều thời gian có thể được xử lý thuận tiện hơn.
+[SanFranciscoDisplay-Re 9.5 #000000 x43 y274] Ở cấp độ cao hơn, AI Agent có khả năng hỗ trợ thực hiện một tác vụ hoặc chuỗi công việc theo quy trình và phạm vi được thiết lập. Chẳng hạn, AI Agent có thể tham gia hỗ trợ các nghiệp vụ kế toán, thanh toán, công nợ hoặc đảm nhận vai trò như một trợ lý lễ tân. Thay vì phải thực hiện nhiều thao tác thủ công qua
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x42 y62] KHI AI KHÔNG CHỈ HỖ TRỢ
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x42 y91] MÀ CÒN THAM GIA VÀO CÔNG VIỆC
+[SanFranciscoDisplay-Re 9.5 #000000 x270 y119] từng bước, cán bộ có thể giao cho AI hỗ trợ xử lý các tác vụ phù hợp, giảm tải công việc và hạn chế sai sót.
+[SanFranciscoDisplay-Re 9.5 #000000 x270 y161] Dù ở hình thức nào, con người vẫn giữ vai trò kiểm soát, xử lý những tình huống phức tạp và chịu trách nhiệm đối với các quyết định thuộc phạm vi chuyên môn của mình. Đây chính là nền tảng cho phương thức vận hành mới, nơi con người và công nghệ cùng phát huy thế mạnh.
+[SanFranciscoDisplay-Re 9.5 #000000 x270 y259] Với kinh nghiệm đồng hành cùng các đơn vị HCSN trong hành trình chuyển đổi số, MISA xác định AI là một trong những trọng tâm phát triển giải pháp công nghệ trong giai đoạn mới. Định hướng này tập trung vào hai hướng chính: phát triển AI Assistant hỗ trợ cán bộ trong công việc hằng ngày và AI Agent tham gia thực hiện các tác vụ nghiệp vụ.

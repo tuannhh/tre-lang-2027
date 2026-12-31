@@ -1,0 +1,18 @@
+[Verdana-Bold 8.0 #000000 x485 y713] 23
+[Montserrat-Medium 6.0 #000000 x425 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x415 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x425 y25] DẤU ẤN MISA
+[TimesNewRomanPSMT 10.0 #000000 x284 y343] khai các giải pháp quản trị, tài chính – kế toán của MISA, đồng thời khẳng định Cục sẽ tạo điều kiện để hai bên triển khai hiệu quả các nội dung hợp tác theo quy định pháp luật. Qua đó, các giải pháp số hữu ích có thể đến gần hơn với người dân và phục vụ công tác tham mưu, chỉ đạo, điều hành của Chính phủ và Thủ tướng Chính phủ.
+[TimesNewRomanPSMT 10.0 #000000 x284 y611] Phó Chủ tịch HĐQT Tập đoàn MISA Đinh Thị Thúy cam kết phối hợp chặt chẽ với Cục trong tập huấn, chuyển giao công nghệ và kỳ vọng sau 3 - 6 tháng triển khai, việc ứng dụng nền tảng số và AI sẽ mang lại hiệu quả rõ nét trong công tác chuyên môn của Cục, tạo cơ sở để nhân rộng mô hình tới các cơ quan, đơn vị khác.
+[TimesNewRomanPS-Italic 8.0 #000000 x150 y310] Hai đơn vị ký kết Bản ghi nhớ hợp tác về chuyển đổi số giai đoạn 2026 – 2030
+[TimesNewRomanPS-Italic 8.0 #000000 x302 y583] Cục trưởng Cục Thông tin và Truyền thông Chính phủ Nguyễn Hồng Sâm phát biểu tại lễ ký kết
+[TimesNewRomanPS-BoldMT 10.0 #000000 x57 y342] Chiều 20/11/2026, tại Hà Nội, Cục Thông tin và Truyền thông Chính phủ (Văn phòng Chính phủ) và Tập đoàn MISA ký kết ghi nhớ hợp tác về chuyển đổi số giai đoạn 2026 – 2030.
+[TimesNewRomanPSMT 40.2 #44499e x57 y397] L
+[TimesNewRomanPSMT 10.0 #000000 x82 y409] ễ ký kết có sự tham dự của Cục trưởng Nguyễn Hồng Sâm, Phó Chủ tịch HĐQT Tập đoàn MISA Đinh Thị Thúy và đại diện các đơn vị chuyên môn của hai bên.
+[TimesNewRomanPSMT 10.0 #000000 x57 y471] Bản ghi nhớ hợp tác được ký kết trên cơ sở cụ thể hóa Quyết định số 830/QĐ-VPCP ngày 12/11/2025 của Văn phòng Chính phủ về việc phê duyệt Chiến lược chuyển đổi số và dữ liệu của Văn phòng Chính phủ giai đoạn 2025 - 2030.
+[TimesNewRomanPSMT 10.0 #000000 x57 y547] Theo nội dung thỏa thuận, hai bên thống nhất tập trung phối hợp trên 2 lĩnh vực trọng tâm: MISA cung cấp các giải pháp, sản phẩm công nghệ số và công cụ AI do doanh nghiệp phát triển, đồng thời phối hợp đào tạo, bồi dưỡng kỹ năng số gắn với nhu cầu nghiệp vụ thực tế. Ở góc độ hợp tác, Cục sẽ hỗ trợ thông tin, truyền thông về các hoạt động và kết quả phát triển sản phẩm công nghệ số của MISA, phù hợp định hướng chuyển đổi số quốc gia.
+[TimesNewRomanPSMT 10.0 #000000 x57 y681] Phát biểu tại buổi lễ, Cục trưởng Nguyễn Hồng Sâm đánh giá cao nền tảng công nghệ và kinh nghiệm triển
+[Barlow-SemiBold 8.0 #000000 x462 y326] Hà Trang
+[Montserrat-Bold 15.0 #ffffff x211 y48] TẬP ĐOÀN MISA
+[Montserrat-Bold 15.0 #ffffff x78 y69] VÀ CỤC THÔNG TIN & TRUYỀN THÔNG CHÍNH PHỦ KÝ KẾT HỢP TÁC CHIẾN LƯỢC VỀ CHUYỂN ĐỔI SỐ
+[Montserrat-Bold 15.0 #ffffff x184 y111] GIAI ĐOẠN 2026 – 2030

@@ -1,0 +1,41 @@
+# 07. Triển khai và hạ tầng
+
+| Môi trường | Trạng thái | Ghi chú |
+|---|---|---|
+| Vercel (demo) | @@TT@@ | @@URL@@ |
+
+## Biến môi trường lúc dựng
+
+| Biến | Ý nghĩa | Mặc định |
+|---|---|---|
+| `RA` | Thư mục kết quả | `dist` |
+| `GOC_WEB` | Tên miền công khai, ghi vào thẻ chia sẻ | Xem `src/trang/khung.js` |
+
+Trên máy này nên đặt `RA` ngoài `D:\MISA-project`, vì Google Drive đồng bộ thư mục đó.
+
+## Chạy trên máy
+
+```
+npm install
+npm run media
+npm run build
+npm run xem
+```
+
+Thiếu `media-goc/anh` hoặc `cong/giong` (không có trong git) thì phải chạy lại luồng ở tệp 05.
+
+## Đưa lên Vercel
+
+1. Dựng với `GOC_WEB` đúng tên miền thật.
+2. Chạy `npm test`.
+3. Chép kết quả ra một thư mục riêng, bỏ `desktop.ini`.
+4. Trong thư mục đó: `vercel deploy --prod --yes`.
+5. Mở địa chỉ thật, thử trang bìa, một bài, giọng đọc, hai nút chia sẻ.
+
+Quay lại bản trước: `vercel rollback`.
+
+## Việc còn treo
+
+- Trang đang gắn `noindex`. Bỏ thẻ này trong `src/trang/khung.js` khi phát hành chính thức.
+- Kho git chưa có bản trên GitHub.
+- Tốc độ đo trên máy có RTX 3050, màn hình 1920×1080: 60 khung hình/giây ở mọi cảnh. Chưa đo trên điện thoại thật.

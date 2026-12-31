@@ -1,0 +1,12 @@
+[Montserrat-Bold 8.0 #000000 x42 y712] 8
+[Montserrat-Medium 6.0 #000000 x63 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x63 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Re 9.5 #000000 x65 y158] Để thực hiện nhất quán cam kết phụng sự và chiến lược làm chủ AI, MISA xác định: “Phát triển bền vững phải bắt đầu từ một hệ thống quản trị vững chắc, đội ngũ có trách nhiệm, đổi mới, sáng tạo và chịu trách nhiệm đến cùng về kết quả công việc”.
+[SanFranciscoDisplay-Re 9.5 #000000 x65 y214] Phát triển bền vững là định hướng chiến lược lâu dài, MISA đã thành lập Ban Phát triển bền vững nhằm điều phối, thúc đẩy và triển khai các mục tiêu phát triển bền vững trên toàn Tập đoàn, từng bước xây dựng MISA trở thành tổ chức phát triển bền vững theo các tiêu chuẩn phù hợp, gắn tăng trưởng kinh doanh với trách nhiệm về môi trường, xã hội và quản trị (ESG).
+[SanFranciscoDisplay-Re 9.5 #000000 x65 y284] Không chỉ chú trọng phát triển bền vững trong nội bộ, MISA còn định hướng phát triển bộ giải pháp công nghệ số và AI, đồng hành cùng doanh nghiệp Việt Nam nâng cao năng lực quản trị, minh bạch dữ liệu và đáp ứng các tiêu chuẩn phát triển bền vững. Qua đó, MISA hướng tới mục tiêu vừa tiên phong thực hành, vừa góp phần thúc đẩy phát triển bền vững trong cộng đồng doanh nghiệp Việt Nam.
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x67 y62] PHÁT TRIỂN BỀN VỮNG
+[1FTVVIPNeusharp-Bold 18.0 #1966cc x67 y91] Củng cố nền tảng quản trị, bảo vệ niềm tin khách hàng
+[Montserrat-Bold 8.0 #000000 x42 y713] 8
+[Montserrat-Medium 6.0 #000000 x62 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x62 y719] SỐ TẾT ĐINH MÙI 2027

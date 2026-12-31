@@ -1,0 +1,37 @@
+# 09. Bẫy kỹ thuật
+
+## 1. Card đồ họa bị treo khi vừa chạy Whisper vừa mở nhiều Chrome 3D
+
+**Triệu chứng:** chụp màn hình treo, `nvidia-smi` báo "GPU is lost".
+**Nguyên nhân:** card RTX 3050 mất kết nối khi nhiều tác vụ cùng dùng. Nguyên nhân sâu hơn chưa xác định.
+**Cách xử lý:** khởi động lại máy. Trong lúc chờ, chạy Chrome và Whisper bằng CPU.
+**Bài học:** không chạy nhận dạng tiếng nói cùng lúc với kiểm tra 3D.
+
+## 2. Làm sạch viền ảnh theo màu xóa nhầm người
+
+**Triệu chứng:** một mảng tóc và dây đeo thẻ biến mất sau khi xóa viền cam, vàng.
+**Nguyên nhân:** lọc theo màu trên cả ảnh, trong khi da và áo có màu gần giống.
+**Cách xử lý:** `don-chan-dung.py` chỉ tìm ở vùng rìa có mảng nền cũ.
+**Bài học:** sửa ảnh có người phải xem lại từng ảnh bằng mắt.
+
+## 3. Chrome thử nghiệm vẽ bằng CPU làm chụp hình quá giờ
+
+**Triệu chứng:** lệnh chụp cảnh 3D treo.
+**Cách xử lý:** `thu/chrome.sh` mặc định dùng card đồ họa; chỉ đặt `VE=swiftshader` khi card không dùng được.
+
+## 4. Google Drive chèn `desktop.ini`
+
+**Triệu chứng:** lệnh git hỏng, tệp lạ trong bản dựng.
+**Cách xử lý:** dữ liệu git để ở `D:\_git`; mọi mã quét thư mục phải lọc `desktop.ini`; bản dựng để ngoài vùng đồng bộ.
+
+## 5. Nhãn dành cho trình đọc màn hình che mất chữ của bản in
+
+**Triệu chứng:** bảng so sánh trang 19 mất chữ "VS".
+**Nguyên nhân:** ô giữa chỉ ghi nhãn ẩn "Tiêu chí", quên hiện chữ gốc.
+**Bài học:** bài kiểm tra so chữ với PDF phải soi cả cụm ngắn.
+
+## 6. Whisper bịa câu
+
+**Triệu chứng:** đoạn lặng ra câu "hãy đăng ký kênh".
+**Nguyên nhân:** đặc tính của mô hình, không phải lỗi giọng đọc.
+**Cách xử lý:** chỉ dùng mốc Whisper khi độ khớp trên 0,96, còn lại dùng `khop-nhanh.py`.

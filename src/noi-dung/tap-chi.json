@@ -1,0 +1,3111 @@
+{
+ "muc": [
+  {
+   "id": "dinh-huong",
+   "ten": "Định hướng phát triển",
+   "mo": "Tầm nhìn và những định hướng chiến lược của MISA trong kỷ nguyên AI, mở ra phương thức làm việc, quản trị và vận hành mới cho các doanh nghiệp, tổ chức.",
+   "anh": "cm-dinhhuong",
+   "trang": 4
+  },
+  {
+   "id": "dau-an",
+   "ten": "Dấu ấn MISA",
+   "mo": "Nhìn lại những dấu mốc nổi bật trong hành trình đổi mới sáng tạo, làm chủ công nghệ và khẳng định vị thế của MISA trong nước và trên trường quốc tế.",
+   "anh": "cm-dauan",
+   "trang": 22
+  },
+  {
+   "id": "tieng-vong",
+   "ten": "Tiếng vọng MISA",
+   "mo": "Từ công sở đến trường học, bệnh viện và doanh nghiệp, những câu chuyện thực tế của khách hàng cho thấy giá trị của công nghệ qua từng đổi thay trong công việc hằng ngày.",
+   "anh": "cm-tiengvong",
+   "trang": 35
+  },
+  {
+   "id": "ky-su",
+   "ten": "MISA Ký sự",
+   "mo": "Phía sau những sản phẩm, dịch vụ là câu chuyện về văn hóa, bản lĩnh và những nguồn lực nuôi dưỡng tinh thần tận tâm phụng sự của người MISA.",
+   "anh": "cm-kysu",
+   "trang": 50
+  },
+  {
+   "id": "van-hoa",
+   "ten": "Văn hoá thể thao",
+   "mo": "Những sắc màu của đời sống tinh thần, nơi người MISA cùng rèn luyện, gắn kết, theo đuổi đam mê và tiếp thêm năng lượng cho hành trình phía trước.",
+   "anh": "cm-vanhoa",
+   "trang": 56
+  }
+ ],
+ "thu": {
+  "ten": "Thư chúc Tết",
+  "chao": "Thưa Quý khách hàng - đối tác và toàn thể Cán bộ nhân viên MISA,",
+  "doan": [
+   "Công nghệ AI đang phát triển vượt bậc, mở ra kỷ nguyên Agentic AI với những thay đổi sâu sắc trong cách con người làm việc và tổ chức vận hành. Bối cảnh ấy đòi hỏi các doanh nghiệp, tổ chức phải liên tục cập nhật công nghệ, đổi mới tư duy quản trị và phương thức vận hành để nhanh chóng thích ứng và phát triển.",
+   "Đó cũng là cơ hội và động lực để MISA phát huy sức mạnh trí tuệ, bản lĩnh sáng tạo và sự am hiểu nghiệp vụ, tiếp tục nghiên cứu, phát triển các giải pháp công nghệ, giúp doanh nghiệp, tổ chức tự động hóa công việc, kết nối quy trình và nâng cao hiệu quả quản trị.",
+   "Kiên định với định hướng “Tận tâm phụng sự - Làm chủ AI - Phát triển bền vững”, MISA lấy thành công của khách hàng làm thước đo giá trị, lấy trí tuệ và tinh thần đổi mới làm nền tảng phát triển. Bản tin Tre Làng 2027 gửi gắm tinh thần ấy qua những định hướng chiến lược và câu chuyện truyền cảm hứng về dấu ấn sáng tạo, tâm huyết và khát vọng vươn xa của người MISA.",
+   "Bước vào chặng đường mới, MISA cam kết đồng hành cùng quý khách hàng, quý đối tác khai thác hiệu quả sức mạnh công nghệ, tạo dựng lợi thế cạnh tranh và tự tin bứt tốc trên hành trình tăng trưởng. Sự tin tưởng và gắn bó của quý vị là động lực để MISA không ngừng đổi mới, nâng cao chất lượng sản phẩm, dịch vụ và kiến tạo những giá trị bền vững.",
+   "Nhân dịp năm mới 2027, MISA trân trọng gửi lời tri ân sâu sắc và kính chúc quý khách hàng, quý đối tác, toàn thể Cán bộ nhân viên MISA và gia đình: Sức khỏe, Hạnh phúc và Thành công!"
+  ],
+  "ky": [
+   "Thay mặt Ban lãnh đạo MISA",
+   "Tổng Giám đốc",
+   "Lê Hồng Quang"
+  ]
+ },
+ "bai": [
+  {
+   "id": "tan-tam-phung-su-lam-chu-ai-phat-trien-ben-vung",
+   "muc": "dinh-huong",
+   "trang": [
+    4,
+    9
+   ],
+   "tieu": [
+    [
+     "TẬN TÂM",
+     "l"
+    ],
+    [
+     "PHỤNG SỰ",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "LÀM CHỦ",
+     "l"
+    ],
+    [
+     "AI",
+     "ai"
+    ],
+    [
+     "/"
+    ],
+    [
+     "PHÁT TRIỂN",
+     "n"
+    ],
+    [
+     "BỀN VỮNG",
+     "l"
+    ]
+   ],
+   "ten": "Tận tâm phụng sự – Làm chủ AI – Phát triển bền vững",
+   "phu": "Lấy sự hài lòng của khách hàng làm thước đo thành công",
+   "nguoi": [
+    "Lữ Thành Long",
+    "Chủ tịch Hội đồng quản trị"
+   ],
+   "anh": "chu-tich",
+   "kieu": "xanh",
+   "mau": "#1966cc",
+   "giong": "nam",
+   "noi": [
+    {
+     "k": "q",
+     "t": "Bước vào năm 2027, Tập đoàn MISA xác định “Tận tâm phụng sự – Làm chủ AI – Phát triển bền vững” là định hướng hành động xuyên suốt. Trong đó, MISA kiên định lấy khách hàng làm trung tâm, phát huy năng lực làm chủ công nghệ để tạo ra giá trị thiết thực và lấy sự hài lòng, niềm tin của khách hàng làm thước đo cho sự phát triển bền vững, trường tồn.",
+     "by": "",
+     "vt": ""
+    },
+    {
+     "k": "p",
+     "t": "Định hướng này được Chủ tịch HĐQT Tập đoàn MISA Lữ Thành Long nhấn mạnh, khẳng định khát vọng xây dựng một MISA trường tồn phải được hiện thực hóa từ nền tảng quản trị vững chắc, đội ngũ có năng lực, khả năng làm chủ công nghệ và đặc biệt là văn hóa tận tâm phụng sự khách hàng."
+    },
+    {
+     "k": "p",
+     "t": "Đây không chỉ là định hướng cho hoạt động sản xuất, kinh doanh năm 2027 mà còn thể hiện cam kết dài hạn của MISA trong việc nâng cao chất lượng sản phẩm, dịch vụ, đồng hành cùng sự phát triển của khách hàng, đối tác và cộng đồng."
+    },
+    {
+     "k": "h",
+     "a": "TẬN TÂM PHỤNG SỰ",
+     "b": "Lấy sự hài lòng của khách hàng làm thước đo thành công",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Thông điệp được Chủ tịch HĐQT Lữ Thành Long đặc biệt nhấn mạnh là yêu cầu đưa văn hóa tận tâm phụng sự trở thành chuẩn mực hành động trong toàn Tập đoàn."
+    },
+    {
+     "k": "img",
+     "f": "p06-0",
+     "cap": "",
+     "alt": "Nhân viên MISA tư vấn cho khách hàng bên robot lễ tân",
+     "kieu": ""
+    },
+    {
+     "k": "q",
+     "t": "Lời hứa về sứ mệnh phụng sự xã hội của MISA chỉ có ý nghĩa khi chuyển hóa thành cam kết hành động cụ thể và kỷ luật sắt.",
+     "by": "",
+     "vt": ""
+    },
+    {
+     "k": "p",
+     "t": "Theo đó, tận tâm phụng sự phải bắt đầu từ những việc làm cụ thể: tư vấn trung thực, đúng nhu cầu; cung cấp sản phẩm và dịch vụ đúng cam kết; chủ động lắng nghe phản hồi; hỗ trợ kịp thời và giải quyết đến cùng những vấn đề khách hàng gặp phải."
+    },
+    {
+     "k": "p",
+     "t": "Điều khách hàng cần không chỉ là giải pháp công nghệ, mà còn là sự an tâm khi lựa chọn, sử dụng sản phẩm dịch vụ của MISA. Mỗi yêu cầu được xử lý thấu đáo, mỗi cam kết được thực hiện đầy đủ chính là cơ sở để xây dựng niềm tin lâu dài về MISA."
+    },
+    {
+     "k": "p",
+     "t": "Đặc biệt, sự hài lòng của khách hàng cần được coi là thước đo xuyên suốt hoạt động của toàn Tập đoàn. Từ nghiên cứu sản phẩm, phát triển công nghệ đến tư vấn, bán hàng và hỗ trợ sau bán, mọi hoạt động đều phải hướng tới nâng cao trải nghiệm và giá trị khách hàng nhận được. Với MISA, tăng trưởng chỉ thực sự có ý nghĩa khi đi cùng sự hài lòng, tin tưởng và lựa chọn đồng hành lâu dài của các đối tác, khách hàng."
+    },
+    {
+     "k": "h",
+     "a": "LÀM CHỦ AI",
+     "b": "Tạo ra giải pháp nâng cao năng suất của các đơn vị, tổ chức",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Cùng với việc nâng cao văn hóa phụng sự, MISA xác định làm chủ AI là động lực chiến lược để đổi mới mô hình tăng trưởng, tạo đột phá về năng suất và nâng cao năng lực cạnh tranh. Từ năm 2025, MISA đã công bố định hướng chuyển dịch từ mô hình cung cấp phần mềm như một dịch vụ (SaaS) sang cung cấp AI như một dịch vụ (AIaaS) và AI Agent như một dịch vụ (AaaS). Bước sang năm 2027, định hướng này tiếp tục được thúc đẩy với trọng tâm là đưa AI vào giải quyết những bài toán thực tế của khách hàng."
+    },
+    {
+     "k": "p",
+     "t": "Theo định hướng của Chủ tịch HĐQT MISA Lữ Thành Long, AI phải vượt ra khỏi phạm vi nghiên cứu, thử nghiệm để đi vào thực tiễn sản xuất, kinh doanh và quản trị, mang lại những kết quả có thể đo lường được cho các đơn vị, tổ chức."
+    },
+    {
+     "k": "p",
+     "t": "Trọng tâm chiến lược là phát triển các sản phẩm và dịch vụ ứng dụng Agentic AI, trong đó AI Agent không chỉ hỗ trợ cung cấp thông tin mà có khả năng trực tiếp tham gia thực hiện các công việc cụ thể, phối hợp với con người trong quá trình vận hành."
+    },
+    {
+     "k": "p",
+     "t": "Đối với khách hàng là các đơn vị, tổ chức, các giải pháp AI của MISA được định hướng giải quyết những bài toán thiết thực như tăng doanh thu, nâng cao hiệu quả bán hàng, chăm sóc khách hàng liên tục 24/7, tự động hóa nghiệp vụ và quản trị. Qua đó tiết kiệm thời gian, tối ưu chi phí và nâng cao năng suất cho đơn vị, tổ chức."
+    },
+    {
+     "k": "p",
+     "t": "Đặc biệt, chiến lược làm chủ AI của MISA không chỉ dừng ở việc ứng dụng những công nghệ sẵn có. Tập đoàn MISA hướng tới chủ động làm chủ dữ liệu, hạ tầng, mô hình AI, chi phí và giá thành dịch vụ, sản phẩm và năng lực cạnh tranh. Mới đây, MISA đã nhập “siêu máy tính” thế hệ mới của NVIDIA - DGX B300 để tăng tốc làm chủ AI, tiên phong trong kỷ nguyên Agentic AI. Việc từng bước làm chủ công nghệ chiến lược này giúp MISA chủ động trong phát triển công nghệ, kiểm soát chất lượng, đảm bảo an toàn dữ liệu và cung cấp những giải pháp phù hợp với nhu cầu thực tế của doanh nghiệp, tổ chức và người dân Việt Nam."
+    },
+    {
+     "k": "p",
+     "t": "Đối với hoạt động nội bộ, MISA thúc đẩy phương thức vận hành AI-First, tái thiết kế quy trình công việc, lấy AI là trung tâm đảm nhận các công việc phù hợp, đồng thời phát huy vai trò của con người trong sáng tạo, ra quyết định và kiểm soát chất lượng."
+    },
+    {
+     "k": "p",
+     "t": "Làm chủ AI chính là làm chủ năng lực tạo ra giá trị mới, để MISA phục vụ khách hàng ngày càng nhanh hơn, tốt hơn và hiệu quả hơn."
+    },
+    {
+     "k": "img",
+     "f": "p07-0",
+     "cap": "",
+     "alt": "Nhân viên MISA làm việc cùng các nhân sự số trong văn phòng",
+     "kieu": "tran"
+    },
+    {
+     "k": "h",
+     "a": "PHÁT TRIỂN BỀN VỮNG",
+     "b": "Củng cố nền tảng quản trị, bảo vệ niềm tin khách hàng",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Để thực hiện nhất quán cam kết phụng sự và chiến lược làm chủ AI, MISA xác định: “Phát triển bền vững phải bắt đầu từ một hệ thống quản trị vững chắc, đội ngũ có trách nhiệm, đổi mới, sáng tạo và chịu trách nhiệm đến cùng về kết quả công việc”."
+    },
+    {
+     "k": "p",
+     "t": "Phát triển bền vững là định hướng chiến lược lâu dài, MISA đã thành lập Ban Phát triển bền vững nhằm điều phối, thúc đẩy và triển khai các mục tiêu phát triển bền vững trên toàn Tập đoàn, từng bước xây dựng MISA trở thành tổ chức phát triển bền vững theo các tiêu chuẩn phù hợp, gắn tăng trưởng kinh doanh với trách nhiệm về môi trường, xã hội và quản trị (ESG)."
+    },
+    {
+     "k": "p",
+     "t": "Không chỉ chú trọng phát triển bền vững trong nội bộ, MISA còn định hướng phát triển bộ giải pháp công nghệ số và AI, đồng hành cùng doanh nghiệp Việt Nam nâng cao năng lực quản trị, minh bạch dữ liệu và đáp ứng các tiêu chuẩn phát triển bền vững. Qua đó, MISA hướng tới mục tiêu vừa tiên phong thực hành, vừa góp phần thúc đẩy phát triển bền vững trong cộng đồng doanh nghiệp Việt Nam."
+    },
+    {
+     "k": "img",
+     "f": "p08-0",
+     "cap": "",
+     "alt": "Tòa nhà MISA và đội ngũ nhân viên trong trang phục áo vàng",
+     "kieu": "tran"
+    },
+    {
+     "k": "h",
+     "a": "KIÊN ĐỊNH MỘT MỤC TIÊU",
+     "b": "Phát triển MISA từ sự tin tưởng và hài lòng của khách hàng",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Ba định hướng “Tận tâm phụng sự – Làm chủ AI – Phát triển bền vững” thống nhất trong một chiến lược xuyên suốt: lấy trách nhiệm phục vụ làm nền tảng, làm chủ công nghệ để nâng cao giá trị mang lại cho khách hàng và xây dựng năng lực quản trị vững chắc để phát triển lâu dài."
+    },
+    {
+     "k": "p",
+     "t": "Bước vào năm 2027, MISA quyết tâm hiện thực hóa chiến lược ấy bằng những kết quả thiết thực: sản phẩm thông minh, hiệu quả hơn; dịch vụ ngày càng chuyên nghiệp, tận tâm hơn; mọi cam kết với khách hàng được thực hiện đến cùng."
+    },
+    {
+     "k": "p",
+     "t": "Bởi thước đo quan trọng nhất của MISA phát triển trường tồn không chỉ là quy mô hay tốc độ tăng trưởng, mà còn là sự hài lòng, niềm tin và lựa chọn đồng hành lâu dài của khách hàng, đối tác. Đó chính là giá trị MISA kiên định vun đắp trên hành trình phụng sự xã hội."
+    },
+    {
+     "k": "gal",
+     "x": [
+      {
+       "f": "p09-0",
+       "cap": "",
+       "alt": "Toàn thể cán bộ quản lý MISA tại Hội nghị kế hoạch ngân sách 2027"
+      },
+      {
+       "f": "p09-2",
+       "cap": "",
+       "alt": "Lễ giao mục tiêu năm 2027"
+      },
+      {
+       "f": "p09-3",
+       "cap": "",
+       "alt": "Toàn cảnh phiên họp Hội nghị kế hoạch ngân sách 2027"
+      }
+     ],
+     "kieu": "1-2"
+    }
+   ]
+  },
+  {
+   "id": "misa-tien-phong-phat-trien-ai-agent",
+   "muc": "dinh-huong",
+   "trang": [
+    10,
+    13
+   ],
+   "tieu": [
+    [
+     "MISA TIÊN PHONG",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "PHÁT TRIỂN",
+     "l"
+    ],
+    [
+     "AI",
+     "ai"
+    ],
+    [
+     "AGENT",
+     "nhan"
+    ],
+    [
+     "/"
+    ],
+    [
+     "THÚC ĐẨY DOANH NGHIỆP TỰ VẬN HÀNH",
+     "n"
+    ]
+   ],
+   "ten": "MISA tiên phong phát triển AI Agent thúc đẩy doanh nghiệp tự vận hành",
+   "nguoi": [
+    "Lê Hồng Quang",
+    "Tổng Giám đốc"
+   ],
+   "anh": "tong-giam-doc",
+   "kieu": "sang",
+   "mau": "#1966cc",
+   "giong": "nam",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Bước vào năm 2027, MISA tiếp tục tiên phong phát triển các giải pháp thúc đẩy sự chuyển dịch từ phương thức quản trị truyền thống sang mô hình doanh nghiệp tự vận hành 24/7 (Agentic Enterprise). Với hệ sinh thái phần mềm và đội ngũ nhân viên AI (AI Agent) chuyên biệt trong từng lĩnh vực, MISA hướng tới giúp doanh nghiệp bứt phá năng suất, tối ưu nguồn lực và mở ra động lực tăng trưởng mới trong kỷ nguyên số."
+    },
+    {
+     "k": "h",
+     "a": "TỰ VẬN HÀNH 24/7",
+     "b": "TỪ PHẦN MỀM HỖ TRỢ ĐẾN MÔ HÌNH DOANH NGHIỆP",
+     "n": "",
+     "dao": 1
+    },
+    {
+     "k": "p",
+     "t": "Sự phát triển của AI, đặc biệt là AI Agent, đang mở ra một mô hình vận hành doanh nghiệp hoàn toàn mới: Agentic Enterprise – doanh nghiệp tự vận hành với sự cộng tác giữa con người (human) và AI. Trong mô hình này, mỗi vị trí trong doanh nghiệp đều có thể được hỗ trợ bởi một AI Agent có khả năng tự lập kế hoạch, xử lý tác vụ và phối hợp với các AI Agent khác để giải quyết những công việc phức tạp."
+    },
+    {
+     "k": "p",
+     "t": "Khác với mô hình vận hành truyền thống phụ thuộc vào thời gian làm việc của con người, các AI Agent có thể hoạt động liên tục 24/7, không giới hạn bởi ca làm việc, cuối tuần hay ngày lễ. Nhờ đó, doanh nghiệp có thể duy trì trạng thái “doanh nghiệp không ngủ” – luôn vận hành, luôn phản hồi, luôn tạo ra giá trị.",
+     "dam": [
+      "“doanh nghiệp không ngủ” – luôn vận hành, luôn phản hồi, luôn tạo ra giá trị."
+     ]
+    },
+    {
+     "k": "p",
+     "t": "Theo định hướng của MISA, các AI Agent sẽ từng bước tham gia vào những nghiệp vụ cốt lõi của doanh nghiệp. Trong bán hàng, AI Agent đảm nhận hoạt động tư vấn và hỗ trợ chốt đơn 24/7. Trong kế toán – tài chính, AI Agent hỗ trợ xử lý hóa đơn, chứng từ, đối chiếu và phân tích dữ liệu. Trong chăm sóc khách hàng, AI Agent tiếp nhận, xử lý tự động các yêu cầu hỗ trợ. Tương tự, trong nhân sự và điều hành, các nhân viên AI có thể hỗ trợ xử lý hồ sơ, tổng hợp báo cáo, phân tích thông tin và cung cấp dữ liệu phục vụ ra quyết định."
+    },
+    {
+     "k": "p",
+     "t": "Hướng tới mô hình Agentic Enterprise, MISA tập trung phát triển hệ sinh thái giải pháp phần mềm và các nhân viên AI chuyên biệt cho từng bộ phận, từng nghiệp vụ, giúp doanh nghiệp từng bước tự động hóa quy trình và nâng cao năng lực vận hành. Điểm khác biệt quan trọng là AI không chỉ giúp tiết kiệm chi phí, mà còn tạo điều kiện để doanh nghiệp xử lý khối lượng công việc lớn hơn, phục vụ khách hàng tốt hơn và tạo ra nhiều giá trị hơn với cùng nguồn lực."
+    },
+    {
+     "k": "p",
+     "t": "Khi mô hình “Human + AI” được triển khai rộng rãi, con người được giải phóng khỏi các tác vụ lặp lại để tập trung vào chiến lược, sáng tạo và những công việc có giá trị cao hơn. Đây chính là nền tảng để doanh nghiệp bứt phá năng suất lao động, nâng cao năng lực cạnh tranh và hình thành những động lực tăng trưởng mới."
+    },
+    {
+     "k": "img",
+     "f": "p11-1",
+     "cap": "",
+     "alt": "Nhân viên MISA làm việc giữa đội ngũ nhân sự số",
+     "kieu": "tran"
+    },
+    {
+     "k": "h",
+     "a": "ĐẾN KẾT QUẢ THẬT",
+     "b": "TỪ NGƯỜI THẬT, VIỆC THẬT",
+     "n": "",
+     "dao": 1
+    },
+    {
+     "k": "p",
+     "t": "Hướng tới mô hình Agentic Enterprise, MISA xác định giá trị của AI phải được chứng minh bằng hiệu quả thực tế, trên cơ sở dữ liệu thật, quy trình thật và nhu cầu thật của doanh nghiệp."
+    },
+    {
+     "k": "sosanh-ai",
+     "ten": "CON NGƯỜI VÀ AI AGENT",
+     "vong": [
+      "Nhận biết",
+      "Suy nghĩ",
+      "Lên kế hoạch",
+      "Hành động",
+      "Tuân thủ",
+      "Học hỏi"
+     ],
+     "trai": [
+      "CON NGƯỜI",
+      [
+       "Giao tiếp",
+       "Nghe, nói, đọc, nhìn, viết"
+      ],
+      [
+       "Suy luận & kế hoạch",
+       "Suy nghĩ, phân rã mục tiêu thành hành động"
+      ],
+      [
+       "Ghi nhớ",
+       "Ghi nhớ thông tin và kinh nghiệm"
+      ],
+      [
+       "Kiến thức",
+       "Am hiểu chuyên môn, văn hoá công ty"
+      ],
+      [
+       "Kỹ năng & công cụ",
+       "Có kỹ năng làm việc, thành thạo công cụ"
+      ],
+      [
+       "Quy trình & phối hợp",
+       "Làm việc theo quy trình, phối hợp phòng ban"
+      ],
+      [
+       "Tin cậy & an toàn",
+       "Giữ uy tín và bảo mật thông tin"
+      ],
+      [
+       "Giám sát công việc",
+       "Báo cáo, yêu cầu cấp trên phê duyệt"
+      ],
+      [
+       "Học hỏi liên tục",
+       "Giỏi hơn nhờ trải nghiệm và rút kinh nghiệm"
+      ]
+     ],
+     "phai": [
+      "AI AGENT",
+      [
+       "Giao tiếp",
+       "Đa kênh, đa nền tảng thiết bị, nhiều hình thức"
+      ],
+      [
+       "Suy luận & kế hoạch",
+       "Phân tích mục tiêu, lập kế hoạch hành động"
+      ],
+      [
+       "Ghi nhớ",
+       "Trích xuất, ghi nhớ thông tin quan trọng"
+      ],
+      [
+       "Kiến thức",
+       "Dựa vào dữ liệu, tài liệu và mô hình"
+      ],
+      [
+       "Kỹ năng & công cụ",
+       "Thực hiện nhiệm vụ qua kỹ năng và công cụ được cấp"
+      ],
+      [
+       "Quy trình & phối hợp",
+       "Điều phối tác vụ, agent và hệ thống"
+      ],
+      [
+       "Tin cậy & an toàn",
+       "Bảo vệ dữ liệu, tuân thủ chính sách"
+      ],
+      [
+       "Kiểm soát của con người",
+       "Có giám sát, phê duyệt khi cần"
+      ],
+      [
+       "Học hỏi liên tục",
+       "Cải thiện nhờ phản hồi và dữ liệu mới"
+      ]
+     ],
+     "f": "con-nguoi-ai"
+    },
+    {
+     "k": "p",
+     "t": "Thực tế triển khai tại MISA đã ghi nhận những thay đổi rõ rệt về năng suất và hiệu quả vận hành. Trong lĩnh vực phát triển sản phẩm, AI Agent có thể hỗ trợ từ 70% đến 100% khối lượng công việc ở một số khâu như phân tích yêu cầu, thiết kế, lập trình và kiểm thử. Nhờ đó, thời gian phát triển sản phẩm mới có thể được rút ngắn từ 3–6 tháng xuống còn 1–2 tháng. Trong chăm sóc khách hàng, AI Support Agent đang xử lý tự động khoảng 70% yêu cầu hỗ trợ. AI đảm nhận xử lý được 2.597.048 trên tổng số 4.026.138 yêu cầu hỗ trợ của MISA trong 11 tháng đầu năm 2026."
+    },
+    {
+     "k": "p",
+     "t": "Ở khối nghiệp vụ nội bộ, thời gian xử lý hồ sơ nhân sự có thể giảm từ khoảng 1 giờ xuống còn 5 phút. Trong kế toán, việc xử lý hóa đơn, nhập liệu được rút ngắn từ khoảng 8 giờ xuống còn 30 phút nhờ AI tự động kiểm tra, trích xuất, đối chiếu và đồng bộ dữ liệu."
+    },
+    {
+     "k": "p",
+     "t": "Không chỉ được kiểm chứng trong nội bộ, mô hình ứng dụng AI Agent của MISA cũng đã mang lại những kết quả tích cực cho khách hàng ở nhiều lĩnh vực. Một doanh nghiệp kinh doanh đồ uống sau khi ứng dụng AI vào kinh doanh trực tuyến đã tăng số lượng đơn hàng gấp 3 lần chỉ sau một quý. Trong lĩnh vực giáo dục, các cơ sở đào tạo ghi nhận số lượng tuyển sinh tăng 3,5 lần nhờ AI hỗ trợ tư vấn và chăm sóc học viên."
+    },
+    {
+     "k": "p",
+     "t": "Những kết quả này cho thấy AI Agent không còn là công nghệ thử nghiệm mà đã trở thành công cụ thực tiễn giúp doanh nghiệp nâng cao năng lực vận hành và gia tăng năng suất lao động. Đón đầu xu hướng đó, MISA đã ra mắt MISA AVA Bán hàng, hỗ trợ tự động hóa hoạt động bán hàng 24/7 và MISA AVA Kế toán được tích hợp trực tiếp trên phần mềm MISA AMIS Kế toán để tự động xử lý nhiều nghiệp vụ. Hiệu quả của MISA AVA Bán hàng đã được thể hiện tại doanh nghiệp Thực phẩm NOOM. Trong năm 2026, giải pháp này đã hỗ trợ doanh nghiệp xử lý hơn 23.000 cuộc hội thoại với khách hàng và tạo thành công hơn 2.500 đơn hàng."
+    },
+    {
+     "k": "img",
+     "f": "p12-1",
+     "cap": "",
+     "alt": "Nhân sự số AVA Bán hàng làm việc bên máy tính",
+     "kieu": "tach"
+    },
+    {
+     "k": "h",
+     "a": "PHỔ CẬP AI AGENT",
+     "b": "THÚC ĐẨY NĂNG SUẤT & NĂNG LỰC TĂNG TRƯỞNG CỦA DOANH NGHIỆP VIỆT",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "q",
+     "t": "AI Agent có thể tự chủ hành động để biến mục tiêu thành hành động, nhưng quyền định hướng và quyết định vẫn thuộc về con người. Doanh nghiệp trao quyền cho AI, đồng thời giữ vai trò thiết lập giới hạn, giám sát và can thiệp khi cần.",
+     "by": "Lê Hồng Quang",
+     "vt": "Tổng Giám đốc"
+    },
+    {
+     "k": "p",
+     "t": "Bước vào năm 2027, MISA tiếp tục định hướng phát triển hệ sinh thái AI Agent chuyên biệt cho từng vị trí, từng lĩnh vực và từng quy mô doanh nghiệp, hướng tới mục tiêu giúp mọi doanh nghiệp Việt Nam, dù lớn hay nhỏ, đều có cơ hội tiếp cận mô hình Agentic Enterprise."
+    },
+    {
+     "k": "p",
+     "t": "Đây cũng là nền tảng để hiện thực hóa mô hình doanh nghiệp 01 người vận hành mà Nghị quyết số 86/NQ-CP về “Chiến lược quốc gia về khởi nghiệp sáng tạo” đã được Chính phủ ban hành."
+    },
+    {
+     "k": "p",
+     "t": "Theo lộ trình phát triển, MISA sẽ tiếp tục mở rộng hệ sinh thái AI Agent trong năm 2027, bao phủ các nghiệp vụ trọng yếu của doanh nghiệp. Ngay trong quý I/2027, MISA dự kiến ra mắt các nhân viên AI hỗ trợ khách hàng, chấm công, tiền lương, văn thư, quản lý dữ liệu, sản xuất, kho hàng, mua hàng và quản lý tài nguyên,.... Sang quý II/2027, hệ sinh thái tiếp tục được bổ sung các AI Agent chuyên biệt trong nhân sự, hỗ trợ công nghệ thông tin và đánh giá nhân viên. Cùng với các nhân viên AI đã và đang được phát triển trong lĩnh vực bán hàng, kế toán, tài chính và điều hành, MISA hướng tới hình thành hệ sinh thái nhân viên AI toàn diện, có khả năng phối hợp thực hiện công việc xuyên suốt các bộ phận. Qua đó, doanh nghiệp có thể từng bước giao những nhiệm vụ phù hợp cho AI, tiến gần hơn tới mô hình doanh nghiệp tự vận hành 24/7."
+    },
+    {
+     "k": "p",
+     "t": "MISA kêu gọi cộng đồng doanh nghiệp mạnh dạn thay đổi tư duy, chủ động ứng dụng AI vào các nghiệp vụ cụ thể và bắt đầu từ những bài toán thiết thực nhất trong vận hành hằng ngày. Đồng thời, MISA kỳ vọng khi các doanh nghiệp Việt Nam được nâng cao năng lực bằng AI, năng suất lao động quốc gia sẽ được cải thiện, năng lực cạnh tranh của nền kinh tế sẽ được củng cố và mục tiêu tăng trưởng hai con số của đất nước sẽ có thêm động lực mạnh mẽ để hiện thực hóa."
+    }
+   ]
+  },
+  {
+   "id": "con-nguoi-cung-ai-kien-tao-phuong-thuc-van-hanh-moi",
+   "muc": "dinh-huong",
+   "trang": [
+    14,
+    17
+   ],
+   "tieu": [
+    [
+     "CON NGƯỜI CÙNG",
+     "l"
+    ],
+    [
+     "AI",
+     "ai"
+    ],
+    [
+     "/"
+    ],
+    [
+     "KIẾN TẠO PHƯƠNG THỨC VẬN HÀNH MỚI",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "CHO CÁC ĐƠN VỊ HÀNH CHÍNH SỰ NGHIỆP",
+     "s"
+    ]
+   ],
+   "ten": "Con người cùng AI kiến tạo phương thức vận hành mới cho các đơn vị hành chính sự nghiệp",
+   "nguoi": [
+    "Lê Hữu Nguyên",
+    "Phó Tổng Giám đốc"
+   ],
+   "anh": "pho-tgd-nguyen",
+   "kieu": "sang",
+   "mau": "#1966cc",
+   "giong": "nam",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "AI đang mở ra một phương thức làm việc mới cho các đơn vị hành chính sự nghiệp: từ hỗ trợ xử lý công việc đến tham gia trực tiếp vào các quy trình nghiệp vụ. Với định hướng lấy khách hàng làm trung tâm, MISA không ngừng phát triển các giải pháp AI thiết thực, góp phần nâng cao hiệu quả quản lý, vận hành và cải thiện chất lượng phục vụ người dân."
+    },
+    {
+     "k": "p",
+     "t": "Trong bối cảnh chuyển đổi số quốc gia ngày càng được đẩy mạnh, đặc biệt với định hướng tại Nghị quyết 57-NQ/TW của Bộ Chính trị, các đơn vị hành chính sự nghiệp (HCSN) đang đứng trước yêu cầu đổi mới phương thức quản lý và vận hành. Mục tiêu không chỉ dừng lại ở số hóa hồ sơ, đưa nghiệp vụ lên môi trường số mà còn hướng đến nâng cao hiệu quả hoạt động, vận hành và phục vụ người dân ngày càng tốt hơn."
+    },
+    {
+     "k": "h",
+     "a": "TỪ CHUYỂN ĐỔI SỐ",
+     "b": "ĐẾN CHUYỂN ĐỔI PHƯƠNG THỨC VẬN HÀNH",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Nếu chuyển đổi số giúp các đơn vị chuẩn hóa quy trình, số hóa nghiệp vụ và quản lý dữ liệu tập trung thì AI mở ra bước tiến mới khi có thể khai thác dữ liệu thông minh, hỗ trợ tự động hóa và tham gia sâu hơn vào quá trình xử lý công việc."
+    },
+    {
+     "k": "p",
+     "t": "Đây cũng là cơ hội để các đơn vị HCSN giải quyết bài toán năng suất lao động. Thay vì dành nhiều thời gian cho các thao tác lặp đi lặp lại, cán bộ có thể tận dụng AI để xử lý những công việc phù hợp, từ đó tập trung hơn vào nhiệm vụ chuyên môn và những hoạt động đòi hỏi sự đánh giá, quyết định của con người."
+    },
+    {
+     "k": "img",
+     "f": "p15-0",
+     "cap": "",
+     "alt": "Robot thuyết trình trước màn hình dữ liệu trong phòng họp",
+     "kieu": "tran"
+    },
+    {
+     "k": "h",
+     "a": "KHI AI KHÔNG CHỈ HỖ TRỢ",
+     "b": "MÀ CÒN THAM GIA VÀO CÔNG VIỆC",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Sự phát triển của AI hiện nay thể hiện rõ qua hai hình thức ứng dụng: AI Assistant và AI Agent."
+    },
+    {
+     "k": "p",
+     "t": "Với AI Assistant, AI đóng vai trò như một trợ lý thông minh, hỗ trợ cán bộ, công chức, viên chức trong các công việc hằng ngày như tìm kiếm văn bản, tra cứu thông tin, tổng hợp tài liệu, kiểm tra chứng từ, lập báo cáo và hướng dẫn sử dụng. Nhờ đó, những công việc thường xuyên, mất nhiều thời gian có thể được xử lý thuận tiện hơn."
+    },
+    {
+     "k": "p",
+     "t": "Ở cấp độ cao hơn, AI Agent có khả năng hỗ trợ thực hiện một tác vụ hoặc chuỗi công việc theo quy trình và phạm vi được thiết lập. Chẳng hạn, AI Agent có thể tham gia hỗ trợ các nghiệp vụ kế toán, thanh toán, công nợ hoặc đảm nhận vai trò như một trợ lý lễ tân. Thay vì phải thực hiện nhiều thao tác thủ công qua từng bước, cán bộ có thể giao cho AI hỗ trợ xử lý các tác vụ phù hợp, giảm tải công việc và hạn chế sai sót."
+    },
+    {
+     "k": "p",
+     "t": "Dù ở hình thức nào, con người vẫn giữ vai trò kiểm soát, xử lý những tình huống phức tạp và chịu trách nhiệm đối với các quyết định thuộc phạm vi chuyên môn của mình. Đây chính là nền tảng cho phương thức vận hành mới, nơi con người và công nghệ cùng phát huy thế mạnh."
+    },
+    {
+     "k": "p",
+     "t": "Với kinh nghiệm đồng hành cùng các đơn vị HCSN trong hành trình chuyển đổi số, MISA xác định AI là một trong những trọng tâm phát triển giải pháp công nghệ trong giai đoạn mới. Định hướng này tập trung vào hai hướng chính: phát triển AI Assistant hỗ trợ cán bộ trong công việc hằng ngày và AI Agent tham gia thực hiện các tác vụ nghiệp vụ."
+    },
+    {
+     "k": "img",
+     "f": "p16-0",
+     "cap": "",
+     "alt": "Người dân làm việc cùng cán bộ MISA và nhân sự số tại quầy phục vụ",
+     "kieu": "tran"
+    },
+    {
+     "k": "h",
+     "a": "ĐỒNG HÀNH ĐỂ AI",
+     "b": "TRỞ THÀNH GIÁ TRỊ THỰC TRONG MỖI ĐƠN VỊ",
+     "n": "",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "AI sở hữu nhiều tiềm năng, nhưng để ứng dụng hiệu quả, công nghệ cần xuất phát từ nhu cầu thực tế và đặc thù nghiệp vụ của từng đơn vị. Với định hướng lấy khách hàng làm trung tâm, MISA xác định việc đồng hành không chỉ dừng lại ở cung cấp sản phẩm, mà xuyên suốt từ nghiên cứu nhu cầu, phát triển giải pháp đến đào tạo, chuyển giao, tư vấn và hỗ trợ trong quá trình sử dụng."
+    },
+    {
+     "k": "img",
+     "f": "p17-1",
+     "cap": "",
+     "alt": "MISA bàn giao robot lễ tân tại Trung tâm Phục vụ hành chính công phường Trà Lý",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Bên cạnh phát triển sản phẩm, MISA chú trọng đồng hành cùng khách hàng trong quá trình triển khai thực tế. Trước những thay đổi về tổ chức và cơ cấu hành chính, MISA hỗ trợ các đơn vị tháo gỡ khó khăn về nghiệp vụ ngay từ giai đoạn đầu, chia sẻ kinh nghiệm và mô hình triển khai hiệu quả từ các địa phương khác. Qua đó, giúp các đơn vị sớm ổn định hoạt động, bảo đảm thực hiện các nghiệp vụ và thủ tục theo quy định."
+    },
+    {
+     "k": "q",
+     "t": "Mục tiêu không chỉ là đưa AI vào hoạt động mà quan trọng hơn là giúp các đơn vị HCSN khai thác hiệu quả công nghệ, từng bước đổi mới phương thức quản trị và nâng cao chất lượng phục vụ",
+     "by": "",
+     "vt": ""
+    },
+    {
+     "k": "p",
+     "t": "AI đang mở ra cơ hội để các đơn vị hành chính sự nghiệp chuyển từ số hóa quy trình sang đổi mới phương thức vận hành. Trên hành trình đó, MISA tiếp tục kiên định với định hướng lấy khách hàng làm trung tâm, không ngừng đổi mới giải pháp và đồng hành cùng các đơn vị đưa AI vào thực tiễn. Bởi giá trị của công nghệ không chỉ nằm ở những gì AI có thể làm, mà còn ở những thay đổi tích cực, thiết thực mà công nghệ mang lại cho mỗi đơn vị và người dân."
+    },
+    {
+     "k": "img",
+     "f": "p17-0",
+     "cap": "",
+     "alt": "Ban lãnh đạo MISA tại Hội nghị kế hoạch ngân sách 2027",
+     "kieu": ""
+    }
+   ]
+  },
+  {
+   "id": "ky-nguyen-ai-agent-khi-doanh-nghiep-co-them-nhan-su-so",
+   "muc": "dinh-huong",
+   "trang": [
+    18,
+    21
+   ],
+   "tieu": [
+    [
+     "KỶ NGUYÊN",
+     "l"
+    ],
+    [
+     "AI",
+     "ai"
+    ],
+    [
+     "AGENT",
+     "nhan"
+    ],
+    [
+     "/"
+    ],
+    [
+     "KHI DOANH NGHIỆP CÓ THÊM NHÂN SỰ SỐ",
+     "n"
+    ]
+   ],
+   "ten": "Kỷ nguyên AI Agent khi doanh nghiệp có thêm nhân sự số",
+   "phu": "Định hướng ứng dụng công nghệ vào sản phẩm, dịch vụ MISA 2027",
+   "nguoi": [
+    "Bùi Thanh Minh",
+    "Phó Tổng Giám đốc thường trực"
+   ],
+   "anh": "pho-tgd-minh",
+   "kieu": "sang",
+   "mau": "#1966cc",
+   "giong": "nam",
+   "noi": [
+    {
+     "k": "q",
+     "t": "Năm 2027, MISA sẽ hiện thực hóa phần mềm tự vận hành bằng AI, để phần mềm không chỉ hỗ trợ mà thực sự làm việc cho con người",
+     "by": "",
+     "vt": ""
+    },
+    {
+     "k": "lead",
+     "t": "Năm 2027, AI trở thành một lực lượng lao động mới: bên cạnh con người, doanh nghiệp có thêm những “nhân sự số” – các AI Agent – cùng làm việc. Với khách hàng của MISA, đó là cách để làm được nhiều việc hơn với cùng một nguồn lực, phục vụ khách hàng nhanh hơn và ra quyết định dựa trên số liệu kịp thời."
+    },
+    {
+     "k": "h",
+     "a": "AI và AI AGENT",
+     "b": "CÓ MẶT TRONG MỌI SẢN PHẨM MISA",
+     "n": "01. XU HƯỚNG TRỌNG TÂM",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "AI thông thường chủ yếu trả lời câu hỏi của con người, còn AI Agent được giao mục tiêu hoặc nhiệm vụ cụ thể, như tư vấn khách hàng hay theo dõi và thu hồi công nợ. AI Agent có thể tự lập kế hoạch, chủ động thực hiện công việc và chỉ cần con người can thiệp khi cần thiết. Vì vậy, AI Agent được xem như một “nhân sự số” có khả năng làm việc tự chủ."
+    },
+    {
+     "k": "p",
+     "t": "Đây là định hướng đầu tư trọng tâm của MISA, có mặt trong toàn bộ sản phẩm, dịch vụ. Khách hàng không phải mua thêm phần mềm riêng, không mất công tích hợp phức tạp hay cần đội ngũ công nghệ: nhân sự số có sẵn ngay trong ứng dụng đang dùng, cho cả nhu cầu bên ngoài lẫn bên trong doanh nghiệp."
+    },
+    {
+     "k": "the",
+     "x": [
+      [
+       "Thiết kế sẵn",
+       "cho từng nghiệp vụ.",
+       "sao"
+      ],
+      [
+       "Tích hợp ngay",
+       "trong ứng dụng sẵn có.",
+       "o"
+      ],
+      [
+       "Bật lên là dùng",
+       "không cần rành kỹ thuật.",
+       "bat"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "a": "NHÂN SỰ SỐ LÀM VIỆC",
+     "b": "VỚI KHÁCH HÀNG, ỨNG VIÊN, ĐỐI TÁC",
+     "n": "02 · CHUYỂN DỊCH BÊN NGOÀI",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Bán hàng, chăm sóc khách hàng, tuyển dụng là những việc tốn nhiều công sức nhất khi làm việc với bên ngoài; chậm một nhịp có thể mất một đơn hàng. Đây là nơi AI Agent tạo khác biệt rõ nhất."
+    },
+    {
+     "k": "bang",
+     "ten": "Vì sao nên dùng AI Agent trong bán hàng?",
+     "dau": [
+      "Nhân viên tư vấn",
+      "VS",
+      "AI Agent bán hàng"
+     ],
+     "x": [
+      [
+       "Đào tạo từng người, người mới lại bắt đầu từ đầu",
+       "Đào tạo",
+       "Đào tạo một lần ban đầu, dùng lâu dài"
+      ],
+      [
+       "Làm theo ca, theo kíp; ngoài giờ khó phản hồi",
+       "Thời gian",
+       "Liên tục 24/7, cả ngày nghỉ, lễ Tết"
+      ],
+      [
+       "Phụ thuộc người mới hay người cũ",
+       "Chất lượng",
+       "Đồng đều theo chuẩn tư vấn của doanh nghiệp"
+      ],
+      [
+       "Dễ bỏ lỡ khách khi quá tải",
+       "Kết quả",
+       "Không bỏ lỡ khách, tăng doanh số"
+      ]
+     ]
+    },
+    {
+     "k": "so",
+     "x": [
+      [
+       "87%",
+       "tổ chức bán hàng đã dùng AI trong công việc."
+      ],
+      [
+       "1,7 lần",
+       "đội bán hàng dẫn đầu dùng AI Agent nhiều hơn đội gặp khó."
+      ],
+      [
+       "94%",
+       "lãnh đạo bán hàng đã dùng AI Agent cho rằng Agent là thiết yếu để đáp ứng nhu cầu kinh doanh."
+      ]
+     ],
+     "nguon": "Nguồn: Salesforce, State of Sales 2026."
+    },
+    {
+     "k": "p",
+     "t": "Với bán hàng, MISA cung cấp MISA AVA Bán hàng – “nhân viên AI bán hàng” không ngủ, làm việc 24/7 trên Facebook, Zalo OA, website, TikTok, Instagram. Khác chatbot theo kịch bản, AVA hiểu ngữ cảnh và tư vấn như người bán giỏi: tìm hiểu nhu cầu, giới thiệu sản phẩm, giải đáp băn khoăn, chốt đơn."
+    },
+    {
+     "k": "p",
+     "t": "Thao tác thiết lập chỉ mất khoảng 5 phút. MISA AVA Bán hàng kết nối sẵn với MISA eShop, MISA CukCuk, gom đơn hàng mọi kênh về một nơi. Doanh nghiệp phản hồi khách nhanh hơn, tư vấn đồng đều hơn và giảm chi phí duy trì người trực 24/7."
+    },
+    {
+     "k": "chuyen",
+     "nho": "Câu chuyện khách hàng",
+     "ten": "Thực phẩm NOOM",
+     "t": "là một trong những doanh nghiệp đã dùng MISA AVA Bán hàng để tư vấn, chốt đơn online. Trong năm 2026, AVA đã thực hiện hơn 23.000 hội thoại tư vấn và hơn 2.500 đơn hàng.",
+     "x": [
+      [
+       "23.000+",
+       "Hội thoại tư vấn"
+      ],
+      [
+       "2.500+",
+       "Đơn hàng"
+      ]
+     ],
+     "f": "ava-ban-hang"
+    },
+    {
+     "k": "the",
+     "x": [
+      [
+       "Hỗ trợ khách hàng:",
+       "giải đáp ngay câu hỏi thường gặp; nhân viên tập trung vào tình huống khó. Khách hài lòng, gắn bó lâu hơn.",
+       "chat"
+      ],
+      [
+       "Tuyển dụng:",
+       "tự động trả lời, tương tác với ứng viên, không bỏ lỡ hồ sơ. Tuyển được người nhanh hơn.",
+       "nguoi"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "t": "Với những việc tốn nhiều thời gian, công sức như trên, giải pháp AI đã sẵn sàng. Doanh nghiệp cần rà soát và chuyển dịch sớm để gia tăng năng suất."
+    },
+    {
+     "k": "h",
+     "a": "HỆ SINH THÁI NHÂN SỰ SỐ",
+     "b": "TRONG CÁC ỨNG DỤNG MISA",
+     "n": "03 · CHUYỂN DỊCH BÊN TRONG",
+     "dao": 0
+    },
+    {
+     "k": "p",
+     "t": "Bên trong doanh nghiệp, MISA cung cấp cả một đội ngũ nhân sự số tích hợp sẵn trong các sản phẩm chuyên môn. Các Agent nắm được dữ liệu và thực tế hoạt động của chính doanh nghiệp, chỉ cần kích hoạt là dùng được ngay, không mất công đào tạo."
+    },
+    {
+     "k": "img",
+     "f": "p20-1",
+     "cap": "Một số nhân sự số AVA của MISA cùng nhiều Agent khác: AVA Hóa đơn, Mua hàng, Kho hàng, Đào tạo, IT Helpdesk, Kiểm toán…",
+     "alt": "Sáu nhân sự số AVA: Kế toán, Bán hàng, Chăm sóc và hỗ trợ, Marketing, Nhân sự, Tuyển dụng",
+     "kieu": ""
+    },
+    {
+     "k": "h3",
+     "t": "Doanh nghiệp cần làm gì?"
+    },
+    {
+     "k": "the",
+     "so": 1,
+     "x": [
+      [
+       "01. Rà soát",
+       "tìm những việc lặp lại, tốn thời gian có thể giao cho Agent.",
+       "#217fff"
+      ],
+      [
+       "02. Lựa chọn",
+       "tự xây dựng, huấn luyện Agent theo đặc thù riêng, hoặc dùng Agent dựng sẵn của MISA, chỉ cần chọn và kích hoạt.",
+       "#f58220"
+      ],
+      [
+       "03. Dịch chuyển",
+       "bắt đầu từ việc tốn công nhất, đo năng suất rồi mở rộng.",
+       "#d71920"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "a": "KẾ TOÁN TỰ VẬN HÀNH",
+     "b": "Ví dụ tiêu biểu – Agent kế toán:",
+     "n": "",
+     "dao": 1
+    },
+    {
+     "k": "p",
+     "t": "Trước đây: mua phần mềm kế toán để bạn làm việc."
+    },
+    {
+     "k": "p",
+     "t": "Từ 2027: mua phần mềm kế toán làm việc cho bạn."
+    },
+    {
+     "k": "p",
+     "t": "Phần mềm kế toán MISA chuyển dịch theo dạng Agent: các Agent kế toán tự nhập liệu, hạch toán, đối chiếu và xử lý công việc hằng ngày. Kế toán chỉ tham gia ở những bước cần thiết để kiểm soát kết quả."
+    },
+    {
+     "k": "p",
+     "t": "Từ dữ liệu thực tế của từng doanh nghiệp, trợ lý AVA Kế toán tự phân tích, gợi ý việc có thể tự động hóa và số ngày công tiết kiệm được. Người dùng chỉ cần bật kết nối theo gợi ý."
+    },
+    {
+     "k": "img",
+     "f": "p21-0",
+     "cap": "AVA phân tích dữ liệu và gợi ý việc nên tự động hóa",
+     "alt": "AVA phân tích dữ liệu và gợi ý việc nên tự động hóa",
+     "kieu": ""
+    },
+    {
+     "k": "hop",
+     "ten": "KHÁCH HÀNG ĐƯỢC GÌ?",
+     "x": [
+      [
+       "Tiết kiệm công sức:",
+       "Agent đảm nhận phần việc lặp lại mỗi ngày."
+      ],
+      [
+       "Giảm sai sót:",
+       "AI phát hiện, cảnh báo chênh lệch trước khi thành lỗi."
+      ],
+      [
+       "Số liệu luôn sẵn sàng:",
+       "lãnh đạo ra quyết định nhanh hơn."
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "a": "LÀM MỚI KỸ NĂNG CỦA MÌNH",
+     "b": "MỖI NGƯỜI LAO ĐỘNG CẦN",
+     "n": "04 · CON NGƯỜI DỊCH CHUYỂN",
+     "dao": 1
+    },
+    {
+     "k": "p",
+     "t": "Khi nhân sự số đảm nhận việc lặp lại, con người không bị thay thế mà được nâng tầm để làm việc giá trị cao hơn. Người kế toán là ví dụ rõ nhất; với các vị trí như bán hàng, chăm sóc khách hàng, nhân sự, mỗi người cũng cần nắm bắt kỹ năng và công cụ AI để chuyển dịch tương ứng."
+    },
+    {
+     "k": "bang",
+     "ten": "",
+     "dau": [
+      "Thời thủ công",
+      "→",
+      "Thời tự vận hành"
+     ],
+     "x": [
+      [
+       "Nhập liệu, ghi chép, hạch toán thủ công",
+       "Công việc",
+       "Kích hoạt, thiết lập, vận hành Agent kế toán"
+      ],
+      [
+       "Người trực tiếp thực hiện",
+       "Vai trò",
+       "Kiểm tra, giám sát, tư vấn vận hành"
+      ],
+      [
+       "Nắm vững nghiệp vụ",
+       "Kỹ năng",
+       "Nghiệp vụ + công nghệ, nâng tỷ lệ tự động hóa"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "t": "AI Agent là xu hướng mọi doanh nghiệp cần chuyển dịch. MISA đồng hành bằng giải pháp AI tích hợp sẵn, dễ dùng, đúng tinh thần “Tận tâm phụng sự – Làm chủ AI – Phát triển bền vững”.",
+     "dam": [
+      "“Tận tâm phụng sự – Làm chủ AI – Phát triển bền vững”."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lanh-dao-chinh-phu-danh-gia-cao-he-sinh-thai-so",
+   "muc": "dau-an",
+   "trang": [
+    22,
+    22
+   ],
+   "tieu": [
+    [
+     "LÃNH ĐẠO CHÍNH PHỦ ĐÁNH GIÁ CAO",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "HỆ SINH THÁI SỐ TÍCH HỢP AI",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "DO MISA PHÁT TRIỂN",
+     "n"
+    ]
+   ],
+   "ten": "Lãnh đạo Chính phủ đánh giá cao hệ sinh thái số tích hợp AI do MISA phát triển",
+   "tg": "Trà Lý",
+   "anh": "p22-0",
+   "cap": "Phó Tổng Giám đốc MISA Lê Hữu Nguyên giới thiệu hệ sinh thái số ứng dụng AI do MISA phát triển tới Phó Thủ tướng Chính phủ Hồ Quốc Dũng",
+   "mau": "#217fff",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Tại Diễn đàn Năng suất Chất lượng quốc gia 2026 diễn ra vào 14/8/2026, Phó Thủ tướng Chính phủ Hồ Quốc Dũng và Thứ trưởng Bộ Khoa học và Công nghệ Lê Xuân Định đánh giá cao hệ sinh thái số tích hợp AI do MISA phát triển."
+    },
+    {
+     "k": "p",
+     "t": "Tại khu vực triển lãm, ông Lê Hữu Nguyên - Phó Tổng Giám đốc MISA đã giới thiệu với các lãnh đạo Chính phủ và lãnh đạo Bộ, ban, ngành, địa phương về nền tảng AI hợp nhất AMIS OneAI cùng các giải pháp quản trị hành chính MISA iGOV, quản trị bệnh viện MISA iHOS, quản trị doanh nghiệp MISA AMIS và quản lý bán hàng đa kênh MISA eShop. Qua phần giới thiệu, Phó Thủ tướng và Thứ trưởng bày tỏ kỳ vọng MISA tiếp tục đẩy mạnh nghiên cứu, đổi mới sáng tạo và phát triển các giải pháp phục vụ chuyển đổi số, góp phần phát triển kinh tế đất nước."
+    },
+    {
+     "k": "p",
+     "t": "Trong khuôn khổ Diễn đàn, ông Phạm Trường Giang - Giám đốc Giải pháp Doanh nghiệp phía Nam của Tập đoàn MISA đã chia sẻ về xu hướng Doanh nghiệp tự vận hành (Agentic Enterprise), trong đó, con người cùng phối hợp với các AI Agents để thực hiện công việc. Mô hình này đang định hình lại cách doanh nghiệp vận hành, mở ra cơ hội nâng cao năng suất và chất lượng tăng trưởng."
+    },
+    {
+     "k": "img",
+     "f": "p22-1",
+     "cap": "Phó Thủ tướng Chính phủ Hồ Quốc Dũng (thứ 5 từ trái sang) chụp ảnh cùng MISA tại Diễn đàn",
+     "alt": "Phó Thủ tướng Chính phủ Hồ Quốc Dũng (thứ 5 từ trái sang) chụp ảnh cùng MISA tại Diễn đàn",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Thông qua các hoạt động tại diễn đàn, MISA đã giới thiệu với lãnh đạo Chính phủ, lãnh đạo các bộ, ngành, địa phương và các đại biểu tham dự những kết quả phát triển và ứng dụng giải pháp số. MISA cam kết tiếp tục đầu tư cho đổi mới sáng tạo, đồng hành cùng các đơn vị hành chính sự nghiệp và doanh nghiệp ứng dụng khoa học, công nghệ để xây dựng xã hội số, phát triển kinh tế số và nâng cao năng suất lao động, góp phần xây dựng một Việt Nam hùng cường."
+    }
+   ]
+  },
+  {
+   "id": "ky-ket-hop-tac-cuc-thong-tin-truyen-thong-chinh-phu",
+   "muc": "dau-an",
+   "trang": [
+    23,
+    23
+   ],
+   "tieu": [
+    [
+     "TẬP ĐOÀN MISA",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "VÀ CỤC THÔNG TIN & TRUYỀN THÔNG CHÍNH PHỦ KÝ KẾT HỢP TÁC CHIẾN LƯỢC VỀ CHUYỂN ĐỔI SỐ GIAI ĐOẠN 2026 – 2030",
+     "n"
+    ]
+   ],
+   "ten": "Tập đoàn MISA và Cục Thông tin & Truyền thông Chính phủ ký kết hợp tác chiến lược về chuyển đổi số giai đoạn 2026 – 2030",
+   "tg": "Hà Trang",
+   "anh": "p23-0",
+   "cap": "Hai đơn vị ký kết Bản ghi nhớ hợp tác về chuyển đổi số giai đoạn 2026 – 2030",
+   "mau": "#3a5bc7",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Chiều 20/11/2026, tại Hà Nội, Cục Thông tin và Truyền thông Chính phủ (Văn phòng Chính phủ) và Tập đoàn MISA ký kết ghi nhớ hợp tác về chuyển đổi số giai đoạn 2026 – 2030."
+    },
+    {
+     "k": "p",
+     "t": "Lễ ký kết có sự tham dự của Cục trưởng Nguyễn Hồng Sâm, Phó Chủ tịch HĐQT Tập đoàn MISA Đinh Thị Thúy và đại diện các đơn vị chuyên môn của hai bên."
+    },
+    {
+     "k": "p",
+     "t": "Bản ghi nhớ hợp tác được ký kết trên cơ sở cụ thể hóa Quyết định số 830/QĐ-VPCP ngày 12/11/2025 của Văn phòng Chính phủ về việc phê duyệt Chiến lược chuyển đổi số và dữ liệu của Văn phòng Chính phủ giai đoạn 2025 - 2030."
+    },
+    {
+     "k": "p",
+     "t": "Theo nội dung thỏa thuận, hai bên thống nhất tập trung phối hợp trên 2 lĩnh vực trọng tâm: MISA cung cấp các giải pháp, sản phẩm công nghệ số và công cụ AI do doanh nghiệp phát triển, đồng thời phối hợp đào tạo, bồi dưỡng kỹ năng số gắn với nhu cầu nghiệp vụ thực tế. Ở góc độ hợp tác, Cục sẽ hỗ trợ thông tin, truyền thông về các hoạt động và kết quả phát triển sản phẩm công nghệ số của MISA, phù hợp định hướng chuyển đổi số quốc gia."
+    },
+    {
+     "k": "p",
+     "t": "Phát biểu tại buổi lễ, Cục trưởng Nguyễn Hồng Sâm đánh giá cao nền tảng công nghệ và kinh nghiệm triển khai các giải pháp quản trị, tài chính – kế toán của MISA, đồng thời khẳng định Cục sẽ tạo điều kiện để hai bên triển khai hiệu quả các nội dung hợp tác theo quy định pháp luật. Qua đó, các giải pháp số hữu ích có thể đến gần hơn với người dân và phục vụ công tác tham mưu, chỉ đạo, điều hành của Chính phủ và Thủ tướng Chính phủ."
+    },
+    {
+     "k": "img",
+     "f": "p23-1",
+     "cap": "Cục trưởng Cục Thông tin và Truyền thông Chính phủ Nguyễn Hồng Sâm phát biểu tại lễ ký kết",
+     "alt": "Cục trưởng Cục Thông tin và Truyền thông Chính phủ Nguyễn Hồng Sâm phát biểu tại lễ ký kết",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Phó Chủ tịch HĐQT Tập đoàn MISA Đinh Thị Thúy cam kết phối hợp chặt chẽ với Cục trong tập huấn, chuyển giao công nghệ và kỳ vọng sau 3 - 6 tháng triển khai, việc ứng dụng nền tảng số và AI sẽ mang lại hiệu quả rõ nét trong công tác chuyên môn của Cục, tạo cơ sở để nhân rộng mô hình tới các cơ quan, đơn vị khác."
+    }
+   ]
+  },
+  {
+   "id": "misa-sat-canh-cung-nganh-thue",
+   "muc": "dau-an",
+   "trang": [
+    24,
+    24
+   ],
+   "tieu": [
+    [
+     "MISA SÁT CÁNH CÙNG NGÀNH THUẾ,",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "TIẾP SỨC HỘ KINH DOANH TRÊN HÀNH TRÌNH CHUYỂN ĐỔI SỐ",
+     "n"
+    ]
+   ],
+   "ten": "MISA sát cánh cùng ngành Thuế, tiếp sức hộ kinh doanh trên hành trình chuyển đổi số",
+   "anh": "p24-0",
+   "cap": "Phiên tọa đàm tháo gỡ vướng mắc cho Hộ kinh doanh trong quá trình kê khai Thuế",
+   "mau": "#2c338d",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Trong năm 2026, MISA liên tục khẳng định vai trò là đối tác công nghệ trọng điểm của ngành Thuế thông qua chuỗi hoạt động phối hợp quy mô lớn trên toàn quốc, từ phổ biến chính sách, tập huấn trực tuyến đến ra quân hỗ trợ trực tiếp hộ kinh doanh chuyển đổi từ thuế khoán sang kê khai."
+    },
+    {
+     "k": "p",
+     "t": "Ngay từ đầu năm, MISA đã cùng Cục Thuế triển khai chương trình tập huấn trực tuyến “Cầm tay chỉ việc - Hướng dẫn hộ kinh doanh ghi chép sổ sách, kê khai và nộp thuế thành công” vào ngày 11/02/2026, giúp hàng ngàn hộ kinh doanh nắm vững các kỹ năng quản lý sổ sách và thực hiện nghĩa vụ thuế. Cùng với đó, chương trình “Livestream tuyên truyền, hỗ trợ người nộp thuế năm 2026” cũng được triển khai, mang chính sách thuế đến gần hơn với từng hộ kinh doanh."
+    },
+    {
+     "k": "p",
+     "t": "Đặc biệt trong chiến dịch “60 ngày đêm cao điểm chuyển đổi mô hình từ thuế khoán sang kê khai”, MISA đã huy động tổng lực hơn 3.000 nhân sự và 1.000 đối tác sát cánh cùng cơ quan Thuế trực tiếp hỗ trợ người nộp thuế tại 34 tỉnh thành trên cả nước, đồng thời tặng miễn phí trọn đời phần mềm MISA eShop cho hộ kinh doanh có doanh thu dưới 1 tỷ đồng/năm."
+    },
+    {
+     "k": "img",
+     "f": "p24-1",
+     "cap": "MISA được tuyên dương là doanh nghiệp nộp thuế tiêu biểu Thủ đô năm 2025",
+     "alt": "MISA được tuyên dương là doanh nghiệp nộp thuế tiêu biểu Thủ đô năm 2025",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Với những nỗ lực đó, MISA đã vinh dự được Cục trưởng Cục Thuế khen thưởng theo Quyết định số 681/QĐ-CT vì thành tích xuất sắc trong việc hỗ trợ hộ kinh doanh xóa bỏ thuế khoán. Đặc biệt, tại Hội nghị “Tuyên dương người nộp thuế tiêu biểu Thủ đô năm 2025” diễn ra ngày 26/11/2026, Tập đoàn MISA tiếp tục được Cục Thuế tuyên dương là doanh nghiệp tiêu biểu trong tuân thủ chính sách, pháp luật thuế, góp phần quan trọng vào sự phát triển kinh tế - xã hội và thu ngân sách nhà nước tại Thủ đô."
+    },
+    {
+     "k": "p",
+     "t": "Sự phối hợp chặt chẽ giữa MISA và cơ quan Thuế không chỉ mang đến công cụ số thiết thực mà còn tiếp sức cho cộng đồng hộ kinh doanh tự tin chuyển đổi số, hướng tới một nền kinh tế minh bạch và bền vững."
+    }
+   ]
+  },
+  {
+   "id": "misa-don-sieu-may-tinh-nvidia-dgx-b300",
+   "muc": "dau-an",
+   "trang": [
+    25,
+    25
+   ],
+   "tieu": [
+    [
+     "MISA ĐÓN HỆ THỐNG SIÊU MÁY TÍNH",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "NVIDIA DGX B300 THẾ HỆ MỚI",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "TĂNG TỐC LÀM CHỦ HẠ TẦNG AI",
+     "n"
+    ]
+   ],
+   "ten": "MISA đón hệ thống siêu máy tính NVIDIA DGX B300 thế hệ mới, tăng tốc làm chủ hạ tầng AI",
+   "anh": "p25-2",
+   "kieu": "b300",
+   "mau": "#5c9a2e",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Tháng 12/2026, Tập đoàn MISA chính thức tiếp nhận hệ thống siêu máy tính NVIDIA DGX B300 thế hệ mới, đánh dấu bước đầu tư chiến lược nhằm xây dựng Nhà máy AI (AI Factory) tự chủ, nâng cao năng lực nghiên cứu, phát triển các giải pháp AI phục vụ cơ quan nhà nước, tổ chức, doanh nghiệp và hộ kinh doanh."
+    },
+    {
+     "k": "p",
+     "t": "Không chỉ đầu tư hạ tầng công nghệ tiên tiến, MISA hướng tới làm chủ AI từ hạ tầng, mô hình đến ứng dụng; phát triển các mô hình ngôn ngữ lớn Make in Vietnam, am hiểu tiếng Việt và chuyên sâu về nghiệp vụ kế toán, thuế, tài chính, pháp luật Việt Nam. Đây là nền tảng để MISA phát triển các giải pháp AI thông minh hơn, giúp các đơn vị, tổ chức xử lý công việc nhanh hơn, nâng cao năng suất, tối ưu chi phí, tăng cường bảo mật dữ liệu và giảm phụ thuộc vào công nghệ nước ngoài."
+    },
+    {
+     "k": "img",
+     "f": "p25-1",
+     "cap": "",
+     "alt": "Kỹ sư MISA mở thùng hệ thống NVIDIA DGX B300",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Trước đó, ngày 05/5/2026, đại diện MISA và NVIDIA đã trao đổi về việc ứng dụng công nghệ NVIDIA để xây dựng nền tảng AI tự vận hành 24/7. Hiện MISA đã triển khai cụm hạ tầng on-premise gồm 8 hệ thống NVIDIA DGX H200 kết nối qua NVIDIA Quantum InfiniBand, phục vụ cả huấn luyện và suy luận mô hình. Việc tiếp nhận NVIDIA DGX B300 tiếp tục mở rộng năng lực tính toán của Nhà máy AI, tạo thêm nền tảng để MISA phát triển các mô hình quy mô lớn và các AI Agent có khả năng phối hợp, xử lý quy trình liên tục."
+    },
+    {
+     "k": "p",
+     "t": "Năng lực triển khai AI của MISA cũng được NVIDIA giới thiệu trên website toàn cầu như một trường hợp ứng dụng AI Factory và Agentic AI trong tự động hóa quy trình doanh nghiệp. Đây là sự ghi nhận cho nỗ lực của MISA trong hành trình làm chủ công nghệ AI và phát triển các sản phẩm Make in Vietnam."
+    },
+    {
+     "k": "img",
+     "f": "p25-0",
+     "cap": "MISA được giới thiệu trên website toàn cầu của NVIDIA như một điển hình triển khai AI Factory và Agentic AI",
+     "alt": "MISA được giới thiệu trên website toàn cầu của NVIDIA như một điển hình triển khai AI Factory và Agentic AI",
+     "kieu": "rong"
+    }
+   ]
+  },
+  {
+   "id": "misa-tu-hao-la-thuong-hieu-quoc-gia-viet-nam-2026",
+   "muc": "dau-an",
+   "trang": [
+    26,
+    26
+   ],
+   "tieu": [
+    [
+     "MISA TỰ HÀO",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "LÀ THƯƠNG HIỆU QUỐC GIA",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "VIỆT NAM 2026",
+     "l"
+    ]
+   ],
+   "ten": "MISA tự hào là Thương hiệu quốc gia Việt Nam 2026",
+   "tg": "Khánh Linh",
+   "anh": "p26-0",
+   "cap": "",
+   "alt": "Đại diện MISA nhận biểu trưng Thương hiệu quốc gia Việt Nam 2026",
+   "mau": "#00704a",
+   "noi": [
+    {
+     "k": "p",
+     "t": "Ngày 16/10/2026, hai nền tảng số MISA AMIS và MISA ASP đã được vinh danh tại Lễ công bố sản phẩm đạt Thương hiệu quốc gia Việt Nam 2026. Đây là sự ghi nhận cho những đóng góp và thành tựu nổi bật của MISA trong lĩnh vực công nghệ thông tin, đồng thời khẳng định năng lực của các giải pháp số Việt trong tiến trình chuyển đổi số quốc gia."
+    },
+    {
+     "k": "p",
+     "t": "Dấu ấn này được tạo nên từ năng lực công nghệ và những giá trị thiết thực mà các nền tảng MISA mang lại cho cộng đồng doanh nghiệp. Trong đó, MISA AMIS cung cấp hệ sinh thái quản trị toàn diện, hỗ trợ hơn 500.000 doanh nghiệp vận hành hiệu quả với những kết quả tích cực như tiết kiệm 25% chi phí, tăng 47% năng suất và 32% lợi nhuận. MISA cũng định hướng tích hợp AI Agent nhằm tự động hóa công việc, giảm thao tác lặp lại và nâng cao năng suất. Đây là chìa khóa để hình thành mô hình “doanh nghiệp không ngủ” tự vận hành 24/7, luôn sẵn sàng tiếp nhận thông tin, xử lý công việc và tạo ra giá trị."
+    },
+    {
+     "k": "p",
+     "t": "Bên cạnh đó, MISA ASP đóng vai trò cầu nối giữa các đơn vị kế toán dịch vụ, đại lý thuế với doanh nghiệp và hộ kinh doanh. Nền tảng ứng dụng AI và tự động hóa vào nhiều nghiệp vụ như xử lý hóa đơn, cảnh báo rủi ro, hạch toán và lập tờ khai thuế. Nhờ đó, năng suất kế toán dịch vụ có thể tăng gấp 10 lần, với tới 90% quy trình được tự động hóa."
+    },
+    {
+     "k": "p",
+     "t": "Nối tiếp sự công nhận Thương hiệu quốc gia Việt Nam từ năm 2024, MISA cam kết tiếp tục đổi mới sáng tạo để cung cấp các giải pháp số đột phá, thúc đẩy mạnh mẽ hành trình chuyển đổi số toàn diện cho các tổ chức, doanh nghiệp, cá nhân. Từ đó, cùng góp phần xây dựng nền kinh tế số vững mạnh và phồn thịnh cho đất nước trong kỷ nguyên Agentic AI."
+    },
+    {
+     "k": "amis",
+     "x": [
+      [
+       "TÀI CHÍNH",
+       "KẾ TOÁN",
+       "#3fae49",
+       [
+        [
+         "AMIS Kế toán",
+         "ketoan"
+        ],
+        [
+         "MISA meInvoice",
+         "meinvoice"
+        ],
+        [
+         "MISA Esign",
+         "esign"
+        ]
+       ]
+      ],
+      [
+       "MARKETING",
+       "BÁN HÀNG",
+       "#f0a81c",
+       [
+        [
+         "AMIS CRM",
+         "crm"
+        ],
+        [
+         "AMIS aiMarketing",
+         "aimarketing"
+        ],
+        [
+         "AMIS Khuyến mại",
+         "khuyenmai"
+        ]
+       ]
+      ],
+      [
+       "SẢN XUẤT",
+       "CUNG ỨNG",
+       "#07915a",
+       [
+        [
+         "AMIS Sản xuất",
+         "sanxuat"
+        ],
+        [
+         "AMIS Mua hàng",
+         "muahang"
+        ],
+        [
+         "AMIS Kho hàng",
+         "khohang"
+        ]
+       ]
+      ],
+      [
+       "QUẢN LÝ",
+       "ĐIỀU HÀNH",
+       "#e62b33",
+       [
+        [
+         "AMIS Quy trình",
+         "quytrinh"
+        ],
+        [
+         "AMIS WeSign",
+         "wesign"
+        ],
+        [
+         "AMIS Công việc",
+         "congviec"
+        ]
+       ]
+      ],
+      [
+       "NHÂN SỰ",
+       "",
+       "#2a9fe0",
+       [
+        [
+         "AMIS Chấm công",
+         "chamcong"
+        ],
+        [
+         "AMIS Tuyển dụng",
+         "tuyendung"
+        ],
+        [
+         "AMIS Tiền lương",
+         "tienluong"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "misa-duoc-vinh-danh-asocio-2026",
+   "muc": "dau-an",
+   "trang": [
+    27,
+    27
+   ],
+   "tieu": [
+    [
+     "MISA ĐƯỢC VINH DANH",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "LÀ DOANH NGHIỆP PHÁT TRIỂN AI VÌ LỢI ÍCH CỘNG ĐỒNG",
+     "l"
+    ]
+   ],
+   "ten": "MISA được vinh danh là doanh nghiệp phát triển AI vì lợi ích cộng đồng",
+   "tg": "Vương Lân",
+   "anh": "p27-0",
+   "alt": "Đoàn MISA nhận giải thưởng tại đêm trao giải ASOCIO Digital & AI Summit 2026",
+   "mau": "#217fff",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Ngày 06/10/2026, tại Lễ trao giải thưởng ASOCIO Digital & AI Awards 2026, Tập đoàn MISA được vinh danh tại hạng mục AI vì lợi ích cộng đồng (AI for Public Good Award) với 2 giải pháp bao gồm Nền tảng AI hợp nhất MISA OneAI và Nền tảng Nhân viên AI MISA Agentwork được tích hợp trên Robot Lễ tân."
+    },
+    {
+     "k": "p",
+     "t": "Giải thưởng là sự ghi nhận của quốc tế đối với những nỗ lực và thành tựu nổi bật của MISA trong nghiên cứu, phát triển và ứng dụng AI để giải quyết các bài toán thực tiễn, tạo ra những giá trị thiết thực cho cộng đồng và xã hội. Mỗi hạng mục của giải thưởng chỉ lựa chọn một đại diện trong số các quốc gia tham dự. Thành tích này không chỉ khẳng định năng lực công nghệ và tinh thần đổi mới sáng tạo của MISA, mà còn góp phần nâng cao vị thế của doanh nghiệp Việt Nam tại khu vực châu Á - châu Đại Dương và tiềm năng vươn ra thị trường quốc tế."
+    },
+    {
+     "k": "img",
+     "f": "p27-1",
+     "cap": "Ông Lê Hữu Nguyên - Phó Tổng Giám đốc MISA (thứ 3 từ trái sang) nhận giải thưởng ASOCIO 2026",
+     "alt": "Ông Lê Hữu Nguyên - Phó Tổng Giám đốc MISA (thứ 3 từ trái sang) nhận giải thưởng ASOCIO 2026",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Theo ông Lê Hữu Nguyên - Phó Tổng Giám đốc Tập đoàn MISA, ASOCIO Digital & AI Awards 2026 không chỉ là niềm tự hào của MISA mà còn là minh chứng cho trí tuệ Việt Nam có thể chinh phục sân chơi quốc tế. MISA sẽ không ngừng nỗ lực, góp phần đưa vị thế Việt Nam lên vị trí cao hơn trên bản đồ công nghệ toàn cầu. Với vai trò là doanh nghiệp công nghệ xuất sắc khu vực châu Á - châu Đại Dương, MISA cam kết tiếp tục đầu tư nghiên cứu, phát triển và ứng dụng AI nhằm đồng hành cùng Chính phủ, các cơ quan, tổ chức và người dân trong kỷ nguyên mới. Đây cũng là định hướng xuyên suốt của MISA trên hành trình tiên phong đưa công nghệ Việt giải quyết các bài toán thực tiễn, tạo ra những giá trị thiết thực cho cộng đồng."
+    }
+   ]
+  },
+  {
+   "id": "dau-an-misa-15-tin-noi-bat",
+   "muc": "dau-an",
+   "trang": [
+    29,
+    33
+   ],
+   "tieu": [
+    [
+     "DẤU ẤN MISA",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "15 TIN NỔI BẬT",
+     "n"
+    ]
+   ],
+   "ten": "Dấu ấn MISA: 15 tin nổi bật",
+   "anh": "tin-03",
+   "kieu": "tin",
+   "mau": "#1966cc",
+   "noi": [
+    {
+     "k": "tin",
+     "t": "Liên minh An toàn thông tin CYSEEX tổ chức hội thảo thường niên 2026",
+     "f": "tin-01",
+     "x": [
+      "Ngày 21/10/2026, Liên minh An toàn thông tin CYSEEX tổ chức Hội thảo CYSEEX 2026 với chủ đề “Kiến tạo năng lực phòng thủ tự động trong kỷ nguyên AI và hậu lượng tử”. Chương trình quy tụ đại diện cơ quan quản lý, hiệp hội, doanh nghiệp công nghệ, lãnh đạo phụ trách công nghệ và an ninh mạng cùng các chuyên gia trong nước, tập trung vào hai yêu cầu đang ngày càng cấp thiết: tự động hóa phòng thủ bằng AI và chuẩn bị bảo vệ dữ liệu trước rủi ro từ máy tính lượng tử."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA mở rộng mạng lưới hợp tác, đưa tài chính số đến gần hơn với doanh nghiệp",
+     "f": "tin-02",
+     "x": [
+      "Năm 2026, MISA liên tiếp mở rộng hợp tác với các ngân hàng và tổ chức tài chính. Trong lĩnh vực ngân hàng, MISA ký kết hợp tác chiến lược cùng PVcomBank và HDBank nhằm phát triển hệ sinh thái tài chính số, tích hợp dịch vụ ngân hàng vào nền tảng công nghệ để mở rộng tiện ích cho doanh nghiệp và hộ kinh doanh.",
+      "Song song đó, MISA hợp tác với LOTTE Finance và Chailease để kết nối nền tảng công nghệ với năng lực tài chính của đối tác. Qua đó, doanh nghiệp và cá nhân có thêm lựa chọn tiếp cận dịch vụ tài chính số cùng nguồn vốn phù hợp cho nhu cầu sản xuất, kinh doanh và tiêu dùng."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA khởi công xây dựng Tòa nhà Saigon Innovation Center tại TP. Hồ Chí Minh",
+     "f": "tin-03",
+     "x": [
+      "Sáng 11/4/2026, Tập đoàn MISA tổ chức lễ khởi công xây dựng Tòa nhà Saigon Innovation Center tại TP. Hồ Chí Minh, đánh dấu bước tiến quan trọng trong chiến lược phát triển, góp phần khẳng định vị thế của doanh nghiệp tại khu vực phía Nam.",
+      "Với quy mô dự kiến khoảng 3.000 chỗ làm việc, Saigon Innovation Center được đầu tư nhằm đáp ứng nhu cầu phát triển dài hạn của MISA. Khi hoàn thành, công trình không chỉ là không gian làm việc của đội ngũ cán bộ, nhân viên mà còn hướng tới trở thành trung tâm đổi mới sáng tạo, hội tụ công nghệ, tri thức và khát vọng phát triển."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "Phần mềm kế toán MISA sẵn sàng đáp ứng Thông tư 58/2026/TT-BTC",
+     "f": "tin-04",
+     "x": [
+      "Từ ngày 01/7/2026, Thông tư 58/2026/TT-BTC về chế độ kế toán doanh nghiệp siêu nhỏ chính thức được áp dụng. Trước yêu cầu mới, MISA đã cập nhật phần mềm, hỗ trợ các đơn vị thực hiện kế toán đúng quy định.",
+      "Bên cạnh việc đáp ứng chế độ kế toán mới, phần mềm MISA hỗ trợ nhiều chế độ kế toán trên cùng một nền tảng, phục vụ xuyên suốt hành trình từ hộ kinh doanh đến doanh nghiệp lớn. Nhờ đó, các đơn vị có thể duy trì hệ thống khi chuyển đổi mô hình hoặc mở rộng quy mô, hạn chế thay đổi phần mềm, chuyển đổi dữ liệu và đào tạo lại nhân sự."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA chính thức ra mắt nền tảng kết nối bảo hiểm MISA Insurance",
+     "f": "tin-05",
+     "x": [
+      "Tập đoàn MISA ra mắt nền tảng MISA Insurance, kết nối doanh nghiệp, hộ kinh doanh và cá nhân với các nhà cung cấp bảo hiểm. Nền tảng cho phép đăng ký, thanh toán, nhận giấy chứng nhận điện tử và quản lý tập trung hợp đồng, giúp đơn giản hóa thủ tục, thuận tiện theo dõi và gia hạn bảo hiểm.",
+      "Trong giai đoạn đầu, MISA hợp tác với PVI và BSH triển khai bảo hiểm bắt buộc trách nhiệm dân sự và bảo hiểm thiệt hại vật chất xe cơ giới. Với việc số hóa quy trình, MISA Insurance hướng tới nâng cao trải nghiệm và hỗ trợ khách hàng chủ động phòng ngừa rủi ro."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA eShop đạt được những thành tích ấn tượng tại Sao Khuê 2026",
+     "f": "tin-06",
+     "x": [
+      "Ngày 28/5/2026, phần mềm quản lý bán hàng MISA eShop của Tập đoàn MISA đã xuất sắc được xướng tên tại Lễ vinh danh và trao giải thưởng Sao Khuê 2026, đồng thời được ghi danh trên Bản đồ Giải pháp Công nghệ số Việt Nam 2026 tại nhóm Kinh tế nền tảng - lĩnh vực Thương mại điện tử (E-commerce). Giải pháp được đánh giá cao nhờ khả năng đáp ứng toàn diện nhu cầu quản lý và vận hành bán lẻ hiện đại, đồng thời hướng tới mô hình kinh doanh minh bạch, hiệu quả và phát triển bền vững cho hộ kinh doanh và doanh nghiệp bán lẻ."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA vinh dự nhận bằng khen của Chủ tịch UBND TP. Hồ Chí Minh",
+     "f": "tin-07",
+     "x": [
+      "Ngày 16/3/2026, tại Lễ kỷ niệm 25 năm phát triển Công viên Phần mềm Quang Trung (QTSC), Tập đoàn MISA vinh dự nhận Bằng khen của Chủ tịch UBND TP. Hồ Chí Minh, ghi nhận những đóng góp thiết thực cho sự phát triển của cộng đồng doanh nghiệp thành phố và QTSC. Phó Chủ tịch HĐQT MISA Lữ Hồng Chương cũng được trao Bằng khen cá nhân, ghi nhận những đóng góp nổi bật cho sự phát triển của thành phố.",
+      "Trong khuôn khổ sự kiện, Phó Tổng Giám đốc MISA Lê Hữu Nguyên đại diện Tập đoàn ký kết hợp tác chiến lược với QTSC, hướng tới phát triển hệ sinh thái giải pháp chuyển đổi số, góp phần nâng cao năng lực cạnh tranh cho cộng đồng doanh nghiệp."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "Dấu ấn 5 năm MISA đồng hành cùng chuyển đổi số ngành Ngân hàng",
+     "f": "tin-08",
+     "x": [
+      "Ngày 18/8/2026, trong khuôn khổ Sự kiện Chuyển đổi số ngành Ngân hàng năm 2026, MISA đại diện doanh nghiệp công nghệ báo cáo với Thống đốc Ngân hàng Nhà nước về kết quả 5 năm đồng hành cùng ngành Ngân hàng chuyển đổi số. Theo đó, MISA chia sẻ những kết quả nổi bật từ việc triển khai MISA Lending - nền tảng kết nối vay vốn giúp doanh nghiệp, hộ kinh doanh tiếp cận nguồn vốn dựa trên dữ liệu tài chính. Đến nay, nền tảng đã kết nối với 16 ngân hàng, đạt tổng hạn mức cấp vốn 23.860 tỷ đồng và tổng giải ngân 40.090 tỷ đồng, góp phần khơi thông dòng vốn cho cộng đồng kinh doanh."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA khẳng định uy tín qua sự ghi nhận từ các cơ quan quản lý nhà nước",
+     "f": "tin-09",
+     "x": [
+      "Trong năm 2026, Tập đoàn MISA liên tiếp nhận được sự ghi nhận từ các cơ quan quản lý nhà nước và tổ chức chuyên ngành.",
+      "Ngày 14/8/2026, Bộ Khoa học và Công nghệ trao tặng Bằng khen cho Tập đoàn MISA, ghi nhận những đóng góp trong hoạt động khoa học, công nghệ, đổi mới sáng tạo và phát triển cộng đồng doanh nghiệp công nghệ số Việt Nam. Tiếp theo đó, ngày 8/11/2026, MISA được Bộ Văn hóa, Thể thao và Du lịch vinh danh “Doanh nghiệp đạt chuẩn văn hóa kinh doanh Việt Nam” ở tầng Dẫn dắt, ghi nhận những nỗ lực bền bỉ trong xây dựng văn hóa doanh nghiệp lấy sứ mệnh “Phụng sự xã hội” làm nền tảng."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA được UBND TP. Hà Nội ghi nhận nỗ lực triển khai Kế hoạch 100 ngày chuyển đổi số",
+     "f": "tin-10",
+     "x": [
+      "Ngày 30/9/2026, tại Hội nghị xử lý điểm nghẽn của doanh nghiệp khoa học và công nghệ, khởi nghiệp sáng tạo và công nghệ số, MISA vinh dự nhận Thư cảm ơn của lãnh đạo UBND TP. Hà Nội vì những đóng góp tích cực trong Kế hoạch 100 ngày chuyển đổi số trên địa bàn. Đây không chỉ là sự ghi nhận đối với những đóng góp của MISA trong một chương trình cụ thể, mà còn thể hiện vai trò của doanh nghiệp công nghệ trong việc chung tay cùng Thành phố thúc đẩy chuyển đổi số."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA đồng hành cùng doanh nghiệp hướng tới mô hình tự vận hành tại CEOxAI 2026",
+     "f": "tin-11",
+     "x": [
+      "Ngày 05/6/2026 tại Hà Nội và 23/7/2026 tại TP. Hồ Chí Minh, Tập đoàn MISA phối hợp cùng các hội, hiệp hội doanh nghiệp tổ chức chuỗi hội thảo CEOxAI, giới thiệu mô hình Agentic Enterprise, hướng tới doanh nghiệp tự vận hành 24/7 bằng công nghệ số và AI Agent.",
+      "Thông qua chia sẻ chuyên gia, kinh nghiệm thực tiễn và trải nghiệm giải pháp, chương trình gợi mở lộ trình kết nối dữ liệu, chuẩn hóa quy trình và ứng dụng AI vào quản trị. Trên cơ sở đó, MISA giới thiệu nền tảng MISA AMIS tích hợp AI Agent, hỗ trợ doanh nghiệp nâng cao năng suất và hiệu quả vận hành."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA chia sẻ giải pháp quản trị và tăng trưởng tại các diễn đàn công nghệ lớn",
+     "f": "tin-12",
+     "x": [
+      "Tại Tech4life, BizTech và VSMCamp 2026, đại diện MISA chia sẻ các giải pháp ứng dụng dữ liệu và AI nhằm nâng cao năng lực quản trị, thúc đẩy tăng trưởng doanh nghiệp.",
+      "Tại Tech4life, MISA nhấn mạnh vai trò của dữ liệu và Fintech trong mở rộng khả năng tiếp cận vốn. Còn tại BizTech, đại diện tập đoàn giới thiệu mô hình tự vận hành 24/7 bằng AI Agent. Tiếp nối chủ đề này tại VSMCamp, MISA đề cập đến xu hướng Agentic Commerce, tập trung vào kết nối dữ liệu, tự động hóa bán hàng và kiểm soát AI, giúp doanh nghiệp thích ứng với hành vi mua sắm mới."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA được vinh danh tại Thương hiệu Mạnh và Better Choice Awards 2026",
+     "f": "tin-13",
+     "x": [
+      "Ngày 03/10/2026, MISA được vinh danh “Doanh nghiệp Phát triển ấn tượng” tại Thương hiệu Mạnh 2026, ghi nhận hành trình đổi mới công nghệ và bước chuyển từ nền tảng số sang AI và Agentic AI. Tiếp nối thành tích này, ngày 4/10/2026, nền tảng quản trị doanh nghiệp hợp nhất MISA AMIS nhận giải “Giải pháp đổi mới sáng tạo phục vụ doanh nghiệp” tại Better Choice Awards 2026.",
+      "Hai danh hiệu ghi nhận nỗ lực đổi mới công nghệ của MISA, đồng thời khẳng định giá trị thực tiễn của các giải pháp trong việc nâng cao hiệu quả quản trị, tối ưu vận hành và hỗ trợ doanh nghiệp chuyển đổi số, hướng tới phát triển bền vững."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "Lãnh đạo MISA được tín nhiệm giữ trọng trách tại nhiều hiệp hội",
+     "f": "tin-14",
+     "x": [
+      "Trong nhiệm kỳ 2026 - 2031, Chủ tịch HĐQT MISA Lữ Thành Long tiếp tục được bầu làm Phó Chủ tịch Hiệp hội Phần mềm và Dịch vụ Công nghệ thông tin Việt Nam (VINASA); Phó Chủ tịch HĐQT Nguyễn Xuân Hoàng tái đắc cử Phó Chủ tịch Hội Doanh nghiệp trẻ Hà Nội (HanoiBA); Phó Chủ tịch HĐQT Đinh Thị Thúy được bầu làm Phó Chủ tịch Hội Doanh nghiệp Sản xuất Sản phẩm Công nghiệp Chủ lực Thành phố Hà Nội (HAMI).",
+      "Sự tín nhiệm này ghi nhận đóng góp của lãnh đạo MISA, đồng thời mở ra cơ hội để Tập đoàn tăng cường đồng hành cùng các hiệp hội, thúc đẩy ứng dụng AI, chuyển đổi số và nâng cao năng lực quản trị cho cộng đồng doanh nghiệp."
+     ]
+    },
+    {
+     "k": "tin",
+     "t": "MISA mở rộng kết nối, hợp tác cùng các tập đoàn công nghệ hàng đầu thế giới",
+     "f": "tin-15",
+     "x": [
+      "Tháng 04/2026, MISA và Microsoft thống nhất thúc đẩy hợp tác sâu rộng trong triển khai chiến lược AI-First, hướng tới tự động hóa toàn bộ quy trình phát triển phần mềm bằng AI (Agentic Coding). Tháng 5/2026, thông qua buổi làm việc với NVIDIA, MISA chính thức ứng dụng công nghệ của đối tác để xây dựng nền tảng AI tự vận hành 24/7 phục vụ trực tiếp doanh nghiệp, hộ kinh doanh và đơn vị hành chính công. Những kết nối này góp phần giúp MISA tiếp cận công nghệ tiên tiến, nâng cao năng lực nghiên cứu, phát triển và từng bước làm chủ công nghệ lõi, phục vụ các bài toán thực tiễn tại Việt Nam."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khi-tro-ly-ai-misa-cung-can-bo-co-so-go-kho-cong-viec",
+   "muc": "tieng-vong",
+   "trang": [
+    35,
+    37
+   ],
+   "tieu": [
+    [
+     "KHI TRỢ LÝ AI MISA",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "CÙNG CÁN BỘ CƠ SỞ",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "GỠ KHÓ CÔNG VIỆC",
+     "l"
+    ]
+   ],
+   "ten": "Khi trợ lý AI MISA cùng cán bộ cơ sở gỡ khó công việc",
+   "tg": "Danh Sơn",
+   "anh": "oneai-dau",
+   "alt": "Giao diện nền tảng MISA AMIS OneAI",
+   "mau": "#e2431f",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Từ rút ngắn thời gian làm báo cáo đến hỗ trợ rà soát hàng nghìn đầu việc, nền tảng AI hợp nhất MISA OneAI đang được cán bộ tại các cơ sở địa phương ứng dụng để nâng cao năng suất công việc. MISA OneAI đang cho thấy cách công nghệ có thể góp thêm một trợ thủ cho chính quyền cơ sở."
+    },
+    {
+     "k": "oneai",
+     "x": [
+      [
+       "Quản lý & điều hành",
+       "#6a4bea",
+       [
+        "Lập kế hoạch",
+        "Tóm tắt cuộc họp",
+        "Phân tích báo cáo",
+        "Dự báo xu hướng thị trường"
+       ]
+      ],
+      [
+       "Bán hàng",
+       "#2f6df6",
+       [
+        "Viết email chào hàng",
+        "Lập kịch bản gọi điện",
+        "Xử lý tình huống",
+        "Phân tích thị trường"
+       ]
+      ],
+      [
+       "Tài chính - Kế toán",
+       "#0b84c9",
+       [
+        "Tra cứu quy định",
+        "Đối chiếu chứng từ",
+        "Phân tích dữ liệu",
+        "Lập báo cáo"
+       ]
+      ],
+      [
+       "Tiện ích",
+       "#e2431f",
+       [
+        "Dịch thuật",
+        "Tóm tắt file/video",
+        "Kiểm tra ngữ pháp",
+        "Trợ lý excel"
+       ]
+      ],
+      [
+       "Nhân sự",
+       "#2f6df6",
+       [
+        "Viết JD",
+        "Phân tích dữ liệu nhân sự",
+        "Sàng lọc CV",
+        "Lên kịch bản phỏng vấn"
+       ]
+      ],
+      [
+       "Marketing",
+       "#e2431f",
+       [
+        "Tối ưu SEO",
+        "Viết email marketing",
+        "Tạo nội dung",
+        "Hỗ trợ thiết kế",
+        "Phân tích insight"
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Hỗ trợ 80% khối lượng công việc xây dựng Đề án “Vị trí việc làm”"
+    },
+    {
+     "k": "p",
+     "t": "Từ tháng 5/2026, MISA OneAI được triển khai trên phạm vi xã Thanh Nưa, tỉnh Điện Biên. Cán bộ sử dụng công cụ trong nhiều nhiệm vụ như xây dựng báo cáo, tổng hợp dữ liệu và nghiên cứu văn bản dung lượng lớn."
+    },
+    {
+     "k": "p",
+     "t": "Nhận thấy tiềm năng nâng cao năng suất công việc khi ứng dụng MISA OneAI – anh Nguyễn Minh Huấn, chuyên viên Phòng Văn hóa - Xã hội, UBND xã Thanh Nưa đã đề xuất triển khai tại đơn vị và được lãnh đạo xã ủng hộ."
+    },
+    {
+     "k": "p",
+     "t": "Thay đổi dễ nhận thấy nhất đến từ công việc thường ngày. Trước đây, để hoàn thành một báo cáo, cán bộ phải mất 2-3 ngày để tìm kiếm, tổng hợp thông tin từ nhiều nguồn, sắp xếp dữ liệu rồi xây dựng nội dung."
+    },
+    {
+     "k": "p",
+     "t": "Hiện nay, khi được cung cấp đủ tài liệu và dữ liệu đầu vào, MISA OneAI hỗ trợ xây dựng khung nội dung ban đầu để cán bộ rà soát, bổ sung và hoàn thiện."
+    },
+    {
+     "k": "p",
+     "t": "Nền tảng cũng hỗ trợ đáng kể trong quá trình xây dựng đề án “Vị trí việc làm”. Hàng nghìn đầu công việc trong nhiều bảng biểu, tài liệu cần được đối chiếu, thống kê cẩn thận. Theo chia sẻ từ địa phương, MISA OneAI đã hỗ trợ khoảng 80% khối lượng công việc, giảm đáng kể thao tác rà soát và tổng hợp thủ công."
+    },
+    {
+     "k": "p",
+     "t": "Từ trải nghiệm cá nhân, cán bộ xã còn chủ động xây dựng các mẫu câu lệnh (prompt) để chia sẻ, áp dụng tại nhiều phòng ban. Những cách làm hữu ích dần được lan tỏa, giúp đồng nghiệp thuận lợi hơn khi tiếp cận công cụ."
+    },
+    {
+     "k": "img",
+     "f": "p35-1",
+     "cap": "Cán bộ xã Thanh Nưa chủ động xây dựng các mẫu câu lệnh trên MISA OneAI để dùng chung cho các phòng ban.",
+     "alt": "Cán bộ xã Thanh Nưa chủ động xây dựng các mẫu câu lệnh trên MISA OneAI để dùng chung cho các phòng ban.",
+     "kieu": ""
+    },
+    {
+     "k": "h3",
+     "t": "Mở rộng ứng dụng AI từ hành chính đến truyền thông"
+    },
+    {
+     "k": "gal",
+     "x": [
+      {
+       "f": "p36-0",
+       "cap": "",
+       "alt": "Sản phẩm tuyên truyền quy định xử phạt vi phạm hành chính trong lĩnh vực quốc phòng"
+      },
+      {
+       "f": "p36-1",
+       "cap": "",
+       "alt": "Sản phẩm tuyên truyền chương trình chiếu phim miễn phí"
+      }
+     ],
+     "kieu": "2",
+     "cap": "Các sản phẩm tuyên truyền do Phòng Văn hóa - Xã hội, UBND xã Kiến Xương sản xuất bằng MISA OneAI"
+    },
+    {
+     "k": "p",
+     "t": "Tại xã Kiến Xương, tỉnh Hưng Yên, MISA OneAI được khai thác trong cả công tác hành chính và truyền thông. Sau gần một năm triển khai, nền tảng đã được sử dụng tại HĐND, UBND, Mặt trận Tổ quốc cùng các bộ phận liên quan."
+    },
+    {
+     "k": "p",
+     "t": "Cán bộ ứng dụng nền tảng trong những công việc lặp lại, tiêu tốn nhiều thời gian, từ soạn thảo văn bản, tổng hợp thông tin đến xây dựng nội dung tuyên truyền. Đáng chú ý, nội dung văn bản có thể tiếp tục được phát triển thành hình ảnh, video, âm thanh hoặc infographic, giúp thông tin chính sách và hoạt động địa phương trở nên trực quan hơn."
+    },
+    {
+     "k": "p",
+     "t": "Chị Nguyễn Thị Hà Linh, chuyên viên Phòng Văn hóa - Xã hội, trực tiếp quản lý tài khoản quản trị và theo dõi tình hình sử dụng tại đơn vị. Chị cho biết phần lớn các bộ phận đã tiếp cận công cụ, dù mức độ ứng dụng khác nhau tùy đặc thù công việc. Trước đây, một sản phẩm thiết kế bằng công cụ chuyên dụng như Photoshop có thể cần 1-2 ngày để hoàn thiện. Với AI, một số sản phẩm có thể được thực hiện trong vài phút. Thời gian thiết kế hình ảnh minh họa được rút ngắn, còn thông điệp có thêm cách thể hiện sinh động để người dân dễ tiếp cận."
+    },
+    {
+     "k": "p",
+     "t": "Tốc độ nhanh hơn không đồng nghĩa bỏ qua khâu biên tập. Theo chị Hà Linh, AI giống như “một tờ giấy trắng”: người dùng cần cung cấp thông tin, hướng dẫn và điều chỉnh để có kết quả phù hợp. Cán bộ vẫn cần hiểu lĩnh vực phụ trách, biết cách đặt yêu cầu và kiểm tra nội dung trước khi sử dụng."
+    },
+    {
+     "k": "p",
+     "t": "Để hỗ trợ quá trình làm quen, địa phương đã phối hợp với MISA tổ chức các buổi tập huấn thực hành, giúp đưa công cụ được ứng dụng rộng rãi và tạo ra nhiều hiệu quả trong đơn vị."
+    },
+    {
+     "k": "h3",
+     "t": "Từng bước xây dựng trợ lý AI theo lĩnh vực"
+    },
+    {
+     "k": "gal",
+     "x": [
+      {
+       "f": "p37-0",
+       "cap": "",
+       "alt": "Hội trường buổi tập huấn"
+      },
+      {
+       "f": "p37-1",
+       "cap": "",
+       "alt": "Cán bộ xã thực hành trên máy tính"
+      },
+      {
+       "f": "p37-2",
+       "cap": "",
+       "alt": "Diễn giả phát biểu tại buổi tập huấn"
+      }
+     ],
+     "kieu": "3",
+     "cap": "MISA tập huấn, bồi dưỡng chuyên sâu kỹ năng ứng dụng MISA OneAI tại xã Kiến Xương."
+    },
+    {
+     "k": "p",
+     "t": "Xã Bình Tân, tỉnh Đồng Nai đã cấp 95 tài khoản MISA OneAI cho các khối Đảng, chính quyền, Mặt trận Tổ quốc và các tổ chức đoàn thể. Cán bộ đánh giá cao khả năng tích hợp nhiều mô hình AI trên cùng nền tảng, từ đó linh hoạt lựa chọn hoặc kết hợp công cụ theo yêu cầu nhiệm vụ."
+    },
+    {
+     "k": "p",
+     "t": "Trên cơ sở đó, Bình Tân đang từng bước xây dựng trợ lý AI chuyên biệt cho từng lĩnh vực. Mỗi trợ lý được cung cấp tài liệu, dữ liệu và câu lệnh phù hợp với nhiệm vụ phụ trách. Chẳng hạn, trợ lý hỗ trợ lĩnh vực giáo dục có thể được bổ sung tài liệu chuyên ngành để phục vụ tra cứu, tổng hợp thông tin, giúp phản hồi chính xác hơn."
+    },
+    {
+     "k": "p",
+     "t": "Anh Nghiêm Văn Nam, Trưởng phòng Văn hóa - Xã hội xã Bình Tân, cho biết AI có thể hỗ trợ rà soát tờ trình, dự án và hồ sơ chuyên môn có dung lượng lớn, phát hiện điểm chưa thống nhất hoặc nội dung cần lưu ý. Nhóm phụ trách truyền thông cũng sử dụng MISA OneAI để hỗ trợ xây dựng video, hình ảnh và infographic. Một số đơn vị thử nghiệm chuyển ghi âm cuộc họp thành văn bản nhằm giảm thời gian ghi chép, tổng hợp."
+    },
+    {
+     "k": "p",
+     "t": "Xã Bình Tân không chỉ đưa AI đến với cán bộ mà còn hướng tới giúp mỗi người khai thác công cụ hiệu quả với lĩnh vực, nhiệm vụ của mình."
+    },
+    {
+     "k": "p",
+     "t": "Thực tế tại Thanh Nưa, Kiến Xương và Bình Tân cho thấy, khi được hướng dẫn và chia sẻ kinh nghiệm, cán bộ có thể khai thác MISA OneAI phù hợp với từng nhiệm vụ. AI không thay thế cán bộ mà hỗ trợ giải phóng cán bộ khỏi các công việc thủ công, giúp họ có thêm thời gian cho công tác chuyên môn sâu và phục vụ người dân. Từ những bước đi ban đầu ấy, MISA OneAI đang từng bước đồng hành cùng các địa phương trên hành trình chuyển đổi số và làm chủ công nghệ trí tuệ nhân tạo."
+    }
+   ]
+  },
+  {
+   "id": "benh-vien-dai-hoc-y-ha-noi-chuyen-doi-so-cong-tac-nhan-su",
+   "muc": "tieng-vong",
+   "trang": [
+    40,
+    41
+   ],
+   "tieu": [
+    [
+     "BỆNH VIỆN ĐẠI HỌC Y HÀ NỘI",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "CHUYỂN ĐỔI SỐ CÔNG TÁC NHÂN SỰ",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "VỚI NỀN TẢNG MISA iHOS",
+     "n"
+    ]
+   ],
+   "ten": "Bệnh viện Đại học Y Hà Nội chuyển đổi số công tác nhân sự với nền tảng MISA iHOS",
+   "tg": "Huyền Anh",
+   "anh": "p40-0",
+   "cap": "Tập đoàn MISA và Bệnh viện Đại học Y Hà Nội chính thức ký kết hợp tác",
+   "mau": "#15936f",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Với hơn 3.000 cán bộ, nhân viên, 3 cơ sở khám chữa bệnh và 63 khoa, phòng, Bệnh viện Đại học Y Hà Nội đang từng bước chuyển đổi số công tác nhân sự cùng nền tảng quản trị bệnh viện thông minh MISA iHOS."
+    },
+    {
+     "k": "h3",
+     "t": "Từ nghiệp vụ thủ công đến quản trị trên hệ thống"
+    },
+    {
+     "k": "p",
+     "t": "Trước khi ứng dụng MISA iHOS, bệnh viện chủ yếu tính lương bằng công cụ Excel; nhiều công việc giữa các khoa, phòng được trao đổi qua điện thoại, mạng xã hội hoặc trực tiếp. Dù một số nghiệp vụ đã thực hiện trên hệ thống e-office, dữ liệu và quy trình vẫn chưa đồng bộ."
+    },
+    {
+     "k": "p",
+     "t": "Công tác tính lương có nhiều đặc thù: thu nhập của y, bác sĩ gồm nhiều khoản, được tính theo quy chế chi tiêu nội bộ với các chỉ tiêu như hệ số, ngày công trực, giờ làm thêm, doanh thu và chi phí. Dữ liệu nằm ở Hệ thống thông tin bệnh viện (HIS), Kế toán, Nhân sự; một số trường hợp tính thuế thu nhập cá nhân cần đối chiếu thông tin từ nhiều nơi khác. Có kỳ lương, cán bộ phụ trách phải làm đến nửa đêm, tăng ca nhiều ngày để kịp tiến độ."
+    },
+    {
+     "k": "p",
+     "t": "Trước yêu cầu đó, bệnh viện lựa chọn MISA iHOS để chuyển đổi công tác nhân sự theo từng giai đoạn. Cuối năm 2025, Tập đoàn MISA và Bệnh viện Đại học Y Hà Nội ký biên bản ghi nhớ hợp tác toàn diện. Bệnh viện kỳ vọng hai bên phát triển các giải pháp phù hợp với đặc thù ngành y tế, đồng thời nghiên cứu ứng dụng AI để tối ưu luồng khám chữa bệnh và hạn chế quá tải."
+    },
+    {
+     "k": "img",
+     "f": "p40-1",
+     "cap": "Đoàn lãnh đạo Bệnh viện Đại học Y Hà Nội trải nghiệm robot tại MISA",
+     "alt": "Đoàn lãnh đạo Bệnh viện Đại học Y Hà Nội trải nghiệm robot tại MISA",
+     "kieu": ""
+    },
+    {
+     "k": "h3",
+     "t": "Rút ngắn thời gian tính lương, cải thiện phối hợp"
+    },
+    {
+     "k": "p",
+     "t": "Hai phân hệ Tiền lương và Quy trình của MISA iHOS đã được đưa vào sử dụng. Phân hệ Tiền lương hỗ trợ quản lý, tính toán, tổng hợp dữ liệu và xử lý các nghiệp vụ như thuế thu nhập cá nhân, chi lương điện tử; đồng thời đáp ứng quy tắc tính lương và bảng tính trung gian của bệnh viện."
+    },
+    {
+     "k": "p",
+     "t": "Hiện cán bộ phụ trách đã thực hiện tính lương trên phần mềm thay cho phương pháp thủ công trước đó. Thời gian xử lý lương hằng tháng giảm từ khoảng hai tuần xuống còn 5 ngày. Bệnh viện cũng tiết kiệm chi phí in chứng từ phục vụ đối soát nội bộ và với nhà cung cấp."
+    },
+    {
+     "k": "p",
+     "t": "Các ứng dụng Văn phòng số trên MISA iHOS như Quy trình, Công việc, Phòng họp, Chat và hợp đồng điện tử WeSign cũng dần đi vào hoạt động thường ngày. Bác sĩ có thể gửi yêu cầu sửa chữa thiết bị, phần mềm qua ứng dụng Quy trình; lịch họp được đặt trên hệ thống Phòng họp, còn các khoa, phòng trao đổi chuyên môn qua ứng dụng Chat. Một số đơn vị đã đưa vào sử dụng thành công giải pháp hợp đồng điện tử."
+    },
+    {
+     "k": "p",
+     "t": "Việc ứng dụng phần mềm vào các nghiệp vụ văn phòng giúp giảm bớt thao tác rời rạc, phối hợp liên phòng ban thông suốt, tạo nền tảng để bệnh viện thực hiện công việc đồng bộ hơn."
+    },
+    {
+     "k": "gal",
+     "x": [
+      {
+       "f": "p41-0",
+       "cap": "",
+       "alt": "Đội ngũ y bác sĩ làm việc trên MISA iHOS"
+      },
+      {
+       "f": "p41-1",
+       "cap": "",
+       "alt": "Giao diện MISA iHOS trên máy tính và máy tính bảng"
+      }
+     ],
+     "kieu": "2t"
+    },
+    {
+     "k": "h3",
+     "t": "Mở rộng quản trị nhân sự và chấm công"
+    },
+    {
+     "k": "p",
+     "t": "Tiếp nối các phân hệ đang vận hành, bệnh viện mở rộng ứng dụng thêm các phân hệ trên MISA iHOS gồm Nhân sự và Chấm công. Phân hệ Nhân sự đã hoàn thành giai đoạn đầu, đưa dữ liệu lên hệ thống; giai đoạn tiếp theo tập trung xây dựng báo cáo quản trị và liên thông dữ liệu với phân hệ Tiền lương, dự kiến hoàn thiện vào cuối năm 2026. Phân hệ Chấm công vận hành từ ngày 1/11/2026."
+    },
+    {
+     "k": "p",
+     "t": "Quá trình triển khai cần đáp ứng những nghiệp vụ đặc thù, nhất là phân ca, kíp trực với nhiều khung giờ, quy tắc khác nhau và các tình huống đổi ca thường xuyên. Hệ thống cũng cần hỗ trợ chấm công cho học viên, nhân sự vãng lai và quản lý suất ăn sau trực."
+    },
+    {
+     "k": "p",
+     "t": "Trong thời gian tới, bệnh viện kỳ vọng tiếp tục tự động hóa quy trình và kế thừa dữ liệu từ các hệ thống hiện có để hạn chế nhập liệu nhiều lần. Đơn vị cũng đề xuất nghiên cứu mở rộng giải pháp sang quản lý đào tạo, đề tài nghiên cứu khoa học, chất lượng dịch vụ khám chữa bệnh, cổng đăng nhập một lần (SSO) và các phân hệ Kế toán, Tài sản."
+    },
+    {
+     "k": "p",
+     "t": "Từ các phân hệ Tiền lương, Quy trình đến Nhân sự và Chấm công, Bệnh viện Đại học Y Hà Nội đang từng bước xây dựng nền tảng quản trị đồng bộ. Những kết quả ban đầu cho thấy MISA iHOS đã góp phần xử lý các nghiệp vụ đặc thù, hỗ trợ vận hành hiệu quả hơn, góp phần giúp đội ngũ y, bác sĩ yên tâm tập trung cho công tác chuyên môn khám, chữa bệnh."
+    }
+   ]
+  },
+  {
+   "id": "nguoi-dong-nghiep-dac-biet-o-bo-phan-mot-cua",
+   "muc": "tieng-vong",
+   "trang": [
+    42,
+    43
+   ],
+   "tieu": [
+    [
+     "NGƯỜI ĐỒNG NGHIỆP ĐẶC BIỆT",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "Ở BỘ PHẬN MỘT CỬA",
+     "n"
+    ]
+   ],
+   "ten": "Người đồng nghiệp đặc biệt ở bộ phận một cửa",
+   "tg": "Kim Ngân",
+   "anh": "mot-cua-dau",
+   "alt": "Hai robot lễ tân MISA bên con chip AI",
+   "mau": "#243d97",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Tại Công an xã Đông Thạnh (TP. Hồ Chí Minh) và Trung tâm Phục vụ hành chính công xã Long Cang (Tây Ninh), người dân đến làm thủ tục hành chính có thêm một “người hướng dẫn” đặc biệt. Đó là Robot lễ tân MISA, với khả năng giao tiếp, giải đáp thắc mắc và hướng dẫn chuẩn bị hồ sơ. Sự hiện diện của robot đang mang đến những thay đổi thiết thực trong cách thức phục vụ người dân ngay từ cấp cơ sở."
+    },
+    {
+     "k": "h3",
+     "t": "Người dân không còn phải xếp hàng chỉ để hỏi thủ tục"
+    },
+    {
+     "k": "p",
+     "t": "Mỗi ngày, bộ phận một cửa Công an xã Đông Thạnh tiếp đón hàng trăm lượt người dân đến liên hệ giải quyết công việc. Cần chuẩn bị những giấy tờ gì? Nộp hồ sơ tại đâu? Lệ phí bao nhiêu và bao lâu được nhận kết quả? Những câu hỏi quen thuộc ấy có thể lặp lại nhiều lần trong ngày, chiếm không ít thời gian của cán bộ, nhất là vào các khung giờ cao điểm."
+    },
+    {
+     "k": "img",
+     "f": "p42-1",
+     "cap": "Robot lễ tân MISA được triển khai tại bộ phận một cửa Công an xã Đông Thạnh",
+     "alt": "Robot lễ tân MISA được triển khai tại bộ phận một cửa Công an xã Đông Thạnh",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Kể từ khi Robot lễ tân MISA được đưa vào vận hành, người dân có thể chủ động tìm hiểu những thông tin cần thiết ngay khi đến liên hệ. Thông qua trao đổi trực tiếp với robot, người dân được hướng dẫn lấy số thứ tự, đến đúng quầy tiếp nhận và tra cứu thông tin về thành phần hồ sơ, lệ phí, thời hạn giải quyết của từng thủ tục. Việc nắm rõ các yêu cầu ngay từ đầu giúp người dân chuẩn bị giấy tờ đầy đủ hơn, hạn chế phải đi lại, bổ sung hồ sơ nhiều lần."
+    },
+    {
+     "k": "img",
+     "f": "p42-2",
+     "cap": "Robot lễ tân MISA hỗ trợ hướng dẫn người dân tại xã Đông Thạnh",
+     "alt": "Robot lễ tân MISA hỗ trợ hướng dẫn người dân tại xã Đông Thạnh",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Theo anh Sơn Hải, Công an viên Công an xã Đông Thạnh, một trong những thay đổi đáng ghi nhận là người dân đã có thêm sự chủ động, thoải mái khi tìm hiểu thông tin. “Trước đây, người dân muốn hỏi thủ tục phải xếp hàng chờ cán bộ hướng dẫn, một số người, đặc biệt là người lớn tuổi, còn e ngại khi đặt câu hỏi. Nay người dân có thể hỏi trực tiếp Robot và nhận được câu trả lời ngay. Điều này giúp công tác tiếp đón thuận tiện, thân thiện hơn và góp phần nâng cao sự hài lòng của người dân”, anh Hải chia sẻ."
+    },
+    {
+     "k": "h3",
+     "t": "Mở rộng kênh phục vụ ngoài giờ hành chính"
+    },
+    {
+     "k": "p",
+     "t": "Tại Công an xã Đông Thạnh, việc ứng dụng trí tuệ nhân tạo (AI) còn được mở rộng từ trụ sở tiếp dân lên môi trường trực tuyến thông qua chatbot tích hợp trên Facebook và Zalo OA của đơn vị. Với khả năng hoạt động 24/7, chatbot hỗ trợ hướng dẫn thủ tục hành chính, tiếp nhận tin báo về an ninh, trật tự và tuyên truyền pháp luật. Người dân có thể tìm hiểu thông tin ngay tại nhà, kể cả ngoài giờ hành chính. Khả năng giao tiếp đa ngôn ngữ cũng tạo thuận lợi cho người nước ngoài khi liên hệ với cơ quan công an."
+    },
+    {
+     "k": "p",
+     "t": "Một điểm đáng chú ý của giải pháp là tính năng huấn luyện trợ lý AI. Cán bộ có thể chủ động bổ sung, cập nhật nội dung trả lời theo các quy định mới mà không cần am hiểu chuyên sâu về công nghệ. Đây là yếu tố thiết thực trong lĩnh vực hành chính công, nơi thông tin hướng dẫn người dân luôn đòi hỏi tính chính xác và kịp thời."
+    },
+    {
+     "k": "p",
+     "t": "“Robot AI và Chatbot đảm nhận những phần việc lặp lại ở khâu tiếp đón, hướng dẫn người dân, giúp cán bộ tập trung hơn vào công tác tiếp nhận và giải quyết hồ sơ”, anh Sơn Hải cho biết."
+    },
+    {
+     "k": "h3",
+     "t": "Robot hỗ trợ để có thêm thời gian cho những hồ sơ cần hỗ trợ trực tiếp"
+    },
+    {
+     "k": "p",
+     "t": "Tại Tây Ninh, từ cuối tháng 5/2026, xã Long Cang đã triển khai mô hình giải quyết thủ tục hành chính ngoài giờ, đồng thời vận hành thử nghiệm robot lễ tân và kiosk AI tại Trung tâm Phục vụ hành chính công xã."
+    },
+    {
+     "k": "p",
+     "t": "Theo kết quả sơ kết được địa phương công bố vào tháng 10/2026, robot lễ tân đã đón tiếp 925 người dân truy cập, tìm hiểu các thủ tục hành chính. Con số này cho thấy người dân đang từng bước làm quen với hình thức tra cứu thông tin mới ngay tại cơ quan hành chính."
+    },
+    {
+     "k": "p",
+     "t": "Là người trực tiếp tham gia công tác phục vụ hành chính công tại địa phương, chị Hoài Thương - chuyên viên của Trung tâm, nhận thấy sự thay đổi rõ nét trong cách phân bổ thời gian làm việc của cán bộ kể từ khi có Robot lễ tân MISA."
+    },
+    {
+     "k": "p",
+     "t": "Trước đây, với mỗi lượt người dân đến liên hệ, cán bộ thường phải dành thời gian giải đáp những câu hỏi tương tự nhau về giấy tờ, trình tự thực hiện hay lệ phí. Nay, phần lớn những thông tin cơ bản này có thể được tra cứu thông qua robot. “Robot hỗ trợ giải đáp những câu hỏi thường gặp, còn cán bộ có thêm thời gian để tập trung vào các trường hợp thực sự cần sự hỗ trợ trực tiếp”, chị Hoài Thương chia sẻ. Khoảng thời gian tiết kiệm được từ những công việc lặp lại giúp cán bộ tập trung hơn vào khâu tiếp nhận, kiểm tra, xử lý hồ sơ và hướng dẫn các trường hợp có vướng mắc về thủ tục. Theo chị Hoài Thương, đây là một bước tiến trong ứng dụng công nghệ vào cải cách hành chính tại địa phương."
+    },
+    {
+     "k": "p",
+     "t": "Từ Đông Thạnh đến Long Cang, hiệu quả bước đầu của Robot lễ tân MISA được thể hiện qua những thay đổi gần gũi với đời sống thường ngày. Người dân có thể chủ động tìm hiểu thủ tục, bớt thời gian chờ đợi. Cán bộ có thêm thời gian lắng nghe, giải đáp và hỗ trợ từng trường hợp cụ thể."
+    },
+    {
+     "k": "p",
+     "t": "Trong hành trình đưa trí tuệ nhân tạo vào hoạt động hành chính cơ sở, đó cũng là một giá trị đáng ghi nhận của công nghệ – cán bộ có thêm thời gian để phục vụ nhân dân tốt hơn."
+    },
+    {
+     "k": "img",
+     "f": "p43-1",
+     "cap": "Robot lễ tân MISA hỗ trợ người dân tìm hiểu thông tin thủ tục tại Trung tâm Phục vụ hành chính công xã Long Cang",
+     "alt": "Robot lễ tân MISA hỗ trợ người dân tìm hiểu thông tin thủ tục tại Trung tâm Phục vụ hành chính công xã Long Cang",
+     "kieu": ""
+    }
+   ]
+  },
+  {
+   "id": "misa-amis-kiem-toan-dau-an-cong-nghe-viet",
+   "muc": "tieng-vong",
+   "trang": [
+    44,
+    45
+   ],
+   "tieu": [
+    [
+     "Dấu ấn",
+     "tay"
+    ],
+    [
+     "CÔNG NGHỆ VIỆT",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "TRONG HÀNH TRÌNH CHUYỂN ĐỔI SỐ NGÀNH KIỂM TOÁN ĐỘC LẬP",
+     "n"
+    ]
+   ],
+   "ten": "Dấu ấn công nghệ Việt trong hành trình chuyển đổi số ngành kiểm toán độc lập",
+   "tren": "MISA AMIS Kiểm toán",
+   "anh": "kiem-toan-dau",
+   "alt": "Nhân sự số bên các bảng số liệu kiểm toán",
+   "mau": "#1f9a40",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Ngày 21/8/2026, Tập đoàn MISA phối hợp với Hội Kiểm toán viên hành nghề Việt Nam (VACPA) tổ chức hội thảo giới thiệu và ra mắt MISA AMIS Kiểm toán. Phần mềm do MISA phát triển với sự tư vấn chuyên môn của VACPA và sự tham gia thử nghiệm của các doanh nghiệp kiểm toán, giúp chuẩn hóa quy trình nghiệp vụ, nâng cao năng suất và tăng cường kiểm soát chất lượng kiểm toán."
+    },
+    {
+     "k": "h3",
+     "t": "Giải bài toán số hóa quy trình kiểm toán cho doanh nghiệp Việt Nam"
+    },
+    {
+     "k": "p",
+     "t": "Tại lễ ra mắt, bà Vũ Thị Mai - Chủ tịch VACPA, nhấn mạnh rằng sau hơn 35 năm hình thành và phát triển, ngành kiểm toán độc lập Việt Nam đã có một phần mềm kiểm toán chung do người Việt Nam xây dựng, dành cho các doanh nghiệp trong nước."
+    },
+    {
+     "k": "img",
+     "f": "p44-1",
+     "cap": "Đại diện lãnh đạo Tập đoàn MISA và Hội Kiểm toán viên hành nghề Việt Nam (VACPA) tại sự kiện ra mắt phần mềm MISA AMIS Kiểm toán.",
+     "alt": "Đại diện lãnh đạo Tập đoàn MISA và Hội Kiểm toán viên hành nghề Việt Nam (VACPA) tại sự kiện ra mắt phần mềm MISA AMIS Kiểm toán.",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Khi hồ sơ được xử lý trên nhiều tệp Word, Excel riêng lẻ, việc quản lý dữ liệu, tham chiếu, soát xét và theo dõi tiến độ còn phụ thuộc nhiều vào thao tác thủ công. Từ nhu cầu về một nền tảng thống nhất, phù hợp với nghiệp vụ và nguồn lực của doanh nghiệp trong nước, MISA đảm nhiệm đầu tư và phát triển phần mềm. VACPA cung cấp chương trình kiểm toán mẫu, tư vấn nghiệp vụ, kết nối doanh nghiệp và tham gia đánh giá sản phẩm. Các doanh nghiệp kiểm toán đưa hồ sơ thực tế vào thử nghiệm và góp ý."
+    },
+    {
+     "k": "p",
+     "t": "MISA AMIS Kiểm toán hỗ trợ xuyên suốt từ quản lý khách hàng, lập kế hoạch, xác định rủi ro, thực hiện và soát xét đến phát hành báo cáo, quản lý hồ sơ. Phần mềm tích hợp bộ giấy tờ làm việc theo chương trình kiểm toán mẫu của VACPA, liên kết dữ liệu giữa các bước để giảm nhập liệu lặp lại. Trợ lý AI AVA hỗ trợ kiểm toán viên xử lý dữ liệu, còn bảng điều khiển giúp lãnh đạo theo dõi tiến độ và kiểm soát chất lượng các cuộc kiểm toán."
+    },
+    {
+     "k": "p",
+     "t": "Chủ tịch VACPA cũng ghi nhận tinh thần tiên phong và sự đầu tư nghiêm túc của MISA khi huy động nguồn lực công nghệ, đội ngũ chuyên môn để phát triển sản phẩm, liên tục tiếp thu ý kiến của VACPA và phản hồi từ người sử dụng."
+    },
+    {
+     "k": "img",
+     "f": "p44-2",
+     "cap": "Bà Vũ Thị Mai – Chủ tịch VACPA đánh giá cao ý nghĩa của phần mềm MISA AMIS Kiểm toán đối với quá trình chuyển đổi số ngành kiểm toán độc lập tại Việt Nam.",
+     "alt": "Bà Vũ Thị Mai – Chủ tịch VACPA đánh giá cao ý nghĩa của phần mềm MISA AMIS Kiểm toán đối với quá trình chuyển đổi số ngành kiểm toán độc lập tại Việt Nam.",
+     "kieu": ""
+    },
+    {
+     "k": "h3",
+     "t": "Giá trị được kiểm chứng từ thực tiễn triển khai"
+    },
+    {
+     "k": "p",
+     "t": "Sau hơn nửa năm thử nghiệm, STS Việt Nam ghi nhận tiến độ được theo dõi trực quan hơn, dữ liệu được liên kết giữa các bước và thao tác nhập liệu trùng lặp giảm. Theo đánh giá của doanh nghiệp, phần mềm giúp tiết kiệm khoảng 20–30% thời gian thực hiện mỗi cuộc kiểm toán so với phương thức truyền thống. STS Việt Nam đã áp dụng phần mềm cho một số khách hàng và tiếp tục mở rộng triển khai. CPA VIETNAM - một trong những đơn vị tham gia từ giai đoạn đầu, đã cung cấp hồ sơ, dữ liệu thực tế và góp ý trong quá trình phát triển sản phẩm. Qua thử nghiệm, doanh nghiệp đánh giá phiên bản đầu tiên cơ bản đáp ứng yêu cầu lập kế hoạch, tạo bộ khung hồ sơ số, hỗ trợ xử lý dữ liệu và làm việc nhóm."
+    },
+    {
+     "k": "kiemtoan",
+     "ten": "MISA AMIS KIỂM TOÁN",
+     "phu": "NỀN TẢNG SỐ HÓA TOÀN DIỆN HOẠT ĐỘNG KIỂM TOÁN",
+     "o": [
+      [
+       "NGHIỆP VỤ & CHUẨN TUÂN THỦ",
+       "can",
+       [
+        "Kiểm toán BCTC theo quy định của chuẩn mực kiểm toán hiện hành đối với các doanh nghiệp lập BCTC theo chế độ kế toán: TT99/2025/TT-BTC, TT200/2014/TT-BTC, TT133/2016/TT-BTC",
+        "Giấy làm việc (GLV) theo Chương trình kiểm toán mẫu VACPA"
+       ]
+      ],
+      [
+       "QUẢN LÝ KHÁCH HÀNG, CUỘC KIỂM TOÁN & HỒ SƠ NĂM",
+       "ho-so",
+       [
+        "Quản lý thông tin khách hàng và cuộc kiểm toán",
+        "Hồ sơ kiểm toán mẫu theo cấu trúc A đến H (VACPA), gắn với dữ liệu khách hàng"
+       ]
+      ],
+      [
+       "TÀI LIỆU & TRI THỨC KIỂM TOÁN",
+       "sach",
+       [
+        "Tài liệu hướng dẫn",
+        "Biểu mẫu giấy làm việc",
+        "Báo cáo kiểm toán"
+       ],
+       "Quản lý tài liệu tập trung:"
+      ],
+      [
+       "NHÂN SỰ & TỔ CHỨC",
+       "nguoi",
+       [
+        "Danh mục nhân viên, nhóm nhân viên",
+        "Cơ cấu tổ chức phục vụ phân công và theo dõi nguồn lực"
+       ]
+      ],
+      [
+       "HỆ THỐNG & QUẢN TRỊ",
+       "khien",
+       [
+        "Người dùng và phân quyền",
+        "Nhật ký truy cập",
+        "Quy tắc đánh số danh mục",
+        "MISA Tool và tùy chọn chung"
+       ]
+      ],
+      [
+       "LƯU TRỮ, BACKUP & KIỂM TRA CHẤT LƯỢNG HỒ SƠ",
+       "kho",
+       [
+        "Kho lưu trữ cuộc kiểm toán đã hoàn thành và khóa file",
+        "Kiểm tra hồ sơ kiểm toán: tiến độ | lỗi chữ ký, tính toán | GLV chỉnh sửa sau phát hành | bình luận"
+       ]
+      ]
+     ],
+     "giua": [
+      "CÔNG CỤ THỰC HIỆN KIỂM TOÁN",
+      "(AUTOMATION + COLLABORATION + AI)",
+      [
+       "Hỗ trợ lên số liệu báo cáo",
+       "Tạo sự liên kết chặt chẽ giữa việc đánh giá và xử lý rủi ro ở các giai đoạn của cuộc kiểm toán. Phần mềm sẽ hỗ trợ liên kết trực tiếp để KTV không bị sót các thủ tục cần thiết",
+       "Tham chiếu và liên kết dữ liệu giữa GLV, sheet, ô dữ liệu | cập nhật liên kết tự động",
+       "Đính kèm và chỉnh sửa file Excel/Word, xem trước tài liệu",
+       "Kiểm soát hồ sơ: khóa sổ, khóa tài liệu",
+       "Thiết lập quy trình kiểm toán"
+      ]
+     ],
+     "ban": [
+      "BÀN LÀM VIỆC (DASHBOARD)",
+      [
+       "CẤP QUẢN LÝ",
+       [
+        "Tổng quan: khách hàng, cuộc kiểm toán",
+        "Cảnh báo/nhắc việc: phân công, soát xét, quá hạn, chậm tiến độ",
+        "Danh sách: việc hôm nay, báo cáo phát hành 7 ngày",
+        "Tiến độ theo trạng thái: Chưa/Đang thực hiện | Hoàn thành | Đã lưu trữ",
+        "Thống kê: nhân sự nhiều cuộc kiểm toán"
+       ]
+      ],
+      [
+       "CẤP CHI TIẾT THEO CUỘC KIỂM TOÁN",
+       [
+        "Chỉ số: mức trọng yếu, hạn báo cáo",
+        "“Việc của tôi”: GLV cần làm, soát xét, xử lý sau soát xét, chậm tiến độ",
+        "Quản trị rủi ro và điều chỉnh: rủi ro BCTC, bút toán, vượt trọng yếu",
+        "Theo dõi quy trình: tiến độ quy trình, trạng thái GLV",
+        "Thống kê theo nhân viên: tiến độ thực hiện/soát xét"
+       ]
+      ]
+     ],
+     "gt": [
+      [
+       "CHUẨN HÓA QUY TRÌNH",
+       "Quy trình thống nhất, giảm sai sót, nâng cao tính chuyên nghiệp",
+       "dich"
+      ],
+      [
+       "TẬP TRUNG DỮ LIỆU",
+       "Dữ liệu tập trung, bảo mật, tra cứu nhanh chóng",
+       "kho"
+      ],
+      [
+       "TĂNG NĂNG SUẤT",
+       "Tự động hóa công việc, rút ngắn thời gian, tối ưu nguồn lực",
+       "tang"
+      ],
+      [
+       "KIỂM SOÁT CHẤT LƯỢNG",
+       "Kiểm soát chặt chẽ, giảm rủi ro, nâng cao chất lượng kiểm toán",
+       "khien"
+      ],
+      [
+       "NÂNG CAO GIÁ TRỊ KIỂM TOÁN",
+       "Cung cấp thông tin giá trị, hỗ trợ ra quyết định hiệu quả",
+       "nguoi"
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "MISA cam kết đồng hành lâu dài với ngành kiểm toán độc lập"
+    },
+    {
+     "k": "img",
+     "f": "p45-1",
+     "cap": "",
+     "alt": "Buổi tập huấn phần mềm MISA AMIS Kiểm toán",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Sau lễ ra mắt, MISA và VACPA tổ chức hai buổi tập huấn chuyên sâu trực tiếp tại Hà Nội ngày 2/10 và TP. Hồ Chí Minh ngày 6/10, sau đó tiếp nối bằng buổi tập huấn trực tuyến ngày 29/10. Lãnh đạo doanh nghiệp, trưởng nhóm và kiểm toán viên được hướng dẫn thực hành từ khởi tạo cuộc kiểm toán, quản lý giấy tờ làm việc, phối hợp nhóm đến phát hành báo cáo. Qua các buổi tập huấn, doanh nghiệp có thể trao đổi về những vướng mắc nghiệp vụ và chuẩn bị đưa phần mềm vào sử dụng cho mùa kiểm toán năm 2027."
+    },
+    {
+     "k": "p",
+     "t": "MISA cam kết duy trì, cập nhật và nâng cấp phần mềm lâu dài, đồng thời tiếp tục phối hợp với VACPA và các doanh nghiệp kiểm toán trong quá trình triển khai. Phản hồi từ người dùng sẽ là cơ sở để MISA hoàn thiện sản phẩm sát với yêu cầu nghiệp vụ và đồng hành cùng ngành kiểm toán độc lập Việt Nam trong quá trình chuyển đổi số."
+    }
+   ]
+  },
+  {
+   "id": "misa-mimosa-nguoi-ban-dong-hanh",
+   "muc": "tieng-vong",
+   "trang": [
+    46,
+    46
+   ],
+   "tieu": [
+    [
+     "MISA Mimosa",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "NGƯỜI BẠN ĐỒNG HÀNH TRONG CÔNG TÁC QUẢN LÝ TÀI CHÍNH NHÀ TRƯỜNG",
+     "n"
+    ]
+   ],
+   "ten": "MISA Mimosa người bạn đồng hành trong công tác quản lý tài chính nhà trường",
+   "tg": "Đặng Van",
+   "anh": "p46-2",
+   "cap": "Chị Trần Thị Ái Tình - Kế toán Trường TH&THCS Tân Lập, tỉnh Quảng Trị",
+   "kieu": "nguoi",
+   "mau": "#178a45",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Phía sau mỗi hoạt động của một ngôi trường là rất nhiều công việc thầm lặng, trong đó có công tác kế toán. Với đặc thù là trường có hai cấp học, tiểu học và trung học cơ sở, Trường TH&THCS Tân Lập có nhiều nghiệp vụ kế toán cần theo dõi, từ các khoản thu chi, nguồn kinh phí đến tiền lương và chế độ cho cán bộ, giáo viên, nhân viên, học sinh."
+    },
+    {
+     "k": "p",
+     "t": "Trước đây, việc nhập liệu, tổng hợp chứng từ, đối chiếu số liệu và lập báo cáo thường mất khá nhiều thời gian. Đặc biệt vào cuối tháng, cuối quý, cuối năm hoặc khi cần tra cứu chứng từ, chúng tôi phải rà soát qua nhiều bảng biểu khác nhau. Những thay đổi về chính sách, chế độ kế toán trong năm 2026 cùng yêu cầu tổng hợp số liệu sau sáp nhập trường học cũng khiến công việc thêm phần áp lực."
+    },
+    {
+     "k": "p",
+     "t": "Qua thời gian dài sử dụng phần mềm kế toán MISA Mimosa, tôi đánh giá cao sự liên kết giữa các nghiệp vụ trên cùng một hệ thống. Việc hạch toán, theo dõi các khoản thu chi, đối chiếu số liệu và lập báo cáo trở nên thuận tiện, khoa học hơn."
+    },
+    {
+     "k": "img",
+     "f": "p46-3",
+     "cap": "",
+     "alt": "Phần mềm MISA Mimosa trên máy tính, máy tính bảng và điện thoại",
+     "kieu": "tach"
+    },
+    {
+     "k": "p",
+     "t": "Đặc biệt, tính năng tự động tổng hợp dữ liệu lên sổ sách, báo cáo giúp giảm đáng kể các thao tác thủ công, tiết kiệm thời gian và hạn chế sai sót. Chẳng hạn, khi cần lập báo cáo tình hình sử dụng kinh phí định kỳ hoặc đột xuất, tôi có thể tra cứu chứng từ, kiểm tra số liệu và kết xuất báo cáo ngay trên phần mềm. Nhờ vậy, tôi có thêm thời gian kiểm tra chứng từ và tham mưu cho lãnh đạo nhà trường."
+    },
+    {
+     "k": "p",
+     "t": "Bên cạnh những tiện ích của phần mềm, tôi cũng rất trân trọng sự hỗ trợ của đội ngũ MISA, nhất là khi cần hướng dẫn thao tác hoặc cập nhật các chức năng mới. Cùng với việc chủ động tìm hiểu các quy định hiện hành, sự hỗ trợ này giúp tôi thích ứng tốt hơn với những thay đổi trong công việc."
+    },
+    {
+     "k": "p",
+     "t": "Mong rằng, MISA sẽ phát triển thêm nhiều tính năng mới tiện ích để tiếp tục giúp sức cho các đơn vị trường học trên công cuộc chuyển đổi số."
+    },
+    {
+     "k": "p",
+     "t": "Với tôi, qua nhiều năm gắn bó, MISA đã trở thành người bạn đồng hành quen thuộc, giúp công việc của người làm kế toán trường học mỗi ngày thêm thuận tiện và hiệu quả."
+    },
+    {
+     "k": "img",
+     "f": "p46-0",
+     "cap": "Tập thể cán bộ giáo viên nhà trường Trường TH&THCS Tân Lập, tỉnh Quảng Trị",
+     "alt": "Tập thể cán bộ giáo viên nhà trường Trường TH&THCS Tân Lập, tỉnh Quảng Trị",
+     "kieu": ""
+    }
+   ]
+  },
+  {
+   "id": "truong-quang-trung-giam-hon-mot-nua-thoi-gian-hach-toan",
+   "muc": "tieng-vong",
+   "trang": [
+    47,
+    47
+   ],
+   "tieu": [
+    [
+     "TRƯỜNG TIỂU HỌC & TRUNG HỌC CƠ SỞ QUANG TRUNG",
+     "s"
+    ],
+    [
+     "/"
+    ],
+    [
+     "GIẢM HƠN MỘT NỬA THỜI GIAN HẠCH TOÁN CÙNG MISA",
+     "l"
+    ]
+   ],
+   "ten": "Trường Tiểu học & Trung học cơ sở Quang Trung giảm hơn một nửa thời gian hạch toán cùng MISA",
+   "tg": "Đoan Trinh",
+   "anh": "p47-0",
+   "cap": "Chị Trần Thị Bảo Châu - Kế toán Trường Tiểu học và Trung học cơ sở Quang Trung",
+   "mau": "#684ca0",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Từ những bảng Excel và dữ liệu rời rạc, Trường Tiểu học và Trung học cơ sở Quang Trung (xã Quảng Phú, tỉnh Đắk Lắk) từng bước số hóa công tác tài chính, kế toán cùng các phần mềm MISA. Với chị Trần Thị Bảo Châu - kế toán nhà trường, thay đổi không chỉ nằm ở thời gian làm báo cáo đã giảm tải đáng kể, mà còn ở sự thuận tiện và yên tâm trong công việc."
+    },
+    {
+     "k": "p",
+     "t": "Trước đây, việc hạch toán, theo dõi thu chi và kiểm kê tài sản chủ yếu thực hiện thủ công trên Excel hoặc các công cụ riêng lẻ. Số liệu phải nhập nhiều lần, đối chiếu mất thời gian và dễ sai sót. Vào mùa quyết toán, kế toán thường phải tăng ca để tổng hợp, rà soát chứng từ và hoàn thiện báo cáo."
+    },
+    {
+     "k": "p",
+     "t": "Năm đầu tiên sau sáp nhập, nhà trường có hơn 1.300 học sinh ở hai cấp học. Quy mô ấy khiến việc lập danh sách thu, theo dõi công nợ và quản lý biên lai càng thêm áp lực."
+    },
+    {
+     "k": "p",
+     "t": "Để tháo gỡ khó khăn, trường đưa các phần mềm Kế toán HCSN MISA Mimosa, MISA iGOV Tài sản và MISA EMIS Khoản thu vào sử dụng đồng bộ. Công tác quản lý khoản thu được xử lý nhanh gọn hơn, thuận tiện cho việc đối chiếu với kế toán."
+    },
+    {
+     "k": "img",
+     "f": "p47-1",
+     "cap": "",
+     "alt": "Màn hình phần mềm quản lý khoản thu của MISA",
+     "kieu": "tach"
+    },
+    {
+     "k": "p",
+     "t": "Đồng hành cùng nhà trường, đội ngũ MISA hỗ trợ chuẩn hóa dữ liệu cũ, đưa lên hệ thống và hướng dẫn thao tác theo từng phân hệ. Các buổi tập huấn giúp kế toán không chỉ làm quen với phần mềm mà còn hiểu cách khai thác dữ liệu giữa các nghiệp vụ."
+    },
+    {
+     "k": "p",
+     "t": "Khi gặp vướng mắc, chị Châu được hướng dẫn thông qua các kênh hỗ trợ của MISA. Đặc biệt trong mùa quyết toán, sự nhiệt tình, nhẫn nại của nhân viên MISA giúp công việc không bị gián đoạn."
+    },
+    {
+     "k": "p",
+     "t": "Theo chị Châu, thời gian hạch toán, lập báo cáo tài chính, kiểm kê tài sản và quyết toán đã giảm hơn một nửa so với trước. Việc đối chiếu thuận tiện hơn, lãnh đạo có thể chủ động tra cứu thông tin thu chi, biến động tài sản để phục vụ quản lý."
+    },
+    {
+     "k": "p",
+     "t": "Từ những kết quả ấy, nhà trường đã quyết định đăng ký triển khai thêm phần mềm quản lý tiền lương MISA SalaGov. Với chị Châu, sự đồng hành của MISA giúp giảm áp lực sổ sách, dành thêm thời gian kiểm tra nghiệp vụ và nâng cao chất lượng quản trị tài chính nhà trường."
+    }
+   ]
+  },
+  {
+   "id": "nhe-ganh-nhung-mua-quyet-toan-o-truong-thcs-hoa-lac",
+   "muc": "tieng-vong",
+   "trang": [
+    48,
+    48
+   ],
+   "tieu": [
+    [
+     "Nhẹ gánh",
+     "tay"
+    ],
+    [
+     "NHỮNG MÙA QUYẾT TOÁN",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "Ở TRƯỜNG THCS HÒA LẠC",
+     "n"
+    ]
+   ],
+   "ten": "Nhẹ gánh những mùa quyết toán ở Trường THCS Hòa Lạc",
+   "tg": "Tùng Dinh",
+   "anh": "p48-1",
+   "cap": "Chị Nguyễn Thị Thanh Loan – Kế toán Trường THCS Hòa Lạc, xã Hòa Lạc, tỉnh An Giang",
+   "kieu": "nguoi",
+   "mau": "#2a5bf8",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Trước đây, công tác quản lý hành chính, tài chính tại trường gặp khá nhiều khó khăn khi khối lượng công việc ngày càng lớn, trong khi nhiều quy trình vẫn được thực hiện thủ công."
+    },
+    {
+     "k": "p",
+     "t": "Việc quản lý số liệu trên các bảng tính Excel riêng lẻ khiến quá trình tổng hợp báo cáo mất nhiều thời gian, dễ xảy ra sai sót và chồng chéo dữ liệu. Khi lãnh đạo nhà trường cần số liệu để phục vụ công tác điều hành, chúng tôi phải dành nhiều thời gian rà soát, đối chiếu."
+    },
+    {
+     "k": "p",
+     "t": "Áp lực càng lớn vào các kỳ quyết toán hoặc kiểm tra, khi bộ phận kế toán phải đối chiếu thủ công hàng loạt chứng từ, sổ sách. Việc kiểm soát ngân sách theo từng nguồn kinh phí cũng gặp nhiều khó khăn. Đôi khi, chỉ một sai lệch nhỏ về số liệu giữa kế toán, thủ quỹ và các bộ phận chuyên môn cũng khiến chúng tôi phải rà soát lại từ đầu."
+    },
+    {
+     "k": "p",
+     "t": "Với đặc thù của đơn vị hành chính sự nghiệp, mỗi khi có thay đổi về chế độ kế toán, tiền lương hay chính sách thuế, chúng tôi lại phải tự nghiên cứu, điều chỉnh công thức, biểu mẫu báo cáo và không tránh khỏi những lo ngại khi áp dụng quy định mới."
+    },
+    {
+     "k": "p",
+     "t": "Những khó khăn ấy từng bước được tháo gỡ khi nhà trường đưa các giải pháp phần mềm của MISA, trong đó có MISA EMIS và MISA iGOV, vào sử dụng."
+    },
+    {
+     "k": "img",
+     "f": "p48-2",
+     "cap": "",
+     "alt": "Phần mềm kế toán MISA trên máy tính xách tay",
+     "kieu": "tach"
+    },
+    {
+     "k": "p",
+     "t": "Điều tôi rất ghi nhận là sự tận tình của đội ngũ MISA. Từ việc tìm hiểu mô hình hoạt động, nhu cầu nghiệp vụ đến hướng dẫn thiết lập hệ thống, nhập liệu và chuyển đổi dữ liệu, chúng tôi đều nhận được sự hỗ trợ chu đáo. MISA cũng thường xuyên tổ chức đào tạo nghiệp vụ trực tuyến cho từng bộ phận."
+    },
+    {
+     "k": "p",
+     "t": "Các tính năng tự động lấy hóa đơn điện tử, hạch toán, nhập khẩu sao kê ngân hàng và kết chuyển dữ liệu cuối kỳ giúp giảm đáng kể khối lượng nhập liệu, rút ngắn thời gian lập báo cáo, đáp ứng kịp thời yêu cầu cung cấp số liệu của Hiệu trưởng."
+    },
+    {
+     "k": "p",
+     "t": "Khả năng đồng bộ dữ liệu theo thời gian thực giúp chúng tôi linh hoạt hơn trong công việc. Đặc biệt, việc phần mềm cập nhật các quy định hiện hành và tự động kiểm tra sai sót trên chứng từ, sổ sách giúp chúng tôi yên tâm hơn khi thực hiện nghiệp vụ."
+    },
+    {
+     "k": "p",
+     "t": "Những thay đổi thiết thực này đã góp phần nâng cao hiệu quả quản lý tài chính, giúp nhà trường từng bước đáp ứng yêu cầu chuyển đổi số trong lĩnh vực giáo dục."
+    }
+   ]
+  },
+  {
+   "id": "misa-dat-chuan-van-hoa-kinh-doanh-viet-nam",
+   "muc": "ky-su",
+   "trang": [
+    50,
+    50
+   ],
+   "tieu": [
+    [
+     "MISA ĐẠT CHUẨN",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "VĂN HÓA KINH DOANH VIỆT NAM",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "Ở CẤP ĐỘ CAO NHẤT – DẪN DẮT",
+     "n"
+    ]
+   ],
+   "ten": "MISA đạt chuẩn văn hóa kinh doanh Việt Nam ở cấp độ cao nhất – Dẫn dắt",
+   "tg": "Ngà Nguyễn",
+   "anh": "p50-1",
+   "cap": "MISA nhận danh hiệu “Doanh nghiệp đạt chuẩn văn hóa kinh doanh Việt Nam” năm 2026 từ bà Trịnh Thị Thủy – Thứ trưởng Bộ VH, TT & DL và ông Hồ Anh Tuấn – Trưởng Ban tổ chức 248, Chủ tịch VNABC",
+   "mau": "#d23350",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Bốn năm sau khi được công nhận là “Doanh nghiệp đạt chuẩn văn hóa kinh doanh Việt Nam” năm 2022, Tập đoàn MISA tiếp tục được vinh danh ở cấp độ cao nhất của chương trình năm 2026 – Dẫn dắt. Đây là dấu mốc ý nghĩa, ghi nhận những nỗ lực bền bỉ của MISA trong hành trình xây dựng và lan tỏa văn hóa doanh nghiệp."
+    },
+    {
+     "k": "p",
+     "t": "Lễ vinh danh diễn ra ngày 08/11/2026 tại Hà Nội, trong khuôn khổ Diễn đàn quốc gia thường niên “Văn hóa với doanh nghiệp”, nhân kỷ niệm 10 năm Ngày Văn hóa doanh nghiệp Việt Nam và Cuộc vận động “Xây dựng văn hóa doanh nghiệp Việt Nam”."
+    },
+    {
+     "k": "p",
+     "t": "Chương trình do Hiệp hội Phát triển Văn hóa doanh nghiệp Việt Nam (VNABC) tổ chức dưới sự chỉ đạo của Bộ Văn hóa, Thể thao và Du lịch (VH, TT & DL), Bộ Công Thương và Ban Tổ chức triển khai Cuộc vận động (Ban tổ chức 248), với sự tham dự của đại diện nhiều bộ, ngành cùng hơn 400 doanh nghiệp."
+    },
+    {
+     "k": "p",
+     "t": "Phát biểu tại Diễn đàn, Ủy viên Trung ương Đảng, Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch Lâm Thị Phương Thanh nhấn mạnh yêu cầu đưa văn hóa kinh doanh trở thành năng lực quản trị và động lực phát triển của doanh nghiệp."
+    },
+    {
+     "k": "img",
+     "f": "p50-0",
+     "cap": "Toàn cảnh Diễn đàn quốc gia thường niên “Văn hóa với doanh nghiệp” năm 2026",
+     "alt": "Toàn cảnh Diễn đàn quốc gia thường niên “Văn hóa với doanh nghiệp” năm 2026",
+     "kieu": ""
+    },
+    {
+     "k": "p",
+     "t": "Theo bộ tiêu chí mới năm 2026, bên cạnh các điều kiện bắt buộc về tuân thủ pháp luật, doanh nghiệp được đánh giá trên năm nhóm tiêu chí về lãnh đạo và văn hóa tổ chức, bản sắc dân tộc trong kinh doanh, đạo đức kinh doanh, trách nhiệm xã hội, khả năng lan tỏa và tiếp biến văn hóa kinh doanh. MISA được công nhận ở tầng Dẫn dắt, cao nhất trong ba tầng Cơ bản, Tiến bộ và Dẫn dắt."
+    },
+    {
+     "k": "p",
+     "t": "Suốt hơn ba thập kỷ phát triển, MISA luôn kiên định với sứ mệnh “Phụng sự xã hội”. Những giá trị “Tin cậy – Tiện ích – Tận tình” đã trở thành nền tảng trong quản trị, phát triển con người và định hướng sáng tạo các sản phẩm công nghệ phục vụ khách hàng, cộng đồng và đất nước."
+    },
+    {
+     "k": "p",
+     "t": "Cũng tại Diễn đàn, bà Đinh Thị Thúy - Phó Chủ tịch HĐQT MISA, vinh dự nhận Bằng khen của Bộ Văn hóa, Thể thao và Du lịch, ghi nhận những đóng góp tích cực trong Cuộc vận động “Xây dựng văn hóa doanh nghiệp Việt Nam”."
+    },
+    {
+     "k": "p",
+     "t": "Sự ghi nhận ở cấp độ Dẫn dắt là niềm tự hào, đồng thời là động lực để MISA tiếp tục phát huy bản sắc văn hóa, tiên phong đổi mới sáng tạo và góp phần lan tỏa những giá trị tốt đẹp của văn hóa kinh doanh Việt Nam."
+    }
+   ]
+  },
+  {
+   "id": "dieu-gi-giu-ngon-lua-tan-tam-phung-su",
+   "muc": "ky-su",
+   "trang": [
+    51,
+    53
+   ],
+   "tieu": [
+    [
+     "Điều gì",
+     "tay"
+    ],
+    [
+     "GIỮ NGỌN LỬA",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "TẬN TÂM PHỤNG SỰ",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "TRONG MỖI NGƯỜI MISA?",
+     "n"
+    ]
+   ],
+   "ten": "Điều gì giữ ngọn lửa tận tâm phụng sự trong mỗi người MISA?",
+   "tg": "Trà Lý (tổng hợp)",
+   "anh": "ngon-lua-dau",
+   "alt": "Người MISA giới thiệu giải pháp cho khách tham quan",
+   "mau": "#d9601f",
+   "noi": [
+    {
+     "k": "lead",
+     "t": "Điều gì giúp mỗi người MISA giữ vững nhiệt huyết trước những mục tiêu, áp lực và thử thách thường ngày? Câu trả lời đến từ những điều rất gần gũi: giá trị mang lại cho khách hàng, sự đồng hành của đồng đội và niềm tự hào khi góp sức vào hành trình phụng sự xã hội."
+    },
+    {
+     "k": "nguoi",
+     "ten": "Anh Nguyễn Quang Bình",
+     "vt": "Phó Giám đốc Trung tâm KD HCSN phía Bắc",
+     "q": "Qua từng lời ghi nhận của khách hàng",
+     "t": "Điều khiến tôi hạnh phúc nhất sau mỗi chuyến công tác, mỗi đợt tập huấn là được chứng kiến cán bộ các cơ quan, đơn vị bớt vất vả với giấy tờ, xử lý công việc nhanh chóng, minh bạch hơn. Đằng sau những thay đổi ấy là biết bao ngày đồng nghiệp của tôi cùng làm việc từ sáng đến tối, có khi cả ngày nghỉ. Mỗi lời ghi nhận của khách hàng khiến tôi thêm trân trọng công sức của anh em và tự tin cùng đội ngũ đón nhận những mục tiêu lớn hơn.",
+     "f": "nguoi-01"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Chị Phạm Thị Thùy Trang",
+     "vt": "Trưởng phòng Kinh doanh, Trung tâm KD HCSN TP HCM",
+     "q": "Sản phẩm MISA thúc đẩy chuyển đổi số quốc gia",
+     "t": "Niềm vui không chỉ đến từ một hợp đồng thành công, mà còn từ ý nghĩa của sản phẩm mình đang mang đến. Các giải pháp MISA góp phần thúc đẩy chuyển đổi số quốc gia, hiện đại hóa công tác quản lý tài chính công và nâng cao hiệu quả hoạt động của các cơ quan nhà nước. Hiểu rõ giá trị ấy giúp tôi thêm tự tin trong mỗi cuộc gặp gỡ, bởi phía sau mỗi sản phẩm là cơ hội giúp khách hàng giải quyết những bài toán thực tế.",
+     "f": "nguoi-02"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Chị Bùi Thị Nhung",
+     "vt": "Quản lý khách hàng, Trung tâm KD HCSN Hà Nội",
+     "q": "Sự an tâm đến từ đồng nghiệp và quản lý",
+     "t": "Hơn 10 năm gắn bó với MISA, tôi vẫn luôn quý một điều rất đỗi bình dị. Mỗi khi gặp vướng mắc cần sự phối hợp của nhiều bộ phận, chỉ cần một cuộc gọi là có đồng nghiệp sẵn lòng cùng tôi tìm cách tháo gỡ. Cả những lúc kết quả chưa như kỳ vọng, tôi vẫn nhận được sự lắng nghe và động viên từ quản lý. Chính sự an tâm mà tôi có được ở MISA cũng là điều tôi mong muốn mang đến cho từng khách hàng của mình.",
+     "f": "nguoi-03"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Anh Trần Văn Lâm",
+     "vt": "Quản lý khách hàng, Trung tâm KD HCSN TP HCM",
+     "q": "Được giúp khách hàng giải bài toán khó",
+     "t": "Động lực làm việc mỗi ngày bắt nguồn từ một điều giản dị: được góp sức giúp khách hàng làm việc thuận tiện và hiệu quả hơn. Mỗi sản phẩm được khách hàng lựa chọn không đơn thuần là một kết quả kinh doanh, mà còn mở ra cơ hội tháo gỡ những khó khăn trong công việc. Khi chứng kiến giải pháp MISA phát huy hiệu quả trong thực tế, tôi cảm nhận rõ ý nghĩa của những nỗ lực mình đã bỏ ra.",
+     "f": "nguoi-04"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Chị Lê Hoàng Bảo Quyên",
+     "vt": "Quản lý khách hàng, Phòng KD HCSN Đà Nẵng",
+     "q": "Học hỏi, trưởng thành và đóng góp",
+     "t": "Tôi trân trọng môi trường MISA, nơi mỗi nỗ lực đều có cơ hội được ghi nhận, mỗi cá nhân được trao cơ hội phát triển và những đóng góp có thể tạo nên giá trị thực chất. Với tôi, chế độ đãi ngộ mang lại sự an tâm, nhưng quan trọng hơn cả là cảm giác bản thân đang không ngừng học hỏi, trưởng thành và đóng góp mỗi ngày.",
+     "f": "nguoi-05"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Anh Tô Lê Hoàng",
+     "vt": "Trưởng nhóm Triển khai & CSKH, Phòng KD HCSN Đà Nẵng",
+     "q": "Khách hàng tin tưởng và lựa chọn MISA",
+     "t": "Khách hàng tin tưởng và lựa chọn MISA cũng đồng nghĩa với việc họ trao cho chúng ta trách nhiệm phải làm tốt hơn mỗi ngày. Chính niềm tin ấy thôi thúc tôi và đội ngũ không ngừng nỗ lực, nâng cao năng lực chuyên môn, cải thiện chất lượng triển khai để luôn sát cánh cùng khách hàng, nhất là trong những giai đoạn có nhiều thay đổi và thách thức.",
+     "f": "nguoi-06"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Chị Nguyễn Thị Thảo",
+     "vt": "Quản lý khách hàng, Phòng KD HCSN Buôn Ma Thuột",
+     "q": "Luôn được truyền cảm hứng",
+     "t": "Động lực để gắn bó và cống hiến không chỉ nằm ở danh hiệu hay chế độ đãi ngộ, mà còn ở niềm tin vào sản phẩm, sự ghi nhận và cảm giác mình đang tạo ra những giá trị có ích. Bên cạnh đó, tinh thần đồng đội và sự ghi nhận từ cấp trên tiếp thêm cho tôi rất nhiều năng lượng tích cực. Một lời khích lệ đúng lúc, một lần đồng nghiệp cùng tháo gỡ khó khăn hay một thành quả được tập thể ghi nhận đều khiến tôi cảm thấy những cố gắng của mình có ý nghĩa.",
+     "f": "nguoi-07"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Anh Đào Việt Hùng",
+     "vt": "Quản lý Kinh doanh, Phòng KD HCSN Buôn Ma Thuột",
+     "q": "Trách nhiệm trước khách hàng, đồng nghiệp và MISA",
+     "t": "Nếu chỉ chọn một từ để nói về động lực phụng sự, tôi sẽ chọn “Trách nhiệm”. Với tôi, trách nhiệm không phải gánh nặng, mà là chiếc la bàn giúp mỗi người xác định mình cần làm gì, nỗ lực vì ai và phải hành động như thế nào trước thử thách. Khi tôi nhớ mình đang chịu trách nhiệm trước khách hàng, trước đồng đội và trước sứ mệnh của MISA, tôi biết mình phải làm gì tiếp theo.",
+     "f": "nguoi-08"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Chị Huỳnh Thị Mi",
+     "vt": "Quản lý Kinh doanh, Phòng KD HCSN Cần Thơ",
+     "q": "Khát vọng chinh phục những giới hạn mới",
+     "t": "Để giữ vững nguồn năng lượng tích cực và dẫn dắt tập thể liên tục bứt phá mục tiêu, động lực cốt lõi của tôi đến từ niềm tin vào giá trị sản phẩm, khát vọng chinh phục những giới hạn mới của bản thân cùng tư duy kỷ luật, bền bỉ và quyết tâm đến cùng. Với tâm thế vững vàng, hành động quyết liệt và sự tận tâm phụng sự, tôi và tập thể Phòng HCSN đã sẵn sàng bứt phá để cùng tổ chức cán đích một cách trọn vẹn và tự hào nhất.",
+     "f": "nguoi-09"
+    },
+    {
+     "k": "nguoi",
+     "ten": "Chị Huỳnh Thị Duyên",
+     "vt": "Quản lý khách hàng, Phòng KD HCSN Cần Thơ",
+     "q": "Văn hóa doanh nghiệp của MISA",
+     "t": "Mỗi khi đối diện với khó khăn hay áp lực về mục tiêu chỉ tiêu doanh số, điều giúp tôi không bỏ cuộc chính là văn hóa MISA và sự đồng hành của đồng đội. Tại MISA, tôi cảm nhận được tinh thần không ngừng nỗ lực, chủ động vượt khó và luôn hướng đến mục tiêu chung. Khi doanh số chưa đạt kỳ vọng, tôi không cảm thấy mình đơn độc mà luôn có đồng đội bên cạnh để chia sẻ kinh nghiệm, hỗ trợ tìm kiếm khách hàng, tháo gỡ những khó khăn trong quá trình tư vấn và tiếp thêm động lực để cán đích thành công.",
+     "f": "nguoi-10"
+    }
+   ]
+  },
+  {
+   "id": "mot-thap-ky-hun-duc-ban-linh-ho-tuong-misa",
+   "muc": "ky-su",
+   "trang": [
+    54,
+    55
+   ],
+   "tieu": [
+    [
+     "MỘT THẬP KỶ",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "HUN ĐÚC BẢN LĨNH",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "HỔ TƯỚNG MISA",
+     "l"
+    ]
+   ],
+   "ten": "Một thập kỷ hun đúc bản lĩnh Hổ Tướng MISA",
+   "tg": "Huyền Anh",
+   "anh": "ho-tuong-dau",
+   "alt": "Học viên trại huấn luyện Hổ Tướng 2026 khu vực phía Bắc",
+   "mau": "#c01f35",
+   "noi": [
+    {
+     "k": "p",
+     "t": "Bước sang năm thứ 10, chương trình đào tạo Hổ Tướng ghi dấu một thập kỷ MISA bền bỉ rèn luyện đội ngũ quản lý và cán bộ kế cận. Qua từng giai đoạn đào tạo, huấn luyện, nhiều thế hệ học viên đã trưởng thành về năng lực, vững vàng hơn trong tư duy và sẵn sàng đảm nhận những trọng trách lớn hơn."
+    },
+    {
+     "k": "p",
+     "t": "Là chặng cuối trong chương trình đào tạo cán bộ kế cận gồm bốn giai đoạn, trại huấn luyện Hổ Tướng đưa học viên vào những thử thách đòi hỏi sức bền, khả năng phán đoán, tinh thần đồng đội và sự tuân thủ kỷ luật. Khi phải đưa ra quyết định dưới áp lực hay cùng đồng đội vượt qua một chặng khó, mỗi người có cơ hội đánh thức bản năng lãnh đạo, khơi dậy khát vọng chinh phục thử thách và vượt qua giới hạn của chính mình."
+    },
+    {
+     "k": "img",
+     "f": "ho-tuong-rung",
+     "cap": "",
+     "alt": "Đoàn học viên băng rừng trong trại huấn luyện Hổ Tướng",
+     "kieu": "rong"
+    },
+    {
+     "k": "p",
+     "t": "Qua mỗi mùa Hổ Tướng, MISA vun đắp bốn phẩm chất ở đội ngũ lãnh đạo, quản lý và cán bộ kế cận: Thể lực tốt, Trí lực giỏi, Tâm lực sáng, Kỷ luật thép. Từ những trải nghiệm trên đường huấn luyện, mỗi học viên mang về bài học để dẫn dắt đội ngũ trong công việc hằng ngày và sẵn sàng gánh vác trách nhiệm trong chặng đường phát triển tiếp theo của MISA."
+    },
+    {
+     "k": "gal",
+     "x": [
+      {
+       "f": "ho-tuong-1",
+       "cap": "",
+       "alt": "Hoạt động trong trại huấn luyện Hổ Tướng"
+      },
+      {
+       "f": "ho-tuong-2",
+       "cap": "",
+       "alt": "Hoạt động trong trại huấn luyện Hổ Tướng"
+      },
+      {
+       "f": "ho-tuong-3",
+       "cap": "",
+       "alt": "Hoạt động trong trại huấn luyện Hổ Tướng"
+      },
+      {
+       "f": "ho-tuong-4",
+       "cap": "",
+       "alt": "Hoạt động trong trại huấn luyện Hổ Tướng"
+      },
+      {
+       "f": "ho-tuong-5",
+       "cap": "",
+       "alt": "Hoạt động trong trại huấn luyện Hổ Tướng"
+      },
+      {
+       "f": "ho-tuong-6",
+       "cap": "",
+       "alt": "Hoạt động trong trại huấn luyện Hổ Tướng"
+      }
+     ],
+     "kieu": "6"
+    }
+   ]
+  },
+  {
+   "id": "nguoi-misa-chung-nhip-dam-me-cung-ai-nang-tam",
+   "muc": "van-hoa",
+   "trang": [
+    56,
+    59
+   ],
+   "tieu": [
+    [
+     "NGƯỜI MISA",
+     "n"
+    ],
+    [
+     "/"
+    ],
+    [
+     "CHUNG NHỊP ĐAM MÊ",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "CÙNG",
+     "n"
+    ],
+    [
+     "AI",
+     "ai"
+    ],
+    [
+     "NÂNG TẦM",
+     "l"
+    ],
+    [
+     "/"
+    ],
+    [
+     "trên hành trình phụng sự xã hội",
+     "s"
+    ]
+   ],
+   "ten": "Người MISA chung nhịp đam mê cùng AI nâng tầm trên hành trình phụng sự xã hội",
+   "tg": "Phương Anh",
+   "anh": "team-dau",
+   "alt": "Hàng trăm người MISA tung mũ vàng trên bãi biển",
+   "mau": "#e0661a",
+   "noi": [
+    {
+     "k": "p",
+     "t": "Năm 2026, tinh thần làm chủ công nghệ tiếp tục hòa nhịp cùng đời sống phong trào, nơi người MISA được kết nối, sáng tạo và bồi đắp thêm nhiệt huyết để vươn xa hơn trên hành trình phụng sự xã hội."
+    },
+    {
+     "k": "p",
+     "t": "Những chuyến Team building hè luôn là điểm hẹn rực rỡ, đầy kỷ niệm và gắn kết. Năm qua, tinh thần “Level Up With AI” (nâng tầm cùng AI) đồng hành cùng những chuyến đi, tiếp thêm cảm hứng và năng lượng cho mỗi người MISA."
+    },
+    {
+     "k": "p",
+     "t": "Trên sân bóng, sân cầu và tại các câu lạc bộ thể thao, nhịp rèn luyện được duy trì suốt năm. Từ đó, người MISA vừa bồi dưỡng thể lực để cống hiến cho công việc, vừa nuôi dưỡng tinh thần đồng đội - sức mạnh mềm cho mọi hành trình."
+    },
+    {
+     "k": "gal",
+     "x": [
+      {
+       "f": "the-thao-01",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-02",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-03",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-04",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-05",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-06",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-07",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-08",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-09",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-10",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-11",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-12",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-13",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      },
+      {
+       "f": "the-thao-14",
+       "cap": "",
+       "alt": "Hoạt động thể thao và team building của người MISA"
+      }
+     ],
+     "kieu": "tuong"
+    },
+    {
+     "k": "shine",
+     "ten": "MISA SHINE UP",
+     "phu": "CUỘC THI VĂN NGHỆ QUẦN CHÚNG 2026",
+     "f": "shine-up"
+    },
+    {
+     "k": "p",
+     "t": "Điểm nhấn nổi bật trong hoạt động văn hóa tại MISA trong năm qua chính là sự quay trở lại của cuộc thi Văn nghệ MISA Shine Up. Gần 300 tiết mục với gần 800 người dự thi trên toàn quốc, 50 tiết mục xuất sắc nhất tỏa sáng tại các đêm Chung kết đã thổi bùng phong trào văn nghệ, khơi mở những tài năng và tạo nên một mùa văn nghệ sôi nổi, đáng nhớ."
+    },
+    {
+     "k": "img",
+     "f": "shine-san-khau",
+     "cap": "",
+     "alt": "Tiết mục cờ đỏ và hoa sen tại đêm chung kết MISA Shine Up khu vực phía Bắc",
+     "kieu": "rong"
+    },
+    {
+     "k": "gal",
+     "x": [
+      {
+       "f": "shine-1",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      },
+      {
+       "f": "shine-2",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      },
+      {
+       "f": "shine-3",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      },
+      {
+       "f": "shine-4",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      },
+      {
+       "f": "shine-5",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      },
+      {
+       "f": "shine-6",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      },
+      {
+       "f": "shine-7",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      },
+      {
+       "f": "shine-8",
+       "cap": "",
+       "alt": "Tiết mục dự thi MISA Shine Up 2026"
+      }
+     ],
+     "kieu": "4"
+    },
+    {
+     "k": "p",
+     "t": "Từ những hoạt động văn - thể - mỹ, người MISA thêm gần nhau, thêm tự hào và nhiệt huyết để sẵn sàng cùng nhau viết tiếp hành trình phụng sự, đồng thời cũng làm đậm đà thêm bản sắc văn hóa MISA."
+    }
+   ]
+  }
+ ],
+ "qc": [
+  {
+   "id": "ava-ban-hang",
+   "mau": [
+    "#4b3fb0",
+    "#765bc5"
+   ],
+   "ten": "MISA AVA BÁN HÀNG",
+   "phu": "NHÂN VIÊN AI BÁN HÀNG THÔNG MINH",
+   "dong": "Vận hành 24/7 – Tăng tốc chuyển đổi – Bứt phá doanh thu",
+   "y": [
+    "AI trực chat, chốt đơn 24/7",
+    "Phản hồi tức thì bứt phá doanh thu",
+    "Tư vấn chuẩn kịch bản Best Seller",
+    "Chăm sóc & giữ chân khách hàng"
+   ],
+   "url": "https://amis.misa.vn/agentwork/misa-ava-ban-hang/",
+   "f": "qc-ava",
+   "to": "qc-p28",
+   "trang": 28
+  },
+  {
+   "id": "oneai",
+   "mau": [
+    "#cd330e",
+    "#c2480a"
+   ],
+   "ten": "MISA AMIS OneAI",
+   "phu": "NỀN TẢNG AI HỢP NHẤT",
+   "dong": "Dành cho Tổ chức, Doanh nghiệp, Hộ kinh doanh và Gia đình",
+   "y": [
+    "Tích hợp các mô hình AI hàng đầu trên một nền tảng, thay thế các công cụ AI rời rạc",
+    "Đáp ứng sát nghiệp vụ từng phòng ban trong Cơ quan nhà nước, Trường học, Doanh nghiệp",
+    "Trang bị AI cho toàn bộ nhân viên, chỉ từ 500k/tháng"
+   ],
+   "url": "https://amis.misa.vn/amis-oneai/",
+   "f": "qc-oneai",
+   "to": "qc-p34",
+   "trang": 34
+  },
+  {
+   "id": "amis",
+   "mau": [
+    "#1c4fb5",
+    "#2174a3"
+   ],
+   "ten": "MISA AMIS",
+   "phu": "NỀN TẢNG QUẢN TRỊ DOANH NGHIỆP HỢP NHẤT",
+   "dong": "Tài chính – Bán hàng – Nhân sự – Điều hành – Sản xuất",
+   "y": [
+    "Tiên phong xây dựng Agentic AI",
+    "500.000+ Doanh nghiệp đã lựa chọn MISA AMIS"
+   ],
+   "url": "https://amis.misa.vn",
+   "f": "qc-amis",
+   "to": "qc-p38",
+   "trang": 38
+  },
+  {
+   "id": "ihos",
+   "mau": [
+    "#1d3a78",
+    "#207b69"
+   ],
+   "ten": "MISA iHOS",
+   "phu": "Nền tảng QUẢN TRỊ BỆNH VIỆN Thông minh",
+   "dong": "Hợp nhất Tài chính - Nhân sự - Điều hành trên một nền tảng",
+   "y": [
+    "Đáp ứng đầy đủ 11 nghiệp vụ cốt lõi",
+    "Liên thông HIS và các phần mềm chuyên ngành; dữ liệu đồng nhất.",
+    "Phù hợp mọi cấp: Trung ương/Địa phương"
+   ],
+   "url": "",
+   "f": "qc-ihos",
+   "to": "qc-p39",
+   "trang": 39
+  },
+  {
+   "id": "igov-edu",
+   "mau": [
+    "#07563f",
+    "#117d53"
+   ],
+   "ten": "MISA iGOV GIÁO DỤC",
+   "phu": "NỀN TẢNG QUẢN LÝ GIÁO DỤC THÔNG MINH",
+   "dong": "AI hỗ trợ quản lý. Dữ liệu liên thông. Thêm thời gian cho dạy và học",
+   "y": [
+    "Ban Giám hiệu",
+    "Giáo Viên",
+    "Phụ huynh",
+    "Kế toán - Bán trú"
+   ],
+   "url": "https://igov.misa.vn/",
+   "f": "qc-igov",
+   "to": "qc-p49",
+   "trang": 49
+  },
+  {
+   "id": "he-sinh-thai",
+   "mau": [
+    "#0a2fd0",
+    "#0c7e46"
+   ],
+   "ten": "HỆ SINH THÁI KẾT NỐI TOÀN DIỆN",
+   "phu": "",
+   "dong": "Nền tảng tích hợp AI của MISA kết nối linh hoạt với các Ngân hàng - Kho bạc, cơ quan Thuế - Bảo hiểm, VNeID, Thương mại điện tử - giao vận, Kế toán dịch vụ... hình thành hệ sinh thái số, tối đa hóa trải nghiệm và giá trị mang đến cho khách hàng",
+   "y": [],
+   "url": "https://www.misa.vn",
+   "f": "qc-hst",
+   "to": "qc-p60",
+   "trang": 60
+  }
+ ],
+ "mang": {
+  "ten": "TẬP ĐOÀN MISA",
+  "x": [
+   [
+    "Địa chỉ",
+    "Tầng 9 tòa nhà TECHNOSOFT, phố Duy Tân, Cầu Giấy, Hà Nội"
+   ],
+   [
+    "Điện thoại",
+    "0243 7959595"
+   ],
+   [
+    "Fax",
+    "0243 7958088"
+   ],
+   [
+    "Email",
+    "trelang@misa.com.vn"
+   ],
+   [
+    "Website",
+    "www.misa.vn"
+   ],
+   [
+    "GPXB số",
+    "272/GP-XBBT-SVHTTDL cấp ngày 02/12/2026"
+   ],
+   [
+    "In",
+    "3.000 cuốn khổ, 19 x 26.5cm tại Công ty TNHH Một thành viên In và Thương mại Thông tấn xã Việt Nam"
+   ],
+   [
+    "Chịu trách nhiệm xuất bản",
+    "Lê Hồng Quang"
+   ],
+   [
+    "Thư ký biên tập",
+    "Ngà Nguyễn, Trà Lý"
+   ],
+   [
+    "Trình bày",
+    "Hiền Toàn"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+[Montserrat-Bold 8.0 #000000 x43 y711] 46
+[Montserrat-Medium 6.0 #000000 x65 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x65 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x57 y25] TIẾNG VỌNG MISA
+[Barlow-SemiBold 8.0 #000000 x43 y264] Đặng Van
+[TimesNewRomanPS-BoldMT 10.0 #000000 x43 y293] Phía sau mỗi hoạt động của một ngôi trường là rất nhiều công việc thầm lặng, trong đó có công tác kế toán. Với đặc thù là trường có hai cấp học, tiểu học và trung học cơ sở, Trường TH&THCS Tân Lập có nhiều nghiệp vụ kế toán cần theo dõi, từ các khoản thu chi, nguồn kinh phí đến tiền lương và chế độ cho cán bộ, giáo viên, nhân viên, học sinh.
+[TimesNewRomanPSMT 52.3 #21a955 x41 y389] T
+[TimesNewRomanPSMT 10.0 #000000 x73 y405] rước đây, việc nhập liệu, tổng hợp chứng từ, đối chiếu số liệu và lập báo cáo thường mất khá nhiều thời gian. Đặc biệt vào cuối tháng, cuối quý, cuối năm hoặc khi cần tra cứu chứng từ, chúng tôi phải rà soát qua nhiều bảng biểu khác nhau. Những thay đổi về chính sách, chế độ kế toán trong năm 2026 cùng yêu cầu tổng hợp số liệu sau sáp nhập trường học cũng khiến công việc thêm phần áp lực.
+[TimesNewRomanPSMT 10.0 #000000 x43 y531] Qua thời gian dài sử dụng phần mềm kế toán MISA Mimosa, tôi đánh giá cao sự liên kết giữa các nghiệp vụ trên cùng một hệ thống. Việc hạch toán, theo dõi các khoản thu chi, đối chiếu số liệu và lập báo cáo trở nên thuận tiện, khoa học hơn.
+[TimesNewRomanPSMT 10.0 #000000 x43 y615] Đặc biệt, tính năng tự động tổng hợp dữ liệu lên sổ sách, báo cáo giúp giảm đáng kể các thao tác thủ công, tiết kiệm thời gian và hạn chế sai sót. Chẳng hạn, khi cần lập báo cáo tình hình sử dụng kinh phí định kỳ hoặc đột xuất, tôi có thể tra cứu chứng từ, kiểm tra số liệu và kết xuất báo cáo ngay trên phần
+[TimesNewRomanPSMT 10.0 #000000 x270 y309] mềm. Nhờ vậy, tôi có thêm thời gian kiểm tra chứng từ và tham mưu cho lãnh đạo nhà trường.
+[TimesNewRomanPSMT 10.0 #000000 x270 y351] Bên cạnh những tiện ích của phần mềm, tôi cũng rất trân trọng sự hỗ trợ của đội ngũ MISA, nhất là khi cần hướng dẫn thao tác hoặc cập nhật các chức năng mới. Cùng với việc chủ động tìm hiểu các quy định hiện hành, sự hỗ trợ này giúp tôi thích ứng tốt hơn với những thay đổi trong công việc.
+[TimesNewRomanPSMT 10.0 #000000 x270 y449] Mong rằng, MISA sẽ phát triển thêm nhiều tính năng mới tiện ích để tiếp tục giúp sức cho các đơn vị trường học trên công cuộc chuyển đổi số.
+[TimesNewRomanPSMT 10.0 #000000 x270 y505] Với tôi, qua nhiều năm gắn bó, MISA đã trở thành người bạn đồng hành quen thuộc, giúp công việc của người làm kế toán trường học mỗi ngày thêm thuận tiện và hiệu quả.
+[TimesNewRomanPS-Italic 8.0 #000000 x383 y279] Chị Trần Thị Ái Tình - Kế toán Trường TH&THCS Tân Lập, tỉnh Quảng Trị
+[TimesNewRomanPS-Italic 8.0 #000000 x317 y682] Tập thể cán bộ giáo viên nhà trường Trường TH&THCS Tân Lập, tỉnh Quảng Trị
+[Barlow-Bold 26.0 #21a955 x42 y39] MISA Mimosa NGƯỜI BẠN ĐỒNG HÀNH TRONG CÔNG TÁC QUẢN LÝ TÀI CHÍNH NHÀ TRƯỜNG

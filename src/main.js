@@ -1,0 +1,95 @@
+import './giao-dien/nen.css'; import './giao-dien/bia.css'; import './giao-dien/bai.css'; import './giao-dien/so-do.css'
+import Lenis from 'lenis'; import gsap from 'gsap'; import { de } from './canh.js'; import { moNghe } from './nghe.js'; import ANH from './media/anh.json'
+const $ = (s, g = document) => g.querySelector(s), $$ = (s, g = document) => [...g.querySelectorAll(s)], HTML = document.documentElement
+const tinh = matchMedia('(prefers-reduced-motion:reduce)').matches, cham = matchMedia('(pointer:coarse)').matches, nhe = cham || innerWidth < 900 || (navigator.hardwareConcurrency || 8) <= 4
+const coGL = (() => { try { return !!document.createElement('canvas').getContext('webgl2') } catch { return false } })()
+if (!coGL) HTML.classList.add('khong-gl')
+history.scrollRestoration = 'manual'
+const lenis = tinh ? null : new Lenis({ lerp: .115, wheelMultiplier: 1, touchMultiplier: 1.2 }); if (lenis) { gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0) }
+const cuon = (y, ngay) => { if (!lenis || ngay) { lenis?.resize(); lenis ? lenis.scrollTo(y, { immediate: true, force: true }) : scrollTo({ top: y, behavior: 'instant' }) } else { lenis.start(); lenis.resize(); lenis.scrollTo(y, { duration: 1.3, easing: t => 1 - (1 - t) ** 4 }) } }
+addEventListener('cuon-toi', e => cuon(e.detail))
+const tim = h => { try { return h && h.length > 1 ? document.getElementById(decodeURIComponent(h.slice(1))) : null } catch { return null } }
+const toiNeo = (h, ngay) => { const e = tim(h); if (!e) return false; cuon(scrollY + e.getBoundingClientRect().top - (/^#(muc-|mo|thu|lang)/.test(h) ? 0 : 84), ngay); return true }
+const bao = (() => { let t; return s => { const b = $('.bao'); b.textContent = s; b.classList.add('co'); clearTimeout(t); t = setTimeout(() => b.classList.remove('co'), 2200) } })()
+/* ---------- từng trang ---------- */
+let don = []
+function hienDan() {
+  const ds = $$('.tb,.ld-o,.qc-chu>*,.qc-anh,.mm-chu>*,.thu-chu>*,.noi>*:not(.so-do),.hst-chu>*,.chia-bia>*,.da-tindau,.vh-dai,.ks-lua,.tiep a').filter(e => e.getBoundingClientRect().top > innerHeight * .92); if (tinh) return
+  ds.forEach(e => { e.classList.add('hien'); const i = [...e.parentElement.children].indexOf(e); if (!e.closest('.noi')) e.style.setProperty('--tre', Math.min(i, 5) * .07 + 's') })
+  const io = new IntersectionObserver(x => x.forEach(({ target: e, isIntersecting: b, boundingClientRect: r }) => { if (b || r.top < 0) { e.classList.add('ra'); io.unobserve(e); setTimeout(() => { e.classList.remove('hien', 'ra'); e.style.removeProperty('--tre') }, 1700) } }), { rootMargin: '0px 0px -7% 0px' }); ds.forEach(e => io.observe(e)); don.push(() => io.disconnect())
+}
+function demSo() {
+  if (tinh) return; const io = new IntersectionObserver(x => x.forEach(({ target: e, isIntersecting: b }) => { if (!b) return; io.unobserve(e); const s = e.dataset.dem, m = s.match(/\d[\d.,]*/); if (!m) return; const nhan = /^\d{1,3}(\.\d{3})+$/.test(m[0]), so = nhan ? +m[0].replace(/\./g, '') : +m[0].replace(',', '.'), le = nhan ? 0 : (m[0].split(',')[1] || '').length, o = { v: 0 }, cu = e.innerHTML; e.style.minWidth = e.offsetWidth + 'px'
+    gsap.to(o, { v: so, duration: 1.7, ease: 'power3.out', onUpdate() { e.textContent = s.replace(m[0], nhan ? Math.round(o.v).toLocaleString('vi-VN') : o.v.toFixed(le).replace('.', ',')) }, onComplete() { e.innerHTML = cu; e.style.minWidth = '' } }) }), { threshold: .6 }); $$('[data-dem]').forEach(e => io.observe(e)); don.push(() => io.disconnect())
+}
+function soDo() {
+  $$('[data-sodo]').forEach(f => {
+    const ds = $$('[data-n],[data-c],.kt-giua li', f), so = e => e.dataset.n ?? e.dataset.c ?? [...e.parentElement.children].indexOf(e), N = new Set(ds.map(e => +so(e))).size; let i = 0, h = 0, giu = 0
+    const chon = k => { i = k; ds.forEach(e => e.classList.toggle('chon', +so(e) === k)); f.classList.add('co-chon') }
+    const io = new IntersectionObserver(([e]) => { clearInterval(h); if (!e.isIntersecting) return; f.classList.add('thay'); if (!tinh) h = setInterval(() => { if (Date.now() > giu) chon((i + 1) % N) }, 2200) }, { threshold: .2 }); io.observe(f)
+    f.addEventListener('pointerover', e => { const n = e.target.closest('[data-n],[data-c]'); if (n) { giu = Date.now() + 5000; chon(+so(n)) } }); don.push(() => { clearInterval(h); io.disconnect() })
+  })
+}
+function tienDo() {
+  const n = $('.noi'), ol = $('.tre ol'); if (!n || !ol) return; const li = $$('li', ol), neo = li.map(l => tim($('a', l).getAttribute('href')))
+  const f = () => { const r = n.getBoundingClientRect(), p = Math.min(1, Math.max(0, (innerHeight * .4 - r.top) / r.height)); ol.style.setProperty('--p', p); let k = -1; neo.forEach((e, i) => { if (e && e.id !== 'chinh' && e.getBoundingClientRect().top < innerHeight * .42) k = i }); li.forEach((l, i) => { l.classList.toggle('qua', i <= k); l.classList.toggle('day', i === k) }) }
+  addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f))
+}
+function truot() { $$('[data-truot]').forEach(b => b.onclick = () => { const t = $('.truot'); t.scrollBy({ left: b.dataset.truot * Math.min(t.clientWidth * .8, 860), behavior: 'smooth' }) }) }
+let tre = null, luot = 0, dienBia = () => {}
+async function batCanh() {
+  const l = ++luot; $$('canvas[data-canh]').forEach(c => { if (c.dataset.canh === 'de') don.push(de(c, { tinh })) })
+  const b = $('[data-canh=b300]'); if (b && coGL) { const { moB300 } = await import('./gl/b300.js'); if (l === luot) don.push(moB300(b, { nhe })) }
+  const gl = $('#gl'); if (gl && coGL) try { const { moLuyTre } = await import('./gl/luy-tre.js'); if (l !== luot) return; const g = moLuyTre(gl, { nhe, tinh }); tre = g; window.__gioi = g; don.push(() => { g.huy(); tre = null }); dienBia() } catch (e) { console.warn('Không dựng được cảnh 3D, dùng nền tĩnh', e); HTML.classList.remove('co-gl'); HTML.classList.add('khong-gl') }
+}
+/** Bìa: cuộn thì máy quay bay xuyên lũy tre; rê chuột thì các lớp lệch nhẹ. Rê vào chuyên mục thì cây tre của mục đó sáng lên. */
+function bia() {
+  const mo = $('#mo'), b = $('#bia'); if (!mo) return; const f = dienBia = () => { const p = Math.min(1, Math.max(0, -mo.getBoundingClientRect().top / Math.max(1, mo.offsetHeight - innerHeight))); b.style.setProperty('--p', p.toFixed(4)); b.style.visibility = p > .75 ? 'hidden' : ''; b.inert = p > .3; tre?.bay(p) }
+  addEventListener('scroll', f, { passive: true }); f(); const di = e => { if (e.pointerType === 'touch' || scrollY > innerHeight) return; b.style.setProperty('--mx', (e.clientX / innerWidth * 2 - 1).toFixed(3)); b.style.setProperty('--my', (e.clientY / innerHeight * 2 - 1).toFixed(3)) }; if (!tinh) addEventListener('pointermove', di, { passive: true })
+  $$('[data-cay]').forEach(a => { const n = +a.dataset.cay; for (const s of ['pointerenter', 'focus']) a.addEventListener(s, () => tre?.chon(n)); for (const s of ['pointerleave', 'blur']) a.addEventListener(s, () => tre?.chon(-1)) }); don.push(() => { removeEventListener('scroll', f); removeEventListener('pointermove', di); dienBia = () => {} })
+}
+function dauTrang() { const h = $('.dt'), mo = $('#mo'), dau = $('.dau'); let cu = scrollY; const f = () => { const y = scrollY, bai = document.body.classList.contains('trang-bai'), het = mo ? mo.offsetHeight - 90 : dau ? dau.offsetHeight - 80 : 0; h.classList.toggle('dac', y > het || document.body.classList.contains('trang-loi') && y > 10); h.classList.toggle('giau', y > cu + 4 && y > (bai ? 220 : het)); if (Math.abs(y - cu) > 4) cu = y }; addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f)); h.classList.remove('giau') }
+function zalo() {
+  const n = $$('.zalo-share-button'); if (!n.length) return; if (window.ZaloSocialSDK) { try { window.ZaloSocialSDK.reload() } catch { } return }
+  if ($('#zalo-sdk')) return; const nap = () => { if ($('#zalo-sdk')) return; const s = document.createElement('script'); s.id = 'zalo-sdk'; s.src = 'https://sp.zalo.me/plugins/sdk.js'; s.async = true; document.head.append(s) }
+  addEventListener('load', () => setTimeout(nap, 2500), { once: true }); if (document.readyState === 'complete') setTimeout(nap, 2500); n.forEach(e => e.addEventListener('pointerenter', nap, { once: true }))
+}
+function vaoTrang() { hienDan(); demSo(); soDo(); tienDo(); bia(); truot(); dauTrang(); zalo(); batCanh() }
+/* ---------- chuyển trang ---------- */
+const kho = new Map(); let dangDi = 0
+const lay = p => { if (!kho.has(p)) kho.set(p, fetch(p).then(r => { if (!r.ok) throw r.status; return r.text() }).catch(e => { kho.delete(p); throw e })); return kho.get(p) }
+const cung = a => a && a.origin === location.origin && !a.target && !a.hasAttribute('download') && !/\.\w{2,4}$/.test(a.pathname)
+async function di(url, { lui, y = 0 } = {}) {
+  const u = new URL(url, location.href), n = ++dangDi; if (lui !== true) { history.replaceState({ y: scrollY }, ''); }
+  const man = $('.man'), ong = $$('.man i'), pTrang = lay(u.pathname); pTrang.catch(() => { })
+  man.style.visibility = 'visible'; lenis?.stop(); if (!tinh) await gsap.to(ong, { scaleY: 1, duration: .5, ease: 'power3.inOut', stagger: .035 })
+  let t; try { t = await pTrang } catch { location.href = u.href; return } if (n !== dangDi) return
+  const D = new DOMParser().parseFromString(t, 'text/html'), moi = D.querySelector('main'); if (!moi) { location.href = u.href; return }
+  luot++; don.splice(0).forEach(f => { try { f() } catch (e) { console.warn(e) } }); HTML.classList.remove('co-gl'); $('main').replaceWith(document.adoptNode(moi)); document.title = D.title; const may = document.body.classList.contains('co-may'); document.body.className = D.body.className; document.body.classList.toggle('co-may', may)
+  for (const s of ['link[rel=canonical]', 'meta[name=description]']) { const a = $(s), b = D.querySelector(s); if (a && b) a.replaceWith(document.adoptNode(b)) }
+  if (!lui) history.pushState({ y: 0 }, '', u.href); lenis?.start(); cuon(0, true); if (!(u.hash && toiNeo(u.hash, true)) && y) cuon(y, true); vaoTrang(); nghe.trangMoi(); $('main').focus({ preventScroll: true })
+  if (!tinh) { gsap.set(ong, { transformOrigin: i => i % 2 ? '50% 100%' : '50% 0' }); await gsap.to(ong, { scaleY: 0, duration: .62, ease: 'power3.inOut', stagger: .035, delay: .06 }); gsap.set(ong, { clearProps: 'all' }) } if (n === dangDi) man.style.visibility = ''
+}
+let duongCu = location.pathname
+document.addEventListener('click', e => {
+  if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey) return; const a = e.target.closest('a')
+  if (a && cung(a)) {
+    const ml = $('#muc-luc'); if (ml.open) ml.close()
+    if (a.pathname === location.pathname) { e.preventDefault(); if (a.hash) { toiNeo(a.hash); history.replaceState({ y: scrollY }, '', a.hash) } else cuon(0); return }
+    e.preventDefault(); duongCu = a.pathname; di(a.href); return
+  }
+  const nut = e.target.closest('button,[data-chia],.c-zalo'); if (!nut) return
+  if (nut.dataset.mo) { $('#' + nut.dataset.mo).showModal(); lenis?.stop() }
+  if (nut.hasAttribute('data-dong')) nut.closest('dialog').close()
+  if (nut.dataset.chia === 'fb') { e.preventDefault(); const w = window.open(nut.href, 'chia-fb', 'width=640,height=620'); if (!w) window.open(nut.href, '_blank', 'noopener') }
+  if (nut.dataset.chep) { const l = nut.dataset.chep; navigator.clipboard?.writeText(l).then(() => bao('Đã sao chép liên kết'), () => prompt('Sao chép liên kết này:', l)) }
+  if (nut.classList.contains('c-zalo') && !$('iframe', nut)) { const l = nut.dataset.href; if (navigator.share) navigator.share({ title: document.title, url: l }).catch(() => { }); else navigator.clipboard?.writeText(l).then(() => bao('Đã sao chép liên kết, anh/chị dán vào Zalo giúp nhé')) }
+  if (nut.dataset.phong) { const f = nut.dataset.phong, a = ANH[f], p = $('#phong'), i = $('img', p); if (!a) return; i.src = `/anh/${f}-${a.b}-${a.co.find(w => w >= Math.min(innerWidth * devicePixelRatio, 1600)) ?? a.co.at(-1)}.webp`; i.alt = $('p', p).textContent = nut.dataset.chu || ''; p.showModal(); lenis?.stop() }
+})
+$$('dialog').forEach(d => { d.addEventListener('close', () => { lenis?.start(); $('img', d)?.removeAttribute('src') }); d.addEventListener('click', e => { if (e.target === d) d.close() }); d.setAttribute('data-lenis-prevent', '') })
+addEventListener('popstate', e => { if (location.pathname === duongCu) { if (location.hash) toiNeo(location.hash); return } duongCu = location.pathname; di(location.href, { lui: true, y: e.state?.y || 0 }) })
+addEventListener('pagehide', () => history.replaceState({ y: scrollY }, ''))
+if (matchMedia('(hover:hover)').matches) document.addEventListener('pointerover', e => { const a = e.target.closest('a'); if (a && cung(a) && a.pathname !== location.pathname) lay(a.pathname).catch(() => { }) }, { passive: true })
+const TEN = Object.fromEntries($$('#muc-luc li a').map(a => [a.pathname.split('/').pop(), a.textContent])); const nghe = moNghe({ cuon, tenBai: id => TEN[id] || 'Thư chúc Tết' })
+const y0 = history.state?.y; vaoTrang(); if (location.hash) requestAnimationFrame(() => toiNeo(location.hash, true)); else if (y0) cuon(y0, true)
+document.fonts?.ready.then(() => { lenis?.resize(); if (location.hash && scrollY < 5) toiNeo(location.hash, true) })

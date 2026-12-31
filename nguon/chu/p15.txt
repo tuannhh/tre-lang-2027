@@ -1,0 +1,9 @@
+[Montserrat-Medium 6.0 #000000 x425 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x488 y712] 15
+[Montserrat-Medium 8.0 #217fff x374 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Se 9.5 #000000 x79 y58] Trong bối cảnh chuyển đổi số quốc gia ngày càng được đẩy mạnh, đặc biệt với định hướng tại Nghị quyết 57-NQ/TW của Bộ Chính trị, các đơn vị hành chính sự nghiệp (HCSN) đang đứng trước yêu cầu đổi mới phương thức quản lý và vận hành. Mục tiêu không chỉ dừng lại ở số hóa hồ sơ, đưa nghiệp vụ lên môi trường số mà còn hướng đến nâng cao hiệu quả hoạt động, vận hành và phục vụ người dân ngày càng tốt hơn.
+[SanFranciscoDisplay-Re 9.5 #000000 x77 y204] Nếu chuyển đổi số giúp các đơn vị chuẩn hóa quy trình, số hóa nghiệp vụ và quản lý dữ liệu tập trung thì AI mở ra bước tiến mới khi có thể khai thác dữ liệu thông minh, hỗ trợ tự động hóa và tham gia sâu hơn vào quá trình xử lý công việc.
+[SanFranciscoDisplay-Re 9.5 #000000 x77 y260] Đây cũng là cơ hội để các đơn vị HCSN giải quyết bài toán năng suất lao động. Thay vì dành nhiều thời gian cho các thao tác lặp đi lặp lại, cán bộ có thể tận dụng AI để xử lý những công việc phù hợp, từ đó tập trung hơn vào nhiệm vụ chuyên môn và những hoạt động đòi hỏi sự đánh giá, quyết định của con người.
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x79 y144] TỪ CHUYỂN ĐỔI SỐ
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x79 y173] ĐẾN CHUYỂN ĐỔI PHƯƠNG THỨC VẬN HÀNH

@@ -1,0 +1,15 @@
+[Montserrat-Bold 8.0 #000000 x487 y712] 35
+[Montserrat-Medium 6.0 #000000 x428 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x417 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x405 y25] TIẾNG VỌNG MISA
+[TimesNewRomanPS-Italic 8.0 #000000 x286 y682] Cán bộ xã Thanh Nưa chủ động xây dựng các mẫu câu lệnh trên MISA OneAI để dùng chung cho các phòng ban.
+[TimesNewRomanPS-BoldMT 10.0 #000000 x56 y305] Từ rút ngắn thời gian làm báo cáo đến hỗ trợ rà soát hàng nghìn đầu việc, nền tảng AI hợp nhất MISA OneAI đang được cán bộ tại các cơ sở địa phương ứng dụng để nâng cao năng suất công việc. MISA OneAI đang cho thấy cách công nghệ có thể góp thêm một trợ thủ cho chính quyền cơ sở.
+[Montserrat-Bold 15.0 #f74c2e x56 y400] Hỗ trợ 80% khối lượng công việc xây dựng Đề án “Vị trí việc làm”
+[TimesNewRomanPSMT 52.3 #f85333 x56 y463] T
+[TimesNewRomanPSMT 10.0 #000000 x88 y479] ừ tháng 5/2026, MISA OneAI được triển khai trên phạm vi xã Thanh Nưa, tỉnh Điện Biên. Cán bộ sử dụng công cụ trong nhiều nhiệm vụ như xây dựng báo cáo, tổng hợp dữ liệu và nghiên cứu văn bản dung lượng lớn.
+[TimesNewRomanPSMT 10.0 #000000 x56 y563] Nhận thấy tiềm năng nâng cao năng suất công việc khi ứng dụng MISA OneAI – anh Nguyễn Minh Huấn, chuyên viên Phòng Văn hóa - Xã hội, UBND xã Thanh Nưa đã đề xuất triển khai tại đơn vị và được lãnh đạo xã ủng hộ.
+[TimesNewRomanPSMT 10.0 #000000 x56 y647] Thay đổi dễ nhận thấy nhất đến từ công việc thường ngày. Trước đây, để hoàn thành một báo cáo, cán bộ phải mất 2-3 ngày để tìm kiếm, tổng hợp thông tin từ nhiều nguồn, sắp xếp dữ liệu rồi xây dựng nội dung.
+[TimesNewRomanPSMT 10.0 #000000 x283 y305] Hiện nay, khi được cung cấp đủ tài liệu và dữ liệu đầu vào, MISA OneAI hỗ trợ xây dựng khung nội dung ban đầu để cán bộ rà soát, bổ sung và hoàn thiện.
+[TimesNewRomanPSMT 10.0 #000000 x283 y361] Nền tảng cũng hỗ trợ đáng kể trong quá trình xây dựng đề án “Vị trí việc làm”. Hàng nghìn đầu công việc trong nhiều bảng biểu, tài liệu cần được đối chiếu, thống kê cẩn thận. Theo chia sẻ từ địa phương, MISA OneAI đã hỗ trợ khoảng 80% khối lượng công việc, giảm đáng kể thao tác rà soát và tổng hợp thủ công.
+[TimesNewRomanPSMT 10.0 #000000 x283 y459] Từ trải nghiệm cá nhân, cán bộ xã còn chủ động xây dựng các mẫu câu lệnh (prompt) để chia sẻ, áp dụng tại nhiều phòng ban. Những cách làm hữu ích dần được lan tỏa, giúp đồng nghiệp thuận lợi hơn khi tiếp cận công cụ.
+[Barlow-Bold 8.0 #000000 x57 y281] Danh Sơn

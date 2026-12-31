@@ -1,0 +1,11 @@
+[Montserrat-Medium 6.0 #000000 x425 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x409 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Bold 8.0 #000000 x488 y712] 17
+[Montserrat-Medium 8.0 #217fff x374 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Re 9.5 #000000 x57 y125] AI sở hữu nhiều tiềm năng, nhưng để ứng dụng hiệu quả, công nghệ cần xuất phát từ nhu cầu thực tế và đặc thù nghiệp vụ của từng đơn vị. Với định hướng lấy khách hàng làm trung tâm, MISA xác định việc đồng hành không chỉ dừng lại ở cung cấp sản phẩm, mà xuyên suốt từ nghiên cứu nhu cầu, phát triển giải pháp đến đào tạo, chuyển giao, tư vấn và hỗ trợ trong quá trình sử dụng.
+[SanFranciscoDisplay-Re 9.5 #000000 x57 y377] Bên cạnh phát triển sản phẩm, MISA chú trọng đồng hành cùng khách hàng trong quá trình triển khai thực tế. Trước những thay đổi về tổ chức và cơ cấu
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x57 y65] ĐỒNG HÀNH ĐỂ AI
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x57 y93] TRỞ THÀNH GIÁ TRỊ THỰC TRONG MỖI ĐƠN VỊ
+[SanFranciscoDisplay-Re 9.5 #000000 x284 y125] hành chính, MISA hỗ trợ các đơn vị tháo gỡ khó khăn về nghiệp vụ ngay từ giai đoạn đầu, chia sẻ kinh nghiệm và mô hình triển khai hiệu quả từ các địa phương khác. Qua đó, giúp các đơn vị sớm ổn định hoạt động, bảo đảm thực hiện các nghiệp vụ và thủ tục theo quy định.
+[SanFranciscoDisplay-Se 9.5 #000000 x284 y223] “Mục tiêu không chỉ là đưa AI vào hoạt động mà quan trọng hơn là giúp các đơn vị HCSN khai thác hiệu quả công nghệ, từng bước đổi mới phương thức quản trị và nâng cao chất lượng phục vụ”
+[SanFranciscoDisplay-Re 9.5 #000000 x284 y293] AI đang mở ra cơ hội để các đơn vị hành chính sự ng- hiệp chuyển từ số hóa quy trình sang đổi mới phương thức vận hành. Trên hành trình đó, MISA tiếp tục kiên định với định hướng lấy khách hàng làm trung tâm, không ngừng đổi mới giải pháp và đồng hành cùng các đơn vị đưa AI vào thực tiễn. Bởi giá trị của công nghệ không chỉ nằm ở những gì AI có thể làm, mà còn ở những thay đổi tích cực, thiết thực mà công nghệ mang lại cho mỗi đơn vị và người dân.

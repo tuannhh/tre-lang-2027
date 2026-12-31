@@ -1,0 +1,8 @@
+[Montserrat-Bold 8.0 #000000 x487 y711] 53
+[Montserrat-Medium 6.0 #000000 x427 y709] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x416 y717] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x434 y25] MISA KÝ SỰ
+[Montserrat-Bold 8.0 #000000 x487 y711] 53
+[Montserrat-Medium 6.0 #000000 x427 y708] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x416 y716] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x434 y24] MISA KÝ SỰ

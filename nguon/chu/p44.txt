@@ -1,0 +1,14 @@
+[Montserrat-Bold 8.0 #000000 x43 y711] 44
+[Montserrat-Medium 6.0 #000000 x65 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x65 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x57 y25] TIẾNG VỌNG MISA
+[TimesNewRomanPS-BoldMT 10.0 #000000 x42 y219] Ngày 21/8/2026, Tập đoàn MISA phối hợp với Hội Kiểm toán viên hành nghề Việt Nam (VACPA) tổ chức hội thảo giới thiệu và ra mắt MISA AMIS Kiểm toán. Phần mềm do MISA phát triển với sự tư vấn chuyên môn của VACPA và sự tham gia thử nghiệm của các doanh nghiệp kiểm toán, giúp chuẩn hóa quy trình nghiệp vụ, nâng cao năng suất và tăng cường kiểm soát chất lượng kiểm toán.
+[TimesNewRomanPS-BoldMT 12.0 #29b64d x44 y341] Giải bài toán số hóa quy trình kiểm toán cho doanh nghiệp Việt Nam
+[TimesNewRomanPSMT 52.3 #26b34d x44 y369] T
+[TimesNewRomanPSMT 10.0 #000000 x76 y385] ại lễ ra mắt, bà Vũ Thị Mai - Chủ tịch VAC- PA, nhấn mạnh rằng sau hơn 35 năm hình thành và phát triển, ngành kiểm toán độc lập Việt Nam đã có một phần mềm kiểm toán chung do người Việt Nam xây dựng, dành cho các doanh nghiệp trong nước.
+[TimesNewRomanPSMT 10.0 #000000 x44 y623] Khi hồ sơ được xử lý trên nhiều tệp Word, Excel riêng lẻ, việc quản lý dữ liệu, tham chiếu, soát xét và theo dõi tiến độ còn phụ thuộc nhiều vào thao tác thủ công. Từ nhu cầu về một nền tảng thống nhất, phù hợp với nghiệp vụ và nguồn lực của doanh nghiệp trong nước, MISA đảm nhiệm đầu tư và phát triển
+[TimesNewRomanPSMT 10.0 #000000 x270 y248] phần mềm. VACPA cung cấp chương trình kiểm toán mẫu, tư vấn nghiệp vụ, kết nối doanh nghiệp và tham gia đánh giá sản phẩm. Các doanh nghiệp kiểm toán đưa hồ sơ thực tế vào thử nghiệm và góp ý.
+[TimesNewRomanPSMT 10.0 #000000 x270 y318] MISA AMIS Kiểm toán hỗ trợ xuyên suốt từ quản lý khách hàng, lập kế hoạch, xác định rủi ro, thực hiện và soát xét đến phát hành báo cáo, quản lý hồ sơ. Phần mềm tích hợp bộ giấy tờ làm việc theo chương trình kiểm toán mẫu của VACPA, liên kết dữ liệu giữa các bước để giảm nhập liệu lặp lại. Trợ lý AI AVA hỗ trợ kiểm toán viên xử lý dữ liệu, còn bảng điều khiển giúp lãnh đạo theo dõi tiến độ và kiểm soát chất lượng các cuộc kiểm toán.
+[TimesNewRomanPSMT 10.0 #000000 x270 y458] Chủ tịch VACPA cũng ghi nhận tinh thần tiên phong và sự đầu tư nghiêm túc của MISA khi huy động nguồn lực công nghệ, đội ngũ chuyên môn để phát triển sản phẩm, liên tục tiếp thu ý kiến của VACPA và phản hồi từ người sử dụng.
+[TimesNewRomanPS-Italic 8.0 #000000 x272 y675] Bà Vũ Thị Mai – Chủ tịch VACPA đánh giá cao ý nghĩa của phần mềm MISA AMIS Kiểm toán đối với quá trình chuyển đổi số ngành kiểm toán độc lập tại Việt Nam.
+[TimesNewRomanPS-Italic 8.0 #000000 x57 y587] Đại diện lãnh đạo Tập đoàn MISA và Hội Kiểm toán viên hành nghề Việt Nam (VACPA) tại sự kiện ra mắt phần mềm MISA AMIS Kiểm toán.

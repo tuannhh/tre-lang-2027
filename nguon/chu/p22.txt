@@ -1,0 +1,16 @@
+[Verdana-Bold 8.0 #000000 x42 y713] 22
+[Montserrat-Medium 6.0 #000000 x64 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x64 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] DẤU ẤN MISA
+[TimesNewRomanPS-Italic 8.0 #000000 x277 y681] Phó Thủ tướng Chính phủ Hồ Quốc Dũng (thứ 5 từ trái sang) chụp ảnh cùng MISA tại Diễn đàn
+[TimesNewRomanPS-BoldMT 10.0 #000000 x42 y363] Tại Diễn đàn Năng suất Chất lượng quốc gia 2026 diễn ra vào 14/8/2026, Phó Thủ tướng Chính phủ Hồ Quốc Dũng và Thứ trưởng Bộ Khoa học và Công nghệ Lê Xuân Định đánh giá cao hệ sinh thái số tích hợp AI do MISA phát triển.
+[TimesNewRomanPSMT 52.3 #217fff x42 y431] T
+[TimesNewRomanPSMT 10.0 #000000 x74 y447] ại khu vực triển lãm, ông Lê Hữu Nguyên - Phó Tổng Giám đốc MISA đã giới thiệu với các lãnh đạo Chính phủ và lãnh đạo Bộ, ban, ngành, địa phương về nền tảng AI hợp nhất AMIS OneAI cùng các giải pháp quản trị hành chính MISA iGOV, quản trị bệnh viện MISA iHOS, quản trị do- anh nghiệp MISA AMIS và quản lý bán hàng đa kênh MISA eShop. Qua phần giới thiệu, Phó Thủ tướng và Thứ trưởng bày tỏ kỳ vọng MISA tiếp tục đẩy mạnh nghiên cứu, đổi mới sáng tạo và phát triển các giải pháp phục vụ chuyển đổi số, góp phần phát triển kinh tế đất nước.
+[TimesNewRomanPSMT 10.0 #000000 x42 y629] Trong khuôn khổ Diễn đàn, ông Phạm Trường Giang - Giám đốc Giải pháp Doanh nghiệp phía Nam của Tập đoàn MISA đã chia sẻ về xu hướng Doanh ng- hiệp tự vận hành (Agentic Enterprise), trong đó, con người cùng phối hợp với các AI Agents để thực hiện
+[TimesNewRomanPSMT 10.0 #000000 x269 y363] công việc. Mô hình này đang định hình lại cách doanh nghiệp vận hành, mở ra cơ hội nâng cao năng suất và chất lượng tăng trưởng.
+[TimesNewRomanPSMT 10.0 #000000 x269 y419] Thông qua các hoạt động tại diễn đàn, MISA đã giới thiệu với lãnh đạo Chính phủ, lãnh đạo các bộ, ngành, địa phương và các đại biểu tham dự những kết quả phát triển và ứng dụng giải pháp số. MISA cam kết tiếp tục đầu tư cho đổi mới sáng tạo, đồng hành cùng các đơn vị hành chính sự nghiệp và doanh nghiệp ứng dụng khoa học, công nghệ để xây dựng xã hội số, phát triển kinh tế số và nâng cao năng suất lao động, góp phần xây dựng một Việt Nam hùng cường.
+[Barlow-Medium 8.0 #000000 x447 y345] Trà Lý
+[TimesNewRomanPS-Italic 8.0 #000000 x98 y329] Phó Tổng Giám đốc MISA Lê Hữu Nguyên giới thiệu hệ sinh thái số ứng dụng AI do MISA phát triển
+[TimesNewRomanPS-Italic 8.0 #000000 x188 y338] tới Phó Thủ tướng Chính phủ Hồ Quốc Dũng
+[Montserrat-Bold 17.0 #ffffff x90 y52] LÃNH ĐẠO CHÍNH PHỦ ĐÁNH GIÁ CAO HỆ SINH THÁI SỐ TÍCH HỢP AI
+[Montserrat-Bold 17.0 #ffffff x168 y105] DO MISA PHÁT TRIỂN

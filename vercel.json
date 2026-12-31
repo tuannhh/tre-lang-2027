@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null, "buildCommand": null, "installCommand": null, "outputDirectory": ".", "cleanUrls": true, "trailingSlash": false,
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }, { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+      { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' https://sp.zalo.me https://*.zalo.me https://*.zdn.vn; style-src 'self' 'unsafe-inline' https://*.zalo.me https://*.zdn.vn; img-src 'self' data: blob: https://*.zalo.me https://*.zdn.vn; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' data: blob: https://*.zalo.me https://*.zdn.vn; frame-src https://*.zalo.me; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-ancestors 'self'" } ] },
+    { "source": "/(assets|anh|giong|og)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+  ]
+}

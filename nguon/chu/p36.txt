@@ -1,0 +1,13 @@
+[Montserrat-Bold 8.0 #000000 x43 y711] 36
+[Montserrat-Medium 6.0 #000000 x65 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x65 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-SemiBold 8.0 #217fff x57 y25] TIẾNG VỌNG MISA
+[TimesNewRomanPSMT 10.0 #000000 x93 y342] Tại xã Kiến Xương, tỉnh Hưng Yên, MISA OneAI được khai thác trong cả công tác hành chính và truyền thông. Sau gần một năm triển khai, nền tảng đã được sử dụng tại HĐND, UBND, Mặt trận Tổ quốc cùng các bộ phận liên quan.
+[TimesNewRomanPSMT 10.0 #000000 x93 y398] Cán bộ ứng dụng nền tảng trong những công việc lặp lại, tiêu tốn nhiều thời gian, từ soạn thảo văn bản, tổng hợp thông tin đến xây dựng nội dung tuyên truyền. Đáng chú ý, nội dung văn bản có thể tiếp tục được phát triển thành hình ảnh, video, âm thanh hoặc infographic, giúp thông tin chính sách và hoạt động địa phương trở nên trực quan hơn.
+[TimesNewRomanPSMT 10.0 #000000 x93 y482] Chị Nguyễn Thị Hà Linh, chuyên viên Phòng Văn hóa - Xã hội, trực tiếp quản lý tài khoản quản trị và theo dõi tình hình sử dụng tại đơn vị. Chị cho biết phần lớn các bộ phận đã tiếp cận công cụ, dù mức độ ứng dụng khác nhau tùy đặc thù công việc. Trước đây, một sản phẩm thiết kế bằng công cụ chuyên dụng như Photoshop có thể cần 1-2 ngày để hoàn thiện. Với AI, một số sản phẩm có thể được thực hiện trong vài phút. Thời gian thiết kế hình ảnh minh họa được rút ngắn, còn thông điệp có thêm cách thể hiện sinh động để người dân dễ tiếp cận.
+[TimesNewRomanPSMT 10.0 #000000 x93 y594] Tốc độ nhanh hơn không đồng nghĩa bỏ qua khâu biên tập. Theo chị Hà Linh, AI giống như “một tờ giấy trắng”: người dùng cần cung cấp thông tin, hướng dẫn và điều chỉnh để có kết quả phù hợp. Cán bộ vẫn cần hiểu lĩnh vực phụ trách, biết cách đặt yêu cầu và kiểm tra nội dung trước khi sử dụng.
+[TimesNewRomanPSMT 10.0 #000000 x93 y664] Để hỗ trợ quá trình làm quen, địa phương đã phối hợp với MISA tổ chức các buổi tập huấn thực hành, giúp đưa công cụ được ứng dụng rộng rãi và tạo ra nhiều hiệu quả trong đơn vị.
+[Montserrat-Bold 20.0 #f74c2e x93 y287] Mở rộng ứng dụng AI
+[Montserrat-Bold 15.0 #f74c2e x93 y315] từ hành chính đến truyền thông
+[UTMHelveBold 22.0 #fa4730 x349 y59] AMIS OneAI
+[TimesNewRomanPS-Italic 8.0 #000000 x44 y220] Các sản phẩm tuyên truyền do Phòng Văn hóa - Xã hội, UBND xã Kiến Xương sản xuất bằng MISA OneAI

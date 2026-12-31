@@ -1,0 +1,23 @@
+[Verdana-Bold 8.0 #000000 x485 y713] 39
+[Montserrat-Medium 6.0 #000000 x425 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x415 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x425 y25] DẤU ẤN MISA
+[Inter-SemiBold 4.0 #ffffff x228 y542] NỀN TẢNG QUẢN TRỊ BỆNH VIỆN THÔNG MINH
+[UTM-Bebas 11.7 #ffffff x201 y423] Ðiều hành
+[UTM-Bebas 11.7 #ffffff x257 y404] Báo cáo Thông minh Xử lý Hóa đơn Ðầu vào
+[UTM-Bebas 11.7 #ffffff x352 y460] Kế toán
+[UTM-Bebas 11.7 #ffffff x373 y550] Hóa đơn Ðiện tử
+[UTM-Bebas 11.7 #ffffff x350 y586] Quản lý Tài sản
+[UTM-Bebas 11.7 #ffffff x161 y460] tiền lương
+[UTM-Bebas 11.7 #ffffff x155 y602] Chấm công
+[UTM-Bebas 11.7 #ffffff x140 y549] Quản lý nhân sự
+[UTM-Bebas 11.7 #ffffff x140 y498] Quản lý Ngân sách
+[UTM-Bebas 11.7 #ffffff x366 y499] Thanh toán Trực tuyến
+[Inter-SemiBold 4.6 #010101 x364 y71] NỀN TẢNG QUẢN TRỊ BỆNH VIỆN THÔNG MINH
+[Inter-ExtraBold 27.1 #213c73 x80 y72] Nền tảng
+[Inter-ExtraBold 37.6 #213c73 x80 y104] QUẢN TRỊ BỆNH VIỆN
+[Inter-Bold 14.7 #ffffff x379 y173] Hợp nhất
+[NVNFunkySignature-2 59.6 #010101 x83 y121] Thông minh
+[Inter-Medium 8.4 #023e51 x100 y277] Đáp ứng đầy đủ 11 nghiệp vụ cốt lõi: Ngân sách, Kế toán, Hóa đơn, Vật tư hàng hóa, Tài sản, Nhân sự, Chấm công, Tiền lương, Thanh toán viện phí online, Báo cáo, Điều hành.
+[Inter-Medium 8.4 #023e51 x100 y310] Liên thông HIS và các phần mềm chuyên ngành; dữ liệu đồng nhất.
+[Inter-Medium 8.4 #023e51 x100 y330] Phù hợp mọi cấp: Trung ương/Địa phương; Ban lãnh đạo, Khoa/Phòng, Kế toán, Nhân sự, Mua sắm, Bác sĩ/Dược sĩ/Điều dưỡng.

@@ -1,0 +1,12 @@
+[Verdana-Bold 8.0 #000000 x42 y713] 38
+[Montserrat-Medium 6.0 #000000 x64 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x64 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] DẤU ẤN MISA
+[Barlow-ExtraBold 38.9 #de1f26 x180 y524] 500.000+
+[Barlow-SemiBold 14.3 #174884 x144 y577] Doanh nghiệp đã lựa chọn MISA AMIS
+[Barlow-Bold 10.9 #ffffff x184 y274] Trợ lý AI
+[ConthraxSb-Regular 24.1 #ffffff x43 y134] DOANH NGHIỆP HỢP NHẤT
+[ConthraxSb-Regular 18.7 #ffffff x129 y104] NỀN TẢNG QUẢN TRỊ
+[ConthraxSb-Regular 12.9 #ffffff x95 y174] TIÊN PHONGTIÊN PHONG XÂY DỰNGXÂY DỰNG
+[ConthraxSb-Regular 26.8 #ffffff x212 y172] AGENTIC
+[Barlow-SemiBold 15.5 #ffffff x83 y219] Tài chính – Bán hàng – Nhân sự – Điều hành – Sản xuất

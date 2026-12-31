@@ -1,0 +1,17 @@
+[Montserrat-Bold 8.0 #000000 x42 y712] 20
+[Montserrat-Medium 6.0 #000000 x63 y710] TRE LÀNG MISA
+[Montserrat-Bold 5.5 #1966cc x63 y718] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x57 y25] ĐỊNH HƯỚNG PHÁT TRIỂN
+[SanFranciscoDisplay-Re 9.5 #000000 x61 y45] Với bán hàng, MISA cung cấp MISA AVA Bán hàng – “nhân viên AI bán hàng” không ngủ, làm việc 24/7 trên Facebook, Zalo OA, website, TikTok, Instagram. Khác chatbot theo kịch bản, AVA hiểu ngữ cảnh và tư vấn như người bán giỏi: tìm hiểu nhu cầu, giới thiệu sản phẩm, giải đáp băn khoăn, chốt đơn.
+[SanFranciscoDisplay-Re 9.5 #000000 x61 y101] Thao tác thiết lập chỉ mất khoảng 5 phút. MISA AVA Bán hàng kết nối sẵn với MISA eShop, MISA CukCuk, gom đơn hàng mọi kênh về một nơi. Doanh nghiệp phản hồi khách nhanh hơn, tư vấn đồng đều hơn và giảm chi phí duy trì người trực 24/7.
+[SanFranciscoDisplay-Re 9.5 #000000 x61 y451] Bên trong doanh nghiệp, MISA cung cấp cả một đội ngũ nhân sự số tích hợp sẵn trong các sản phẩm chuyên môn. Các Agent nắm được dữ liệu và thực tế hoạt động của chính doanh nghiệp, chỉ cần kích hoạt là dùng được ngay, không mất công đào tạo.
+[SanFranciscoText-Itali 8.0 #000000 x112 y678] Một số nhân sự số AVA của MISA cùng nhiều Agent khác: AVA Hóa đơn, Mua hàng, Kho
+[SanFranciscoText-Itali 8.0 #000000 x191 y692] hàng, Đào tạo, IT Helpdesk, Kiểm toán…
+[SanFranciscoDisplay-Re 9.5 #000000 x61 y335] Với những việc tốn nhiều thời gian, công sức như trên, giải pháp AI đã sẵn sàng. Doanh nghiệp cần rà soát và chuyển dịch sớm để gia tăng năng suất.
+[1FTVVIPNeusharp-Bold 22.0 #f58220 x62 y397] HỆ SINH THÁI NHÂN SỰ SỐ
+[1FTVVIPNeusharp-Bold 16.0 #1966cc x62 y426] TRONG CÁC ỨNG DỤNG MISA
+[1FTVVIPNeusharp-Bold 11.0 #ffffff x66 y371] 03 · CHUYỂN DỊCH BÊN TRONG
+[SanFranciscoDisplay-Bo 9.5 #4563ad x71 y272] Hỗ trợ khách hàng:
+[SanFranciscoDisplay-Re 9.0 #000000 x71 y284] giải đáp ngay câu hỏi thường gặp; nhân viên tập trung vào tình huống khó. Khách hài lòng, gắn bó lâu hơn.
+[SanFranciscoDisplay-Bo 9.5 #4563ad x276 y272] Tuyển dụng:
+[SanFranciscoDisplay-Re 9.0 #000000 x276 y284] tự động trả lời, tương tác với ứng viên, không bỏ lỡ hồ sơ. Tuyển được người nhanh hơn.

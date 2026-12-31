@@ -1,0 +1,13 @@
+[Verdana-Bold 8.0 #000000 x485 y713] 27
+[Montserrat-Medium 6.0 #000000 x425 y711] TRE LÀNG MISA
+[Montserrat-Bold 5.0 #1966cc x415 y719] SỐ TẾT ĐINH MÙI 2027
+[Montserrat-Medium 8.0 #217fff x425 y25] DẤU ẤN MISA
+[TimesNewRomanPS-Italic 8.0 #000000 x311 y673] Ông Lê Hữu Nguyên - Phó Tổng Giám đốc MISA (thứ 3 từ trái sang) nhận giải thưởng ASOCIO 2026
+[TimesNewRomanPS-BoldMT 10.0 #000000 x57 y389] Ngày 06/10/2026, tại Lễ trao giải thưởng ASOCIO Digital & AI Awards 2026, Tập đoàn MISA được vinh danh tại hạng mục AI vì lợi ích cộng đồng (AI for Public Good Award) với 2 giải pháp bao gồm Nền tảng AI hợp nhất MISA OneAI và Nền tảng Nhân viên AI MISA Agentwork được tích hợp trên Robot Lễ tân.
+[TimesNewRomanPSMT 52.3 #217fff x57 y484] G
+[TimesNewRomanPSMT 10.0 #000000 x93 y500] iải thưởng là sự ghi nhận của quốc tế đối với những nỗ lực và thành tựu nổi bật của MISA trong nghiên cứu, phát triển và ứng dụng AI để giải quyết các bài toán thực tiễn, tạo ra những giá trị thiết thực cho cộng đồng và xã hội. Mỗi hạng mục của giải thưởng chỉ lựa chọn một đại diện trong số các quốc gia tham dự. Thành tích này không chỉ khẳng định năng lực công nghệ và tinh thần đổi mới sáng tạo của MISA, mà còn góp phần nâng cao vị thế của doanh nghiệp Việt Nam tại khu vực châu Á - châu Đại Dương và tiềm năng vươn ra thị trường quốc tế.
+[TimesNewRomanPSMT 10.0 #000000 x57 y662] Theo ông Lê Hữu Nguyên - Phó Tổng Giám đốc Tập đoàn MISA, ASOCIO Digital & AI Awards 2026 không chỉ là niềm tự hào của MISA mà còn là minh chứng cho
+[TimesNewRomanPSMT 10.0 #000000 x283 y389] trí tuệ Việt Nam có thể chinh phục sân chơi quốc tế. MISA sẽ không ngừng nỗ lực, góp phần đưa vị thế Việt Nam lên vị trí cao hơn trên bản đồ công nghệ toàn cầu. Với vai trò là doanh nghiệp công nghệ xuất sắc khu vực châu Á - châu Đại Dương, MISA cam kết tiếp tục đầu tư nghiên cứu, phát triển và ứng dụng AI nhằm đồng hành cùng Chính phủ, các cơ quan, tổ chức và người dân trong kỷ nguyên mới. Đây cũng là định hướng xuyên suốt của MISA trên hành trình tiên phong đưa công nghệ Việt giải quyết các bài toán thực tiễn, tạo ra những giá trị thiết thực cho cộng đồng.
+[BarlowSemiCondensed-Se 8.0 #000000 x463 y373] Vương Lân
+[Montserrat-Bold 16.0 #217fff x175 y306] MISA ĐƯỢC VINH DANH
+[Montserrat-Bold 20.0 #217fff x96 y328] LÀ DOANH NGHIỆP PHÁT TRIỂN AI VÌ LỢI ÍCH CỘNG ĐỒNG

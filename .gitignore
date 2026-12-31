@@ -1,0 +1,17 @@
+desktop.ini
+node_modules/
+dist/
+cong/
+.vercel/
+.env*
+nguon/ban-in/
+nguon/ban-nhe/
+nguon/anh-goc/
+nguon/trang/
+nguon/khop*
+media-goc/anh/
+giong/tho/
+giong/*.log
+thu/xem/
+thu/anh/
+__pycache__/
