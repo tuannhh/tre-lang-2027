@@ -99,3 +99,7 @@
 **Yêu cầu:** tạo nhánh cloudflare, chuyển sang chạy trên Cloudflare serverless bằng wrangler.
 **Đã làm:** `wrangler.jsonc`, Worker cho giọng đọc (Range), `_headers` sinh từ `vercel.json`, kiểm thử riêng. Mã trang không đổi, nên nhánh này chỉ thêm tệp và gộp từ `main` sang được dễ dàng.
 **Why Worker chỉ lo `/giong/` và `/assets/`:** trang và ảnh trả thẳng từ kho tệp tĩnh thì nhanh hơn và không tính lượt gọi. Tài liệu Cloudflare không nói rõ kho tệp tĩnh có hỗ trợ Range, mà Safari cần Range để phát âm thanh.
+
+### 13. Gộp nhánh `cloudflare` vào `main` (31/12/2026)
+**Yêu cầu:** không chia nhánh nữa. Cùng ngày kho GitHub được chuyển sang công khai.
+**Đã làm:** `main` dựng ra một thư mục dùng được cho cả Vercel lẫn Cloudflare; bỏ nhánh `cloudflare`.

@@ -1,6 +1,6 @@
 # Chạy trên Cloudflare Workers
 
-Nhánh `cloudflare`. Trang và ảnh nằm trong kho tệp tĩnh của Cloudflare (Workers Static Assets). Một Worker nhỏ (`worker.js`) phục vụ giọng đọc để iPhone phát và tua được, đồng thời không cho trình duyệt nhớ lỗi 404 của tệp mã. Không có cơ sở dữ liệu, không cần khoá bí mật.
+Trang và ảnh nằm trong kho tệp tĩnh của Cloudflare (Workers Static Assets). Một Worker nhỏ (`worker.js`) phục vụ giọng đọc để iPhone phát và tua được, đồng thời không cho trình duyệt nhớ lỗi 404 của tệp mã. Không có cơ sở dữ liệu, không cần khoá bí mật.
 
 ## Thử trên máy
 
@@ -51,4 +51,4 @@ Tên miền phải đang quản lý trong cùng tài khoản Cloudflare. Thêm v
 
 - Tiêu đề bảo mật và thời hạn nhớ tệp khai báo trong `vercel.json`. Lúc dựng, `cong-cu/tieu-de-cloudflare.mjs` đổi sang tệp `_headers`. Đừng sửa `_headers` bằng tay.
 - Cloudflare giới hạn 25 MB mỗi tệp. Kiểm thử có dò giới hạn này; tệp lớn nhất hiện là giọng đọc 4,6 MB.
-- Nội dung vẫn sửa ở nhánh `main`, rồi gộp sang: `git checkout cloudflare && git merge main`.
+- Mã dùng chung với bản Vercel, đều ở nhánh `main`. Lúc dựng, `cong-cu/xay.mjs` ghi sẵn tệp cấu hình cho cả hai nơi.
