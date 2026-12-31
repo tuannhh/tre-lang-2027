@@ -25,7 +25,7 @@
 
 ## Nhịp trang bìa
 
-1. **Bìa** (`bia3D()`): sân khấu `sk-lang`, chữ đỏ 3D đặt trùng khít `.bia-ten`, bốn tấm của ban lãnh đạo mở thẳng bốn bài.
+1. **Bìa** (`bia3D()`): sân khấu `sk-lang`, chữ đỏ 3D đặt trùng khít `.bia-ten`. Không đặt ảnh hay bài của ban lãnh đạo trên bìa (yêu cầu 31/12/2026); bốn bài nằm ở cảnh 3.
 2. **Làng số**: cuộn tiếp thì bay qua thành phố có tháp hình cây tre; ba nhịp Chính phủ số, Kinh tế số, Xã hội số, mỗi nhịp dẫn tới một bài in trên bìa.
 3. **Định hướng phát triển** (`lanhDao()`): bốn người cùng khung hình, rồi mỗi bài một màn hình, có câu trích nguyên văn, nút đọc, nút nghe, bốn nút chuyển nhanh.
 4. Thư chúc Tết, rồi từng chuyên mục (`chuyenMuc()`): tên mục, ảnh bài đinh nở ra tràn màn hình. Màn dọc hiện trọn ảnh để không xén người ở mép.

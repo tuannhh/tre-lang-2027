@@ -79,3 +79,7 @@
 - Nền toàn trang sáng và xanh hơn. Nền sân khấu và bốn nền chân dung (`sk-lang`, `nl-1..4`) do Codex vẽ; ảnh chân dung giữ nguyên, chỉ xóa mảng nền thừa còn sót khi tách.
 
 **Why:** trang cũ là các mảng phẳng, bài quan trọng nhất phải cuộn sáu màn hình mới thấy.
+
+### 9. Bỏ ảnh lãnh đạo khỏi banner chính (31/12/2026)
+**Yêu cầu:** banner chính chưa đưa hình ảnh các bài của ban lãnh đạo vào.
+**Đã làm:** bỏ bốn tấm ở hai bên bìa, phóng lớn chữ và nhóm nhân vật; điện thoại hiện thêm ba thông điệp. Bản có bốn tấm nằm ở commit 9da3253 nếu sau này cần dùng lại.
