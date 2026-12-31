@@ -5,3 +5,8 @@
 *.pdf binary
 *.ttf binary
 *.woff2 binary
+*.avif binary
+*.mp3 binary
+*.ico binary
+*.otf binary
+*.sh text eol=lf

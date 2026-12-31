@@ -1,0 +1,27 @@
+Khi trợ lý ây ai Mi Sa cùng cán bộ cơ sở gỡ khó công việc.
+
+Từ rút ngắn thời gian làm báo cáo đến hỗ trợ rà soát hàng nghìn đầu việc, nền tảng ây ai hợp nhất Mi Sa Oăn Ây Ai đang được cán bộ tại các cơ sở địa phương ứng dụng để nâng cao năng suất công việc. Mi Sa Oăn Ây Ai đang cho thấy cách công nghệ có thể góp thêm một trợ thủ cho chính quyền cơ sở.
+
+Hỗ trợ 80% khối lượng công việc xây dựng Đề án “Vị trí việc làm”
+
+Từ tháng 5 năm 2026, Mi Sa Oăn Ây Ai được triển khai trên phạm vi xã Thanh Nưa, tỉnh Điện Biên. Cán bộ sử dụng công cụ trong nhiều nhiệm vụ như xây dựng báo cáo, tổng hợp dữ liệu và nghiên cứu văn bản dung lượng lớn.
+
+Nhận thấy tiềm năng nâng cao năng suất công việc khi ứng dụng Mi Sa Oăn Ây Ai – anh Nguyễn Minh Huấn, chuyên viên Phòng Văn hóa - Xã hội, Ủy ban nhân dân xã Thanh Nưa đã đề xuất triển khai tại đơn vị và được lãnh đạo xã ủng hộ.
+
+Thay đổi dễ nhận thấy nhất đến từ công việc thường ngày. Trước đây, để hoàn thành một báo cáo, cán bộ phải mất 2-3 ngày để tìm kiếm, tổng hợp thông tin từ nhiều nguồn, sắp xếp dữ liệu rồi xây dựng nội dung.
+
+Hiện nay, khi được cung cấp đủ tài liệu và dữ liệu đầu vào, Mi Sa Oăn Ây Ai hỗ trợ xây dựng khung nội dung ban đầu để cán bộ rà soát, bổ sung và hoàn thiện.
+
+Nền tảng cũng hỗ trợ đáng kể trong quá trình xây dựng đề án “Vị trí việc làm”. Hàng nghìn đầu công việc trong nhiều bảng biểu, tài liệu cần được đối chiếu, thống kê cẩn thận. Theo chia sẻ từ địa phương, Mi Sa Oăn Ây Ai đã hỗ trợ khoảng 80% khối lượng công việc, giảm đáng kể thao tác rà soát và tổng hợp thủ công.
+
+Từ trải nghiệm cá nhân, cán bộ xã còn chủ động xây dựng các mẫu câu lệnh (prompt) để chia sẻ, áp dụng tại nhiều phòng ban. Những cách làm hữu ích dần được lan tỏa, giúp đồng nghiệp thuận lợi hơn khi tiếp cận công cụ.
+
+Mở rộng ứng dụng ây ai từ hành chính đến truyền thông.
+
+Tại xã Kiến Xương, tỉnh Hưng Yên, Mi Sa Oăn Ây Ai được khai thác trong cả công tác hành chính và truyền thông. Sau gần một năm triển khai, nền tảng đã được sử dụng tại Hội đồng nhân dân, Ủy ban nhân dân, Mặt trận Tổ quốc cùng các bộ phận liên quan.
+
+Cán bộ ứng dụng nền tảng trong những công việc lặp lại, tiêu tốn nhiều thời gian, từ soạn thảo văn bản, tổng hợp thông tin đến xây dựng nội dung tuyên truyền. Đáng chú ý, nội dung văn bản có thể tiếp tục được phát triển thành hình ảnh, video, âm thanh hoặc infographic, giúp thông tin chính sách và hoạt động địa phương trở nên trực quan hơn.
+
+Chị Nguyễn Thị Hà Linh, chuyên viên Phòng Văn hóa - Xã hội, trực tiếp quản lý tài khoản quản trị và theo dõi tình hình sử dụng tại đơn vị. Chị cho biết phần lớn các bộ phận đã tiếp cận công cụ, dù mức độ ứng dụng khác nhau tùy đặc thù công việc. Trước đây, một sản phẩm thiết kế bằng công cụ chuyên dụng như Photoshop có thể cần 1-2 ngày để hoàn thiện. Với ây ai, một số sản phẩm có thể được thực hiện trong vài phút. Thời gian thiết kế hình ảnh minh họa được rút ngắn, còn thông điệp có thêm cách thể hiện sinh động để người dân dễ tiếp cận.
+
+Tốc độ nhanh hơn không đồng nghĩa bỏ qua khâu biên tập. Theo chị Hà Linh, ây ai giống như “một tờ giấy trắng”: người dùng cần cung cấp thông tin, hướng dẫn và điều chỉnh để có kết quả phù hợp. Cán bộ vẫn cần hiểu lĩnh vực phụ trách, biết cách đặt yêu cầu và kiểm tra nội dung trước khi sử dụng.

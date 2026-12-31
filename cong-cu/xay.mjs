@@ -26,5 +26,6 @@ for (const [ma, a] of Object.entries(ANH)) if (/^(qc-p|bia-|chu-tre|nen-)/.test(
 for (const f of await fs.readdir(RA + '/anh')) if (!dung.has(f)) await fs.rm(`${RA}/anh/${f}`)
 await Promise.all([...dung].map(f => existsSync(`${RA}/anh/${f}`) || fs.copyFile('cong/anh/' + f, `${RA}/anh/${f}`)))
 for (const d of ['giong']) if (existsSync('cong/' + d)) await fs.cp('cong/' + d, RA + '/' + d, { recursive: true, filter: f => !f.endsWith('desktop.ini') })
-for (const f of ['favicon.ico', 'icon-180.png', 'icon-192.png']) await fs.copyFile('src/media/bieu-tuong/' + f, `${RA}/${f}`); await fs.copyFile('vercel.json', RA + '/vercel.json'); await fs.writeFile(RA + '/robots.txt', 'User-agent: *\nAllow: /\n')
+for (const f of ['favicon.ico', 'icon-180.png', 'icon-192.png']) await fs.copyFile('src/media/bieu-tuong/' + f, `${RA}/${f}`); // Bản đã dựng đưa thẳng lên Vercel nên không cần dựng lại
+await fs.writeFile(RA + '/vercel.json', JSON.stringify({ ...JSON.parse(readFileSync('vercel.json', 'utf8')), buildCommand: null, installCommand: null, outputDirectory: '.' }, null, 1)); await fs.writeFile(RA + '/robots.txt', 'User-agent: *\nAllow: /\n')
 console.log(ghi.length, 'trang,', (n / 1e6).toFixed(2) + 'MB HTML,', dung.size, 'tệp ảnh,', ((Date.now() - t0) / 1000).toFixed(1) + 's')

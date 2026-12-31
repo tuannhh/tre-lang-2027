@@ -1,0 +1,5 @@
+Quá trình triển khai cần đáp ứng những nghiệp vụ đặc thù, nhất là phân ca, kíp trực với nhiều khung giờ, quy tắc khác nhau và các tình huống đổi ca thường xuyên. Hệ thống cũng cần hỗ trợ chấm công cho học viên, nhân sự vãng lai và quản lý suất ăn sau trực.
+
+Trong thời gian tới, bệnh viện kỳ vọng tiếp tục tự động hóa quy trình và kế thừa dữ liệu từ các hệ thống hiện có để hạn chế nhập liệu nhiều lần. Đơn vị cũng đề xuất nghiên cứu mở rộng giải pháp sang quản lý đào tạo, đề tài nghiên cứu khoa học, chất lượng dịch vụ khám chữa bệnh, cổng đăng nhập một lần và các phân hệ Kế toán, Tài sản.
+
+Từ các phân hệ Tiền lương, Quy trình đến Nhân sự và Chấm công, Bệnh viện Đại học Y Hà Nội đang từng bước xây dựng nền tảng quản trị đồng bộ. Những kết quả ban đầu cho thấy Mi Sa ai hốt đã góp phần xử lý các nghiệp vụ đặc thù, hỗ trợ vận hành hiệu quả hơn, góp phần giúp đội ngũ y, bác sĩ yên tâm tập trung cho công tác chuyên môn khám, chữa bệnh.

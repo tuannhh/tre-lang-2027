@@ -1,0 +1,19 @@
+Nhẹ gánh những mùa quyết toán ở Trường Trung học cơ sở Hòa Lạc.
+
+Trước đây, công tác quản lý hành chính, tài chính tại trường gặp khá nhiều khó khăn khi khối lượng công việc ngày càng lớn, trong khi nhiều quy trình vẫn được thực hiện thủ công.
+
+Việc quản lý số liệu trên các bảng tính Excel riêng lẻ khiến quá trình tổng hợp báo cáo mất nhiều thời gian, dễ xảy ra sai sót và chồng chéo dữ liệu. Khi lãnh đạo nhà trường cần số liệu để phục vụ công tác điều hành, chúng tôi phải dành nhiều thời gian rà soát, đối chiếu.
+
+Áp lực càng lớn vào các kỳ quyết toán hoặc kiểm tra, khi bộ phận kế toán phải đối chiếu thủ công hàng loạt chứng từ, sổ sách. Việc kiểm soát ngân sách theo từng nguồn kinh phí cũng gặp nhiều khó khăn. Đôi khi, chỉ một sai lệch nhỏ về số liệu giữa kế toán, thủ quỹ và các bộ phận chuyên môn cũng khiến chúng tôi phải rà soát lại từ đầu.
+
+Với đặc thù của đơn vị hành chính sự nghiệp, mỗi khi có thay đổi về chế độ kế toán, tiền lương hay chính sách thuế, chúng tôi lại phải tự nghiên cứu, điều chỉnh công thức, biểu mẫu báo cáo và không tránh khỏi những lo ngại khi áp dụng quy định mới.
+
+Những khó khăn ấy từng bước được tháo gỡ khi nhà trường đưa các giải pháp phần mềm của Mi Sa, trong đó có Mi Sa E mít và Mi Sa ai gốp, vào sử dụng.
+
+Điều tôi rất ghi nhận là sự tận tình của đội ngũ Mi Sa. Từ việc tìm hiểu mô hình hoạt động, nhu cầu nghiệp vụ đến hướng dẫn thiết lập hệ thống, nhập liệu và chuyển đổi dữ liệu, chúng tôi đều nhận được sự hỗ trợ chu đáo. Mi Sa cũng thường xuyên tổ chức đào tạo nghiệp vụ trực tuyến cho từng bộ phận.
+
+Các tính năng tự động lấy hóa đơn điện tử, hạch toán, nhập khẩu sao kê ngân hàng và kết chuyển dữ liệu cuối kỳ giúp giảm đáng kể khối lượng nhập liệu, rút ngắn thời gian lập báo cáo, đáp ứng kịp thời yêu cầu cung cấp số liệu của Hiệu trưởng.
+
+Khả năng đồng bộ dữ liệu theo thời gian thực giúp chúng tôi linh hoạt hơn trong công việc. Đặc biệt, việc phần mềm cập nhật các quy định hiện hành và tự động kiểm tra sai sót trên chứng từ, sổ sách giúp chúng tôi yên tâm hơn khi thực hiện nghiệp vụ.
+
+Những thay đổi thiết thực này đã góp phần nâng cao hiệu quả quản lý tài chính, giúp nhà trường từng bước đáp ứng yêu cầu chuyển đổi số trong lĩnh vực giáo dục.

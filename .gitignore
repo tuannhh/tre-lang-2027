@@ -1,17 +1,14 @@
 desktop.ini
 node_modules/
 dist/
-cong/
 .vercel/
 .env*
-nguon/ban-in/
-nguon/ban-nhe/
-nguon/anh-goc/
-nguon/trang/
-nguon/khop*
-media-goc/anh/
-giong/tho/
-giong/*.log
+*.log
+__pycache__/
 thu/xem/
 thu/anh/
-__pycache__/
+# Bản in gốc 169 MB, vượt mức 100 MB mỗi tệp của GitHub. Không cần để dựng trang.
+nguon/ban-in/ban-goc.pdf
+# Kết quả dò ảnh tạm trên máy làm việc
+nguon/khop.json
+giong/loi/

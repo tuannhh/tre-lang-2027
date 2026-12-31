@@ -1,0 +1,25 @@
+Bệnh viện Đại học Y Hà Nội chuyển đổi số công tác nhân sự với nền tảng Mi Sa ai hốt.
+
+Với hơn 3.000 cán bộ, nhân viên, 3 cơ sở khám chữa bệnh và 63 khoa, phòng, Bệnh viện Đại học Y Hà Nội đang từng bước chuyển đổi số công tác nhân sự cùng nền tảng quản trị bệnh viện thông minh Mi Sa ai hốt.
+
+Từ nghiệp vụ thủ công đến quản trị trên hệ thống.
+
+Trước khi ứng dụng Mi Sa ai hốt, bệnh viện chủ yếu tính lương bằng công cụ Excel; nhiều công việc giữa các khoa, phòng được trao đổi qua điện thoại, mạng xã hội hoặc trực tiếp. Dù một số nghiệp vụ đã thực hiện trên hệ thống e-office, dữ liệu và quy trình vẫn chưa đồng bộ.
+
+Công tác tính lương có nhiều đặc thù: thu nhập của y, bác sĩ gồm nhiều khoản, được tính theo quy chế chi tiêu nội bộ với các chỉ tiêu như hệ số, ngày công trực, giờ làm thêm, doanh thu và chi phí. Dữ liệu nằm ở Hệ thống thông tin bệnh viện , Kế toán, Nhân sự; một số trường hợp tính thuế thu nhập cá nhân cần đối chiếu thông tin từ nhiều nơi khác. Có kỳ lương, cán bộ phụ trách phải làm đến nửa đêm, tăng ca nhiều ngày để kịp tiến độ.
+
+Trước yêu cầu đó, bệnh viện lựa chọn Mi Sa ai hốt để chuyển đổi công tác nhân sự theo từng giai đoạn. Cuối năm 2025, Tập đoàn Mi Sa và Bệnh viện Đại học Y Hà Nội ký biên bản ghi nhớ hợp tác toàn diện. Bệnh viện kỳ vọng hai bên phát triển các giải pháp phù hợp với đặc thù ngành y tế, đồng thời nghiên cứu ứng dụng ây ai để tối ưu luồng khám chữa bệnh và hạn chế quá tải.
+
+Rút ngắn thời gian tính lương, cải thiện phối hợp.
+
+Hai phân hệ Tiền lương và Quy trình của Mi Sa ai hốt đã được đưa vào sử dụng. Phân hệ Tiền lương hỗ trợ quản lý, tính toán, tổng hợp dữ liệu và xử lý các nghiệp vụ như thuế thu nhập cá nhân, chi lương điện tử; đồng thời đáp ứng quy tắc tính lương và bảng tính trung gian của bệnh viện.
+
+Hiện cán bộ phụ trách đã thực hiện tính lương trên phần mềm thay cho phương pháp thủ công trước đó. Thời gian xử lý lương hằng tháng giảm từ khoảng hai tuần xuống còn 5 ngày. Bệnh viện cũng tiết kiệm chi phí in chứng từ phục vụ đối soát nội bộ và với nhà cung cấp.
+
+Các ứng dụng Văn phòng số trên Mi Sa ai hốt như Quy trình, Công việc, Phòng họp, Chat và hợp đồng điện tử uy sai cũng dần đi vào hoạt động thường ngày. Bác sĩ có thể gửi yêu cầu sửa chữa thiết bị, phần mềm qua ứng dụng Quy trình; lịch họp được đặt trên hệ thống Phòng họp, còn các khoa, phòng trao đổi chuyên môn qua ứng dụng Chat. Một số đơn vị đã đưa vào sử dụng thành công giải pháp hợp đồng điện tử.
+
+Việc ứng dụng phần mềm vào các nghiệp vụ văn phòng giúp giảm bớt thao tác rời rạc, phối hợp liên phòng ban thông suốt, tạo nền tảng để bệnh viện thực hiện công việc đồng bộ hơn.
+
+Mở rộng quản trị nhân sự và chấm công.
+
+Tiếp nối các phân hệ đang vận hành, bệnh viện mở rộng ứng dụng thêm các phân hệ trên Mi Sa ai hốt gồm Nhân sự và Chấm công. Phân hệ Nhân sự đã hoàn thành giai đoạn đầu, đưa dữ liệu lên hệ thống; giai đoạn tiếp theo tập trung xây dựng báo cáo quản trị và liên thông dữ liệu với phân hệ Tiền lương, dự kiến hoàn thiện vào cuối năm 2026. Phân hệ Chấm công vận hành từ ngày 1 tháng 11 năm 2026.

@@ -37,7 +37,7 @@ Không áp dụng. Lý do: nội dung mỗi năm đổi một lần, không thu 
 | Thành phần | Nơi để | Vào git? |
 |---|---|---|
 | Nội dung bài | `src/noi-dung/` | Có |
-| Ảnh gốc đã tách | `media-goc/anh/` | Không, vì nặng |
+| Ảnh gốc đã tách | `media-goc/anh/` | Có |
 | Ảnh vẽ thêm | `media-goc/ve/` | Có |
 | Ảnh, giọng đã nén | `cong/` | Không, dựng lại được |
 | File in gốc | `nguon/` | Chỉ có chữ trích ra |

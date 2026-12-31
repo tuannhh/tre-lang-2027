@@ -1,0 +1,21 @@
+Dấu ấn công nghệ Việt trong hành trình chuyển đổi số ngành kiểm toán độc lập.
+
+Ngày 21 tháng 8 năm 2026, Tập đoàn Mi Sa phối hợp với Hội Kiểm toán viên hành nghề Việt Nam (Vác pa) tổ chức hội thảo giới thiệu và ra mắt Mi Sa A Mít Kiểm toán. Phần mềm do Mi Sa phát triển với sự tư vấn chuyên môn của Vác pa và sự tham gia thử nghiệm của các doanh nghiệp kiểm toán, giúp chuẩn hóa quy trình nghiệp vụ, nâng cao năng suất và tăng cường kiểm soát chất lượng kiểm toán.
+
+Giải bài toán số hóa quy trình kiểm toán cho doanh nghiệp Việt Nam.
+
+Tại lễ ra mắt, bà Vũ Thị Mai - Chủ tịch Vác pa, nhấn mạnh rằng sau hơn 35 năm hình thành và phát triển, ngành kiểm toán độc lập Việt Nam đã có một phần mềm kiểm toán chung do người Việt Nam xây dựng, dành cho các doanh nghiệp trong nước.
+
+Khi hồ sơ được xử lý trên nhiều tệp Word, Excel riêng lẻ, việc quản lý dữ liệu, tham chiếu, soát xét và theo dõi tiến độ còn phụ thuộc nhiều vào thao tác thủ công. Từ nhu cầu về một nền tảng thống nhất, phù hợp với nghiệp vụ và nguồn lực của doanh nghiệp trong nước, Mi Sa đảm nhiệm đầu tư và phát triển phần mềm. Vác pa cung cấp chương trình kiểm toán mẫu, tư vấn nghiệp vụ, kết nối doanh nghiệp và tham gia đánh giá sản phẩm. Các doanh nghiệp kiểm toán đưa hồ sơ thực tế vào thử nghiệm và góp ý.
+
+Mi Sa A Mít Kiểm toán hỗ trợ xuyên suốt từ quản lý khách hàng, lập kế hoạch, xác định rủi ro, thực hiện và soát xét đến phát hành báo cáo, quản lý hồ sơ. Phần mềm tích hợp bộ giấy tờ làm việc theo chương trình kiểm toán mẫu của Vác pa, liên kết dữ liệu giữa các bước để giảm nhập liệu lặp lại. Trợ lý ây ai A Va hỗ trợ kiểm toán viên xử lý dữ liệu, còn bảng điều khiển giúp lãnh đạo theo dõi tiến độ và kiểm soát chất lượng các cuộc kiểm toán.
+
+Chủ tịch Vác pa cũng ghi nhận tinh thần tiên phong và sự đầu tư nghiêm túc của Mi Sa khi huy động nguồn lực công nghệ, đội ngũ chuyên môn để phát triển sản phẩm, liên tục tiếp thu ý kiến của Vác pa và phản hồi từ người sử dụng.
+
+Giá trị được kiểm chứng từ thực tiễn triển khai.
+
+Sau hơn nửa năm thử nghiệm, STS Việt Nam ghi nhận tiến độ được theo dõi trực quan hơn, dữ liệu được liên kết giữa các bước và thao tác nhập liệu trùng lặp giảm. Theo đánh giá của doanh nghiệp, phần mềm giúp tiết kiệm khoảng 20–30% thời gian thực hiện mỗi cuộc kiểm toán so với phương thức truyền thống. STS Việt Nam đã áp dụng phần mềm cho một số khách hàng và tiếp tục mở rộng triển khai. xi pi ây Việt Nam - một trong những đơn vị tham gia từ giai đoạn đầu, đã cung cấp hồ sơ, dữ liệu thực tế và góp ý trong quá trình phát triển sản phẩm. Qua thử nghiệm, doanh nghiệp đánh giá phiên bản đầu tiên cơ bản đáp ứng yêu cầu lập kế hoạch, tạo bộ khung hồ sơ số, hỗ trợ xử lý dữ liệu và làm việc nhóm.
+
+Mi Sa cam kết đồng hành lâu dài với ngành kiểm toán độc lập.
+
+Sau lễ ra mắt, Mi Sa và Vác pa tổ chức hai buổi tập huấn chuyên sâu trực tiếp tại Hà Nội ngày 2 tháng 10 và Thành phố Hồ Chí Minh ngày 6 tháng 10, sau đó tiếp nối bằng buổi tập huấn trực tuyến ngày 29 tháng 10. Lãnh đạo doanh nghiệp, trưởng nhóm và kiểm toán viên được hướng dẫn thực hành từ khởi tạo cuộc kiểm toán, quản lý giấy tờ làm việc, phối hợp nhóm đến phát hành báo cáo. Qua các buổi tập huấn, doanh nghiệp có thể trao đổi về những vướng mắc nghiệp vụ và chuẩn bị đưa phần mềm vào sử dụng cho mùa kiểm toán năm 2027.
