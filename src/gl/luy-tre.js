@@ -39,7 +39,7 @@ void main(){float u=abs(vQ.x),v=abs(vQ.y);float day=smoothstep(2.,7.,vPx);
 
 export function moLuyTre(canvas, { nhe, tinh }) {
   const r = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, powerPreference: 'high-performance', stencil: false, depth: false }); r.setClearColor(0, 0)
-  const N = nhe ? 5200 : 9500, F = DANG.length, cao = Math.ceil(N * 2 * F / (RONG_TX * 2)), dl = new Float32Array(RONG_TX * 2 * cao * 4), xong = new Set()
+  const N = nhe ? 6500 : 15000, F = DANG.length, cao = Math.ceil(N * 2 * F / (RONG_TX * 2)), dl = new Float32Array(RONG_TX * 2 * cao * 4), xong = new Set()
   const tx = new THREE.DataTexture(dl, RONG_TX * 2, cao, THREE.RGBAFormat, THREE.FloatType); tx.minFilter = tx.magFilter = THREE.NearestFilter; tx.generateMipmaps = false
   const nap = d => { if (xong.has(d)) return; xong.add(d); dl.set(xep(d, N), d * N * 8); tx.needsUpdate = true }
   const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 1, -1, 0, 1, 1, 0, -1, 1, 0]), 3)); g.setIndex([0, 1, 2, 0, 2, 3]); g.instanceCount = N

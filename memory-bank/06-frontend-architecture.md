@@ -7,22 +7,36 @@
 | `src/trang/chu.js` | Hàm dùng chung: chống chèn mã, giữ cụm từ không bị ngắt dòng, biểu tượng, thẻ ảnh |
 | `src/trang/khung.js` | Khung HTML, thẻ chia sẻ, đầu trang, mục lục, chân trang |
 | `src/trang/trang-bia.js`, `trang-bai.js` | Trang bìa, trang bài |
+| `src/trang/mo-trang.js` | Bìa 3D và cảnh bốn bài của ban lãnh đạo |
 | `src/trang/khoi.js` | Từng loại khối nội dung và 4 sơ đồ |
 | `src/main.js` | Chuyển trang, cuộn, hiện dần, hộp thoại, chia sẻ |
 | `src/nghe.js` | Trình phát giọng đọc |
 | `src/canh.js` | Dê ánh sáng ở thư chúc Tết |
 | `src/gl/dang-tre.js` | Tọa độ 8 hình của lũy tre |
 | `src/gl/luy-tre.js` | Vẽ và biến hình lũy tre theo vị trí cuộn |
-| `src/gl/b300.js` | Xem máy chủ DGX B300 bằng 3D |
+| `src/gl/lang-so.js` | Bìa: sân khấu, chữ "Tre Làng" dựng khối, chuyến bay qua làng số |
+| `src/gl/net-tre-lang.js` | Nét chữ của logo, sinh bằng `cong-cu/net-chu.py`, không sửa tay |
+| `src/gl/b300.js` | Bộ xử lý trong DGX B300: xoay tay ở trang bài, bung lớp theo cuộn ở trang bìa |
 | `src/mach.js` | Nền vi mạch: một lớp đường mạch đứng yên, một lớp xung sáng chạy |
+| `src/giao-dien/mo-trang.css` | Bìa, cảnh lãnh đạo, mở chuyên mục, cảnh DGX, hành lang 15 tin |
 | `src/giao-dien/khung-so.css` | Khung số cho ảnh: viền sáng chạy, dải sáng lướt, mở như màn hình bật |
 | `src/giao-dien/quang-cao.css` | Banner quảng cáo |
 | `src/giao-dien/ket.css` | Phần kết 2027 và chân trang |
 
+## Nhịp trang bìa
+
+1. **Bìa** (`bia3D()`): sân khấu `sk-lang`, chữ đỏ 3D đặt trùng khít `.bia-ten`, bốn tấm của ban lãnh đạo mở thẳng bốn bài.
+2. **Làng số**: cuộn tiếp thì bay qua thành phố có tháp hình cây tre; ba nhịp Chính phủ số, Kinh tế số, Xã hội số, mỗi nhịp dẫn tới một bài in trên bìa.
+3. **Định hướng phát triển** (`lanhDao()`): bốn người cùng khung hình, rồi mỗi bài một màn hình, có câu trích nguyên văn, nút đọc, nút nghe, bốn nút chuyển nhanh.
+4. Thư chúc Tết, rồi từng chuyên mục (`chuyenMuc()`): tên mục, ảnh bài đinh nở ra tràn màn hình. Màn dọc hiện trọn ảnh để không xén người ở mép.
+5. Dấu ấn có thêm cảnh **DGX B300** bung lớp theo cuộn và **hành lang 15 tin** trôi ngang (máy tính); điện thoại vuốt ngang.
+
+Vị trí mặt bục trong sân khấu là biến `--buc`; CSS và `lang-so.js` cùng đọc biến này.
+
 ## Ngôn ngữ hình "Lũy tre ánh sáng"
 
 - Cả trang một nền xanh đêm (`--dem`), một màu ánh sáng trắng xanh. Màu hổ phách (`--ho`) chỉ dùng làm điểm nhấn rất nhỏ.
-- Một canvas cố định `#gl` nằm sau toàn trang. 9.500 đốt sáng (điện thoại 5.200) xếp lại thành hình của đoạn đang đọc. Đốt có bề ngang âm được vẽ thành lá tre.
+- Một canvas cố định `#gl` nằm sau toàn trang. 15.000 đốt sáng (điện thoại 6.500) xếp lại thành hình của đoạn đang đọc. Đốt có bề ngang âm được vẽ thành lá tre.
 - Gắn hình cho một đoạn bằng `data-dang`, độ sáng bằng `data-sang`:
 
 | `data-dang` | Hình | Dùng ở |
@@ -84,7 +98,7 @@ Ba thông điệp "Tận tâm phụng sự, Làm chủ AI, Phát triển bền v
 
 | Tình huống | Cách hiển thị |
 |---|---|
-| Không có WebGL | Ảnh nền tĩnh `src/media/nen-tre.webp` chụp từ chính cảnh 3D |
+| Không có WebGL | Ảnh nền tĩnh `src/media/nen-tre.webp`; bìa dùng ảnh sân khấu và logo phẳng; cảnh DGX dùng ảnh thật. Thử bằng `node thu/yeu.mjs` |
 | Người đọc bật giảm chuyển động | Lũy tre và sơ đồ đứng yên |
 | Không có JavaScript | Vẫn đọc được toàn bộ bài |
 

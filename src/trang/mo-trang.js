@@ -1,0 +1,22 @@
+// Phần mở trang chủ: bìa 3D, chuyến bay qua làng số và bốn bài định hướng của ban lãnh đạo.
+import { D, MUC, GIONG, ANH, anh, icon, kd, kt, phut, lienKet, chuAI, duong } from './chu.js'
+import { nutNghe } from './trang-bai.js'
+const LD = D.bai.filter(b => b.muc === 'dinh-huong'), bai = id => D.bai.find(b => b.id === id)
+// Câu ngắn trên bìa in dẫn tới bài nào; ba khu của làng số lấy đúng nhãn trên hình chủ đạo của bìa.
+const NGAN = { 'misa-tien-phong-phat-trien-ai-agent': 'Thúc đẩy “doanh nghiệp không ngủ” cùng AI Agent', 'con-nguoi-cung-ai-kien-tao-phuong-thuc-van-hanh-moi': 'AI đổi mới phương thức vận hành nền hành chính công' }
+const KHU = [['Chính phủ số', NGAN['con-nguoi-cung-ai-kien-tao-phuong-thuc-van-hanh-moi'], 'con-nguoi-cung-ai-kien-tao-phuong-thuc-van-hanh-moi'], ['Kinh tế số', NGAN['misa-tien-phong-phat-trien-ai-agent'], 'misa-tien-phong-phat-trien-ai-agent'], ['Xã hội số', 'Giải thưởng ASOCIO 2026 doanh nghiệp phát triển AI vì lợi ích cộng đồng', 'misa-duoc-vinh-danh-asocio-2026']]
+const o = (b, i) => `<a class="bl bl${i}" href="${lienKet(b)}"><span class="bl-nen"></span><span class="bl-anh">${anh(b.anh + '-tach', '', { co: '(min-width:900px) 220px, 24vw', gap: true })}</span><span class="bl-chu"><i>${kd(b.nguoi[1])}</i><b>${kd(b.nguoi[0])}</b><span>${kt(NGAN[b.id] ?? b.ten)}</span></span></a>`
+export const bia3D = () => `<div class="mo" id="mo"><div class="mo-dinh"><div class="bia-san">${anh('sk-lang', '', { co: 'max(100vw,150svh)', gap: true })}</div><canvas id="bia3d" data-nen="${duong('sk-lang', 1500, 'webp')}" aria-hidden="true"></canvas>
+<section class="bia" id="bia" aria-label="Trang bìa"><h1 class="an">Tre Làng, bản tin Tập đoàn MISA, số Tết Đinh Mùi 2027: Bứt tốc trong kỷ nguyên Agentic AI</h1>
+<p class="bia-so"><span>Tập đoàn MISA</span><span>Số Tết Đinh Mùi 2027</span></p>
+<div class="bia-ten">${anh('logo-tre-lang', 'Bản tin Tre Làng', { co: '(min-width:900px) 44vw, 88vw', gap: true, lop: 'l-chu' })}</div>
+<div class="bia-canh">${anh('bia-canh', 'Cán bộ MISA và các nhân sự số cùng xây dựng Chính phủ số, Kinh tế số, Xã hội số', { co: '(min-width:900px) 56vw, 130vw', gap: true, lop: 'l-canh' })}</div>
+<div class="bia-chu"><p class="bc-chinh" aria-hidden="true"><span class="b1">Bứt tốc</span> <span class="b2">trong kỷ nguyên</span> <span class="b3">Agentic ${chuAI()}</span></p><ul class="bc-ba"><li>Tận tâm phụng sự</li><li>Làm chủ AI</li><li>Phát triển bền vững</li></ul></div>
+<nav class="bia-ld" aria-label="Định hướng của ban lãnh đạo">${LD.map(o).join('')}</nav>
+<a class="bia-cuon" href="#muc-dinh-huong"><span>Cuộn để vào làng số</span><i></i></a></section>
+<div class="bay">${KHU.map(([t, m, id]) => `<div class="bay-o"><p class="bay-ten">${kd(t)}</p><a href="${lienKet(bai(id))}">${kd(m)} ${icon('phai')}</a></div>`).join('')}</div><i class="loe" aria-hidden="true"></i></div></div>`
+const TRICH = [6, 17, 17, 0]
+export const lanhDao = () => `<section class="ldx" id="muc-dinh-huong" aria-label="${MUC['dinh-huong'].ten}"><div class="ldx-dinh">
+<div class="ldx-mo"><div class="ldx-nen">${anh('nl-1', '', { co: 'max(100vw,150svh)' })}</div><div class="ldx-dau"><h2>${kd(MUC['dinh-huong'].ten)}</h2></div><div class="ldx-hang">${LD.map((b, i) => `<a href="${lienKet(b)}" class="lh${i}">${anh(b.anh + '-tach', `${b.nguoi[1]} ${b.nguoi[0]}`, { co: '(min-width:900px) 26vw, 50vw' })}</a>`).join('')}</div><p>${kd(MUC['dinh-huong'].mo)}</p></div>
+${LD.map((b, i) => `<article class="ldc" data-i="${i}"><div class="ldx-nen">${anh('nl-' + (i + 1), '', { co: 'max(100vw,150svh)' })}</div><div class="ldc-anh">${anh(b.anh + '-tach', `${b.nguoi[1]} ${b.nguoi[0]}`, { co: '(min-width:900px) 46vw, 92vw' })}</div><div class="ldc-chu"><p class="ldc-ai"><b>${kd(b.nguoi[0])}</b><span>${kd(b.nguoi[1])}</span></p><h3><a href="${lienKet(b)}">${i ? kt(b.ten) : b.ten.split(' – ').map((t, j, a) => `<span class="xd">${kt(t)}${j < a.length - 1 ? ' –' : ''}</span>`).join(' ')}</a></h3><blockquote>${kd(b.noi[TRICH[i]].t)}</blockquote><div class="ldc-nut"><a class="nut" href="${lienKet(b)}">Đọc bài viết ${icon('phai')}</a>${nutNghe(b.id, 'Nghe').replace('class="nut nghe"', 'class="nut vien nghe"')}</div></div></article>`).join('')}
+<nav class="ldx-tab" aria-label="Chọn bài của lãnh đạo">${LD.map((b, i) => `<button data-ld="${i}"><span class="lt-anh">${anh(b.anh + '-tach', '', { co: '90px' })}</span><span class="lt-chu"><b>${kd(b.nguoi[0])}</b><i>${kd(b.nguoi[1])}</i></span><u></u></button>`).join('')}</nav></div></section>`

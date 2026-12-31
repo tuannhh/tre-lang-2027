@@ -1,4 +1,4 @@
-import './giao-dien/nen.css'; import './giao-dien/khung-so.css'; import './giao-dien/bia.css'; import './giao-dien/bai.css'; import './giao-dien/so-do.css'; import './giao-dien/quang-cao.css'; import './giao-dien/ket.css'
+import './giao-dien/nen.css'; import './giao-dien/khung-so.css'; import './giao-dien/bia.css'; import './giao-dien/mo-trang.css'; import './giao-dien/bai.css'; import './giao-dien/so-do.css'; import './giao-dien/quang-cao.css'; import './giao-dien/ket.css'
 import Lenis from 'lenis'; import gsap from 'gsap'; import { de } from './canh.js'; import { moNghe } from './nghe.js'; import { moMach } from './mach.js'; import ANH from './media/anh.json'
 const $ = (s, g = document) => g.querySelector(s), $$ = (s, g = document) => [...g.querySelectorAll(s)], HTML = document.documentElement
 const tinh = matchMedia('(prefers-reduced-motion:reduce)').matches, cham = matchMedia('(pointer:coarse)').matches, nhe = cham || innerWidth < 900 || (navigator.hardwareConcurrency || 8) <= 4
@@ -9,12 +9,12 @@ const lenis = tinh ? null : new Lenis({ lerp: .115, wheelMultiplier: 1, touchMul
 const cuon = (y, ngay) => { if (!lenis || ngay) { lenis?.resize(); lenis ? lenis.scrollTo(y, { immediate: true, force: true }) : scrollTo({ top: y, behavior: 'instant' }) } else { lenis.start(); lenis.resize(); lenis.scrollTo(y, { duration: 1.3, easing: t => 1 - (1 - t) ** 4 }) } }
 addEventListener('cuon-toi', e => cuon(e.detail))
 const tim = h => { try { return h && h.length > 1 ? document.getElementById(decodeURIComponent(h.slice(1))) : null } catch { return null } }
-const toiNeo = (h, ngay) => { const e = tim(h); if (!e) return false; cuon(scrollY + e.getBoundingClientRect().top - (/^#(muc-|mo|thu|lang)/.test(h) ? 0 : 84), ngay); return true }
+const toiNeo = (h, ngay) => { const e = tim(h); if (!e) return false; cuon(scrollY + e.getBoundingClientRect().top - (/^#(muc-|mo|thu)/.test(h) ? 0 : 84), ngay); return true }
 const bao = (() => { let t; return s => { const b = $('.bao'); b.textContent = s; b.classList.add('co'); clearTimeout(t); t = setTimeout(() => b.classList.remove('co'), 2200) } })()
 /* ---------- từng trang ---------- */
 let don = []
 function hienDan() {
-  const ds = $$('.tb,.ld-o,.qc-chu>*,.mm-chu>*,.thu-chu>*,.chu-chay>*,.chuong-dau>*,.dau-rieng,.mo-bai>*,blockquote,.noi>:is(.tin-o,.nguoi-o,.the-ds,.bang,.so-lieu,.chuyen-kh,.hop,.shine,h2,h3),.hst-chu>*,.qc-y,.bo-tuong .khung,.da-tindau,.vh-dai,.ks-lua,.tiep a').filter(e => e.getBoundingClientRect().top > innerHeight * .92); if (tinh) return
+  const ds = $$('.tb,.ld-o,.qc-chu>*,.thu-chu>*,.chu-chay>*,.chuong-dau>*,.dau-rieng,.mo-bai>*,blockquote,.noi>:is(.tin-o,.nguoi-o,.the-ds,.bang,.so-lieu,.chuyen-kh,.hop,.shine,h2,h3),.hst-chu>*,.qc-y,.bo-tuong .khung,.da-tindau,.vh-dai,.ks-lua,.tiep a').filter(e => e.getBoundingClientRect().top > innerHeight * .92); if (tinh) return
   const kh = $$('.noi .hinh,.noi .bo:not(.bo-tuong) .bo-luoi').filter(e => e.getBoundingClientRect().top > innerHeight * .92); kh.forEach(e => e.classList.add('mo-khung'))
   const ik = new IntersectionObserver(x => x.forEach(({ target: e, isIntersecting: b, boundingClientRect: r }) => { if (!b && r.top > 0) return; ik.unobserve(e); e.classList.add('ra'); setTimeout(() => e.classList.remove('mo-khung', 'ra'), 1500) }), { rootMargin: '0px 0px -14% 0px' }); kh.forEach(e => ik.observe(e)); don.push(() => ik.disconnect())
   ds.forEach(e => { e.classList.add('hien'); const i = [...e.parentElement.children].indexOf(e); if (!e.closest('.noi') || e.closest('.chuong-dau')) e.style.setProperty('--tre', Math.min(i, 5) * .07 + 's') })
@@ -38,17 +38,51 @@ function tienDo() {
   addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f))
 }
 function truot() { $$('[data-truot]').forEach(b => b.onclick = () => { const t = $('.truot'); t.scrollBy({ left: b.dataset.truot * Math.min(t.clientWidth * .8, 860), behavior: 'smooth' }) }) }
-let tre = null, luot = 0, dienBia = () => {}
+const R300 = { x: 2.05 }
+let tre = null, luot = 0
 async function batCanh() {
   const l = ++luot; $$('canvas[data-canh]').forEach(c => { if (c.dataset.canh === 'de') don.push(de(c, { tinh })) })
   const b = $('[data-canh=b300]'); if (b && coGL) { const { moB300 } = await import('./gl/b300.js'); if (l === luot) don.push(moB300(b, { nhe })) }
-  const gl = $('#gl'); if (gl && coGL) try { const { moLuyTre } = await import('./gl/luy-tre.js'); if (l !== luot) return; const g = moLuyTre(gl, { nhe, tinh }); tre = g; window.__gioi = g; don.push(() => { g.huy(); tre = null }); dienBia() } catch (e) { console.warn('Không dựng được cảnh 3D, dùng nền tĩnh', e); HTML.classList.remove('co-gl'); HTML.classList.add('khong-gl') }
+  const b2 = $('[data-canh=b300cuon]'); if (b2 && coGL) { const kh = b2.closest('.sieu'), em = v => v * v * (3 - 2 * v), { moB300 } = await import('./gl/b300.js'); if (l === luot) don.push(moB300(b2, { nhe, cuon: () => { const r = kh.getBoundingClientRect(), p = tinh ? .5 : Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight))), v = em(Math.min(1, Math.max(0, (p - .24) / .36))), doc = innerWidth / innerHeight < 1; return { bung: v * 1.7, xoay: -.9 + p * 2.5, nghieng: .12 - v * .16, x: doc ? 0 : R300.x, to: (doc ? .86 : 1) - v * .26 } } })) }
+  const gl = $('#gl'); if (gl && coGL) try { const { moLuyTre } = await import('./gl/luy-tre.js'); if (l !== luot) return; const g = moLuyTre(gl, { nhe, tinh }); tre = g; window.__gioi = g; don.push(() => { g.huy(); tre = null }) } catch (e) { console.warn('Không dựng được cảnh 3D, dùng nền tĩnh', e); HTML.classList.remove('co-gl'); HTML.classList.add('khong-gl') }
 }
-/** Bìa: cuộn thì máy quay bay xuyên lũy tre; rê chuột thì các lớp lệch nhẹ. Rê vào chuyên mục thì cây tre của mục đó sáng lên. */
-function bia() {
-  const mo = $('#mo'), b = $('#bia'); if (!mo) return; const f = dienBia = () => { const p = Math.min(1, Math.max(0, -mo.getBoundingClientRect().top / Math.max(1, mo.offsetHeight - innerHeight))); b.style.setProperty('--p', p.toFixed(4)); b.style.visibility = p > .75 ? 'hidden' : ''; b.inert = p > .3; tre?.bay(p) }
+/** Bìa 3D: cuộn thì chữ Tre Làng tách ra, máy quay lao vào làng số, bay qua ba khu rồi tới ban lãnh đạo. */
+async function bia() {
+  const mo = $('#mo'), b = $('#bia'), cv = $('#bia3d'); if (!mo) return; const loe = $('.loe', mo), bo = $$('.bay-o', mo), O = [[.3, .47], [.51, .68], [.72, .89]]; let ba = null, het = false
+  const kep = (x, a, z) => Math.min(1, Math.max(0, (x - a) / (z - a)))
+  const f = () => { const r = mo.getBoundingClientRect(); if (r.bottom < -innerHeight) return; const p = Math.min(1, Math.max(0, -r.top / Math.max(1, mo.offsetHeight - innerHeight))); b.style.setProperty('--p', Math.min(p, .2).toFixed(4)); b.style.visibility = p > .17 ? 'hidden' : ''; b.inert = p > .08; ba?.tien(p); if (tinh) return
+    loe.style.opacity = Math.max(kep(p, .185, .228) * (1 - kep(p, .24, .3)), kep(p, .955, 1)).toFixed(3)
+    bo.forEach((e, i) => { const [x, y] = O[i], v = (p - x) / (y - x), hien = v > 0 && v < 1 && !!ba; e.style.visibility = hien ? 'visible' : 'hidden'; if (!hien) return; const vao = 1 - (1 - kep(v, 0, .34)) ** 3, ra = kep(v, .72, 1); e.style.opacity = (vao * (1 - ra)).toFixed(3); e.style.transform = `scale(${(.72 + vao * .28 + v * .08 + ra * ra * .9).toFixed(4)})`; e.firstElementChild.style.letterSpacing = `${(-.055 + (1 - vao) * .16).toFixed(4)}em` }) }
   addEventListener('scroll', f, { passive: true }); f(); const di = e => { if (e.pointerType === 'touch' || scrollY > innerHeight) return; b.style.setProperty('--mx', (e.clientX / innerWidth * 2 - 1).toFixed(3)); b.style.setProperty('--my', (e.clientY / innerHeight * 2 - 1).toFixed(3)) }; if (!tinh) addEventListener('pointermove', di, { passive: true })
-  $$('[data-cay]').forEach(a => { const n = +a.dataset.cay; for (const s of ['pointerenter', 'focus']) a.addEventListener(s, () => tre?.chon(n)); for (const s of ['pointerleave', 'blur']) a.addEventListener(s, () => tre?.chon(-1)) }); don.push(() => { removeEventListener('scroll', f); removeEventListener('pointermove', di); dienBia = () => {} })
+  don.push(() => { het = true; removeEventListener('scroll', f); removeEventListener('pointermove', di); ba?.huy(); HTML.classList.remove('co-3d') }); if (!coGL) return
+  try { const { moLangSo } = await import('./gl/lang-so.js'); if (het) return; ba = moLangSo(cv, { nhe, tinh, neo: $('.bia-ten', mo), anhNen: cv.dataset.nen, sanSang: () => HTML.classList.add('co-3d') }); window.__bia = ba; document.fonts?.ready.then(() => ba?.dat()); f() } catch (e) { console.warn('Không dựng được bìa 3D, dùng ảnh tĩnh', e) }
+}
+/** Ban lãnh đạo: bốn người cùng bước ra, rồi mỗi bài chiếm trọn một cảnh. */
+function lanhDao() {
+  const k = $('.ldx'); if (!k || tinh) return; k.classList.add('dien'); const mo = $('.ldx-mo', k), ds = $$('.ldc', k), tab = $('.ldx-tab', k), nut = $$('button', tab), hang = $$('.ldx-hang a', mo), D0 = 1.5, DAI = 1.45, TONG = D0 + DAI * ds.length
+  const tl = gsap.timeline({ paused: true, defaults: { ease: 'none' } })
+  tl.fromTo($('.ldx-nen img', mo), { scale: 1.25 }, { scale: 1, duration: D0 }, 0).fromTo($('h2', mo), { scale: 1.25, opacity: .0 }, { scale: 1, opacity: 1, duration: .3, ease: 'power2.out' }, 0).fromTo(hang, { yPercent: i => 34 + i * 7, opacity: 0 }, { yPercent: 0, opacity: 1, duration: .42, stagger: .06, ease: 'power3.out' }, .04).fromTo($('p', mo), { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: .25 }, .3)
+    .to(hang, { xPercent: i => [-34, -16, 16, 34][i], scale: 1.18, opacity: 0, duration: .42, ease: 'power2.in' }, D0 - .48).to([$('h2', mo), $('p', mo)], { opacity: 0, y: -60, duration: .3, ease: 'power1.in' }, D0 - .46).to(tab, { opacity: 1, duration: .25 }, D0 - .15).set(mo, { visibility: 'hidden' }, D0 + .12)
+  ds.forEach((e, i) => { const t = D0 + i * DAI, A = $('.ldc-anh', e), C = [...$('.ldc-chu', e).children], n = $('.ldx-nen img', e), h = i % 2 ? 1 : -1
+    tl.set(e, { visibility: 'visible', zIndex: i + 1 }, t - .12).fromTo(e, { clipPath: 'polygon(100% 0,100% 0,100% 100%,130% 100%)' }, { clipPath: 'polygon(-30% 0,100% 0,100% 100%,0% 100%)', duration: .34, ease: 'power2.inOut' }, t - .12)
+      .fromTo(n, { scale: 1.3, xPercent: 5 }, { scale: 1.04, xPercent: -1.5, duration: DAI + .2 }, t - .12).fromTo(A, { xPercent: 26, scale: 1.14, opacity: 0 }, { xPercent: 0, scale: 1, opacity: 1, duration: .36, ease: 'power3.out' }, t).to(A, { scale: 1.045, duration: DAI - .36 }, t + .36)
+      .fromTo(C, { opacity: 0, x: -70 }, { opacity: 1, x: 0, duration: .26, ease: 'power3.out', stagger: .05 }, t + .04) })
+  tl.set({}, {}, TONG - .05)
+  const f = ngay => { const b = k.getBoundingClientRect(); if ((b.top > innerHeight * 1.4 || b.bottom < -innerHeight) && ngay !== true) return; const p = Math.min(1, Math.max(0, (innerHeight * .55 - b.top) / (b.height - innerHeight * .45))); ngay === true ? tl.progress(p) : gsap.to(tl, { progress: p, duration: .5, ease: 'power2.out', overwrite: true }); const g = p * TONG; nut.forEach((e, i) => { const v = Math.min(1, Math.max(0, (g - D0 - i * DAI + .1) / DAI)); $('u', e).style.setProperty('--v', v.toFixed(3)); e.classList.toggle('dang', v > 0 && v < 1 || i === 3 && v === 1) }) }
+  const toi = i => cuon(scrollY + k.getBoundingClientRect().top + (k.offsetHeight - innerHeight * .45) * (D0 + i * DAI + .62) / TONG - innerHeight * .55); nut.forEach((e, i) => e.onclick = () => toi(i))
+  addEventListener('scroll', f, { passive: true }); f(true); don.push(() => { removeEventListener('scroll', f); gsap.killTweensOf(tl); tl.kill() })
+}
+/** Mở chuyên mục: ảnh bài đinh nở từ tâm hình 3D ra tràn màn hình. Cảnh DGX B300 đổi chữ theo nhịp cuộn. Hành lang 15 tin trôi ngang. Thẻ so le trôi lệch nhịp. */
+function chuyenMuc() {
+  if (tinh) return; const kep = (x, a, z) => Math.min(1, Math.max(0, (x - a) / (z - a))), em = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2, P = e => { const r = e.getBoundingClientRect(); return r.top > innerHeight || r.bottom < -80 ? null : Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight))) }
+  const mm = $$('.mm').map(e => ({ e, a: $('.mm-anh', e), i: $('.mm-anh img', e), c: $('.mm-chu', e), t: $('.mm-ten', e), b: $('.mm-bai', e) })); mm.forEach(x => x.e.classList.add('dien')); const s3 = $('.sieu'); s3?.classList.add('dien'); const hl = innerWidth > 900 && !cham ? $('.hl') : null, tr = hl && $('.truot', hl), va = hl && $('.hl-vach', hl); let xa = 0
+  const do_ = () => { if (!hl) return; hl.classList.add('dien'); xa = tr.scrollWidth - innerWidth; hl.style.height = innerHeight + xa * .86 + 'px' }; do_()
+  const f = () => { const doc = innerWidth / innerHeight < 1
+    for (const x of mm) { const p = P(x.e); if (p === null) continue; const v = em(kep(p, .2, .68)), cx = doc ? 50 : 72, cy = doc ? 32 : 50, w0 = doc ? 15 : 7, h0 = doc ? 7 : 11, T = (cy - h0) * (1 - v), D = (100 - cy - h0) * (1 - v), L = (cx - w0) * (1 - v), R = (100 - cx - w0) * (1 - v), g = 22 * (1 - v); x.b.style.visibility = p > .17 ? 'visible' : 'hidden'; x.a.style.opacity = kep(p, .17, .24)
+      x.a.style.clipPath = `polygon(calc(${L}% + ${g}px) ${T}%,${100 - R}% ${T}%,${100 - R}% calc(${100 - D}% - ${g}px),calc(${100 - R}% - ${g}px) ${100 - D}%,${L}% ${100 - D}%,${L}% calc(${T}% + ${g}px))`; x.i.style.transform = `scale(${(1.3 - v * .3).toFixed(4)})`; x.c.style.opacity = (1 - kep(p, .34, .5)).toFixed(3); x.c.style.transform = `translate3d(${(-kep(p, .3, .52) * 9).toFixed(2)}vw,0,0)`; const t = kep(p, .64, .8); x.t.style.opacity = t.toFixed(3); x.t.style.transform = `translate3d(0,${((1 - t) * 46).toFixed(1)}px,0)` }
+    if (s3) { const p = P(s3); if (p !== null) { s3.style.setProperty('--c1', (1 - kep(p, .34, .42)).toFixed(3)); s3.style.setProperty('--c2', kep(p, .46, .56).toFixed(3)); s3.classList.toggle('sau', p > .44) } }
+    if (hl) { const p = P(hl); if (p !== null) { tr.style.transform = `translate3d(${(-p * xa).toFixed(1)}px,0,0)`; va.style.setProperty('--v', p.toFixed(4)) } } }
+  const r = () => { do_(); f() }; addEventListener('scroll', f, { passive: true }); addEventListener('resize', r); f(); document.fonts?.ready.then(r); don.push(() => { removeEventListener('scroll', f); removeEventListener('resize', r) })
 }
 /** Thanh đầu trang luôn đứng yên; chỉ hiện nền khi đã rời đầu trang. */
 function dauTrang() { const h = $('.dt'); let cu = null; const f = () => { const d = scrollY > 40; if (d !== cu) h.classList.toggle('dac', cu = d) }; addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f)) }
@@ -95,7 +129,7 @@ function zalo() {
   if ($('#zalo-sdk')) return; const nap = () => { if ($('#zalo-sdk')) return; const s = document.createElement('script'); s.id = 'zalo-sdk'; s.src = 'https://sp.zalo.me/plugins/sdk.js'; s.async = true; document.head.append(s) }
   addEventListener('load', () => setTimeout(nap, 2500), { once: true }); if (document.readyState === 'complete') setTimeout(nap, 2500); n.forEach(e => e.addEventListener('pointerenter', nap, { once: true }))
 }
-function vaoTrang() { trichDan(); ket(); bui(); song(); hienDan(); demSo(); soDo(); tienDo(); bia(); truot(); dauTrang(); zalo(); batCanh() }
+function vaoTrang() { trichDan(); ket(); bui(); song(); hienDan(); demSo(); soDo(); tienDo(); bia(); lanhDao(); chuyenMuc(); truot(); dauTrang(); zalo(); batCanh() }
 /* ---------- chuyển trang ---------- */
 const kho = new Map(); let dangDi = 0
 const lay = p => { if (!kho.has(p)) kho.set(p, fetch(p).then(r => { if (!r.ok) throw r.status; return r.text() }).catch(e => { kho.delete(p); throw e })); return kho.get(p) }

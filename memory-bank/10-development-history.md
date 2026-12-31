@@ -68,3 +68,14 @@
 **Bài học:** không đưa hình tạm (cảnh đổi màu dùng chung) lên bản người dùng xem.
 
 **Why:** góp ý trực tiếp của người phụ trách.
+
+### 8. Bìa 3D, đưa bài của ban lãnh đạo ra đầu trang (31/12/2026)
+**Yêu cầu:** đưa các bài định hướng của ban lãnh đạo ra ngoài; làm ấn tượng và công nghệ hơn hẳn, vì cấp trên thấy chưa bằng trang Dấu ấn.
+
+**Đã làm:**
+- Bìa mới dựng 3D, có ngay bốn bài của ban lãnh đạo; cuộn tiếp là chuyến bay qua làng số.
+- Cảnh "Định hướng phát triển" nằm liền sau bìa, mỗi bài một màn hình. Bỏ mục lục hình cây tre và các thẻ lãnh đạo nhỏ.
+- Mở chuyên mục bằng ảnh thật nở tràn màn hình, cảnh DGX B300 bung lớp, hành lang 15 tin.
+- Nền toàn trang sáng và xanh hơn. Nền sân khấu và bốn nền chân dung (`sk-lang`, `nl-1..4`) do Codex vẽ; ảnh chân dung giữ nguyên, chỉ xóa mảng nền thừa còn sót khi tách.
+
+**Why:** trang cũ là các mảng phẳng, bài quan trọng nhất phải cuộn sáu màn hình mới thấy.

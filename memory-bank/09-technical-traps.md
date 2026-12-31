@@ -53,3 +53,14 @@
 **Triệu chứng:** bộ ảnh dài để trống một lúc lâu dù đã nằm trong màn hình.
 **Nguyên nhân:** `clip-path` thu khối về một vạch ở giữa, `IntersectionObserver` tính theo phần còn thấy nên chỉ báo khi vạch đó vào màn hình.
 **Bài học:** hiệu ứng mở bằng `clip-path` chỉ dùng cho khối thấp hơn một màn hình; bộ ảnh dài thì theo dõi từng ảnh.
+
+## 10. Thành phố 3D bị trắng đục
+
+**Triệu chứng:** cảnh làng số nhạt như phủ sữa, chữ đỏ ngả hồng.
+**Nguyên nhân:** màu trong shader chọn theo mắt nhìn nhưng được hiểu là ánh sáng tuyến tính, cộng thêm sương và quầng sáng (bloom) ngưỡng thấp.
+**Cách xử lý:** shader của thành phố đi qua `RB` (đổi sang tuyến tính); bloom ở bìa giữ mức rất nhẹ (0,08, ngưỡng 0,9).
+
+## 11. Cảnh ghim để trống lúc mới cuộn tới
+
+**Nguyên nhân:** tiến trình tính từ lúc khung chạm mép trên, nên cả đoạn trước đó chỉ có nền.
+**Cách xử lý:** cảnh lãnh đạo bắt đầu tính từ khi khung lên tới 55% màn hình. Sửa công thức trong `f` thì sửa cả `toi()`.
