@@ -90,3 +90,7 @@
 - Lề nội dung trang bìa tăng lên 8vw, áp dụng cho mọi phần nên các tiêu đề thẳng một hàng.
 - Cảnh B300 dùng lại góc nhìn, ánh sáng và năm nhãn lợi ích của trang Dấu ấn; tiêu đề và đoạn dẫn vẫn là của bài trong tạp chí.
 - Sửa lỗi có sẵn: máy tắt chuyển động thì ảnh mở mục đè lên tiêu đề phần dưới (`.mm` bị khóa `100svh` trong `bia.css`).
+
+### 11. Một lề chung cho logo và tiêu đề (31/12/2026)
+**Yêu cầu:** logo trên thanh đầu trang và các tiêu đề lớn còn sát mép, dịch sang phải nữa.
+**Đã làm:** thêm biến `--le`, dùng cho thanh đầu trang, mục lục, các phần trang bìa, đầu bài, chân trang. Tiêu đề lớn nhỏ lại một chút để không chạm hình hạt bên phải.

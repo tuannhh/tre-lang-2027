@@ -33,7 +33,7 @@
 5. Dấu ấn có thêm cảnh **DGX B300** bung lớp theo cuộn, mỗi lớp nối tới một lợi ích, và **hành lang 15 tin** trôi ngang (máy tính); điện thoại vuốt ngang.
    - Mô hình `gpu-b300.js` và năm lợi ích (`LOI` trong `trang-bia.js`) lấy từ trang Dấu ấn MISA, mục 17. Đây là số NVIDIA công bố, không có trong bản in; luôn đi kèm ghi chú nguồn `GHI_NV`. Sửa số thì sửa cả hai trang.
    - Nhãn tự xếp theo thứ tự lớp, không đè nhau. Màn dọc thì nhãn nằm phải, tiêu đề ở dưới, đoạn dẫn và nguồn chuyển xuống `.sieu-them`. Không có WebGL thì hiện ảnh thật và danh sách lợi ích.
-   - Lề trái phải của trang bìa: `--lv` = 8vw, từ khoảng 1860px trở lên canh theo khung 1560px, để tiêu đề không sát mép. Thanh đầu trang và banner quảng cáo giữ lề riêng.
+   - Lề ngang: một biến chung `--le` (`nen.css`, 9,6vw, màn rộng canh theo khung 1440px) cho logo, nút mục lục, tiêu đề lớn, đầu bài, chân trang. Muốn dịch vào hay ra thì chỉ sửa biến này. Màn hẹp hoặc dọc giữ lề 16 đến 20px. Banner quảng cáo có lề riêng.
 
 Vị trí mặt bục trong sân khấu là biến `--buc`; CSS và `lang-so.js` cùng đọc biến này.
 

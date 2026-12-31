@@ -87,4 +87,4 @@
 @media(max-height:560px) and (min-aspect-ratio:1/1){.mm-dan,.sieu-dan,.sieu.co-mh .sieu-ghi{display:none}.sieu .nut{margin-top:14px}.sieu.co-mh .sieu-nhan li{width:196px;font-size:.74rem;line-height:1.26}.sieu-nhan b{font-size:1.02rem}}
 @media(max-height:700px) and (max-aspect-ratio:1/1){.sieu.co-mh .sieu-nhan li{width:41vw;font-size:.76rem;line-height:1.28}.sieu-nhan b{font-size:1.08rem}.sieu h3{font-size:1.02rem}.sieu .nut{margin-top:12px}}
 /* tiêu đề và nội dung lùi vào trong, thẳng một lề với đầu bài viết; thanh đầu trang và banner giữ lề cũ */
-@media(min-width:901px) and (min-aspect-ratio:1/1){.trang-bia :is(.ldx,.muc,.thu){--lv:max(8vw,calc((100vw - 1560px)/2))}.mm h2{font-size:min(7.7vw,16svh)}.mm-chu{width:min(50vw,980px)}.ldc-chu{width:min(41vw,800px)}}
+@media(min-width:901px) and (min-aspect-ratio:1/1){.trang-bia :is(.ldx,.muc,.thu){--lv:var(--le)}.sieu-chu{width:min(31vw,520px)}body .ket-dinh{padding-left:var(--le)}body .hst-chu{margin-left:var(--le)}.mm h2{font-size:min(7vw,15svh,140px)}.mm-chu{width:min(50vw,980px)}.ldc-chu{width:min(41vw,800px)}}

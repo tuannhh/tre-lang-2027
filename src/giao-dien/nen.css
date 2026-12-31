@@ -50,3 +50,6 @@ dialog{border:0;padding:0;color:inherit;max-width:none;max-height:none}
 .hien{opacity:0;transform:translateY(34px);transition:opacity .9s var(--dai),transform 1s var(--dai);transition-delay:var(--tre,0s)}.hien.ra{opacity:1;transform:none}
 @media(max-width:700px){body{font-size:1.0625rem;line-height:1.72}.dt{padding:0 16px;height:64px}.dt-logo{gap:11px}.dt-logo img{height:36px}.dt-logo span{padding-left:11px}.dt-logo span img{height:29px}.dt-nut span{display:none}.dt-nut{padding:0 14px}.chia:not(.doc) .c-chep span{display:none}.may{gap:9px;padding:14px 10px 10px}.may-choi{width:48px;height:48px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.hien{opacity:1;transform:none}}
+/* Một lề chung cho logo, nút mục lục, tiêu đề lớn, đầu bài và chân trang; đừng đặt số riêng ở từng phần */
+:root{--le:max(9.6vw,calc((100vw - 1440px)/2))}
+@media(min-width:901px) and (min-aspect-ratio:1/1){.dt,.ml-dau,.ml-than,body .ct{padding-inline:var(--le)}}
