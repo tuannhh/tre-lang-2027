@@ -14,11 +14,15 @@
 | `src/gl/dang-tre.js` | Tọa độ 8 hình của lũy tre |
 | `src/gl/luy-tre.js` | Vẽ và biến hình lũy tre theo vị trí cuộn |
 | `src/gl/b300.js` | Xem máy chủ DGX B300 bằng 3D |
+| `src/mach.js` | Nền vi mạch: một lớp đường mạch đứng yên, một lớp xung sáng chạy |
+| `src/giao-dien/khung-so.css` | Khung số cho ảnh: viền sáng chạy, dải sáng lướt, mở như màn hình bật |
+| `src/giao-dien/quang-cao.css` | Banner quảng cáo |
+| `src/giao-dien/ket.css` | Phần kết 2027 và chân trang |
 
 ## Ngôn ngữ hình "Lũy tre ánh sáng"
 
 - Cả trang một nền xanh đêm (`--dem`), một màu ánh sáng trắng xanh. Màu hổ phách (`--ho`) chỉ dùng làm điểm nhấn rất nhỏ.
-- Một canvas cố định `#gl` nằm sau toàn trang. 7.000 đốt sáng (điện thoại 4.200) xếp lại thành hình của đoạn đang đọc.
+- Một canvas cố định `#gl` nằm sau toàn trang. 9.500 đốt sáng (điện thoại 5.200) xếp lại thành hình của đoạn đang đọc. Đốt có bề ngang âm được vẽ thành lá tre.
 - Gắn hình cho một đoạn bằng `data-dang`, độ sáng bằng `data-sang`:
 
 | `data-dang` | Hình | Dùng ở |
@@ -35,8 +39,29 @@
 - Ảnh và chữ của bản in giữ nguyên. Chỉ nền được thay cho đồng nhất.
 - Sơ đồ dùng một dải xanh duy nhất (`BAC` trong `khoi.js`).
 
+## Bài viết kiểu e-magazine
+
+`boCuc()` trong `khoi.js` tự gom nội dung thành các khung hình. Không phải khai báo bố cục cho từng bài.
+
+| Lớp | Bố cục |
+|---|---|
+| `.mo-bai` | Đoạn mở, chữ lớn |
+| `.chuong` | Tựa đề neo bên trái, chữ chạy bên phải |
+| `.doi.phai`, `.doi.trai` | Chữ và ảnh song song, ảnh neo lại khi cuộn |
+| `.van`, `.van.hai-cot` | Một cột, hoặc hai cột nếu dài |
+| `blockquote` | Trích dẫn lớn, từng chữ sáng dần theo nhịp cuộn |
+| `.v0`, `.v1`, `.v2` | Ba kiểu mở bài thay nhau |
+
+- Chữ thân bài căn đều hai bên. Tựa đề căn trái, giãn dòng từ 1,34 trở lên.
+- Hiệu ứng chỉ chạy khi phần đó nằm trong màn hình (`.song`, đặt ở `song()` trong `main.js`).
+
+## Banner quảng cáo
+
+Mỗi banner gồm cảnh `qc-canh-<mã>`, mascot `qc-nv-<mã>` nổi khỏi khung, vòng sáng và danh sách lợi ích. Màu nhấn đặt ở `--h`. Chữ lấy nguyên từ trang quảng cáo in. Nút "Tìm hiểu thêm" dẫn tới trang sản phẩm; "Xem chi tiết" mở trang quảng cáo gốc.
+
 ## Khuôn mẫu lặp lại
 
+- Thanh đầu trang luôn cố định, không ẩn hiện theo chiều cuộn.
 - Chuyển bài: tải HTML trang mới, thay phần `<main>`, che bằng 7 đốt tre. Trình phát vẫn chạy.
 - Tiêu đề qua hàm `kt()`: giữ từ ghép tiếng Việt trên cùng một dòng. Thêm từ mới vào danh sách `GHEP`.
 - Cảnh 3D tự giảm độ nét khi máy vẽ chậm và ngừng vẽ ở đoạn đọc chữ.

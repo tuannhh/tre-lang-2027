@@ -5,37 +5,41 @@ import { DANG, xep } from './dang-tre.js'
 const { clamp, lerp, smoothstep: ss } = THREE.MathUtils, D = 10, FOV = 40, CAO = Math.tan(FOV * Math.PI / 360) * D, RONG_TX = 128
 const VS = /* glsl */`
 precision highp float; uniform highp sampler2D uD; uniform int uA,uB,uN; uniform mat4 mA,mB; uniform float t,uE,uPx,uChon,uSoC,sA,sB,uSong; uniform vec2 uXa;
-varying vec2 vQ; varying float vS,vHo,vPx,vL,vY,vR;
+varying vec2 vQ; varying float vS,vHo,vPx,vL,vY,vR,vLa;
 float h(float n){return fract(sin(n*91.345)*47453.5453);}
 void lay(int f,int i,out vec3 p,out vec3 a,out float s,out float b){int k=i*2+f*uN*2;vec4 x=texelFetch(uD,ivec2(k%${RONG_TX * 2},k/${RONG_TX * 2}),0),y=texelFetch(uD,ivec2((k+1)%${RONG_TX * 2},(k+1)/${RONG_TX * 2}),0);p=x.xyz;s=x.w;a=y.xyz;b=y.w;
-  if(f==4&&a.y==.5){float R=length(p.xz);float w=.5+.5*sin(R*2.1-t*1.7);float H=.06+1.5*w*w*exp(-R*.17)+(R<.4?1.7:0.);p.y=-1.5+H;a.y=H;s*=.35+.85*w;}}
+  if(f==4&&a.y==.5){float R=length(p.xz);float w=.5+.5*sin(R*2.1-t*1.7);float H=.06+1.5*w*w*exp(-R*.17)+(R<.4?1.7:0.);p.y=-1.5+H;a.y=H;s*=.35+.85*w;}
+  if(b<0.){vec3 g=vec3(sin(t*1.15+p.x*.9+p.y*.6),sin(t*.9+p.z*.7+float(i))*.55,cos(t*.8+p.x))*length(a)*.13;p+=g;a+=g;}}   // lá đung đưa quanh cuống
 void main(){int i=gl_InstanceID;float r=h(float(i)+.5),r2=h(float(i)+7.3);vec3 p,a,q,c;float s,b,s2,b2;lay(uA,i,p,a,s,b);lay(uB,i,q,c,s2,b2);
   float e=clamp(uE*1.7-r*.7,0.,1.);e=e*e*e*(e*(e*6.-15.)+10.);
   vec3 P=(mA*vec4(p,1.)).xyz,Q=(mB*vec4(q,1.)).xyz,X=(mA*vec4(a,0.)).xyz,Y=(mB*vec4(c,0.)).xyz; if(dot(X,Y)<0.)Y=-Y;
   float cong=sin(e*3.14159);vec3 lech=vec3(h(r*31.)-.5,h(r*57.)-.5,h(r*83.)-.5);
-  vec3 O=mix(P,Q,e)+lech*cong*vec3(5.,3.4,4.);vec3 A=mix(X,Y,e)+lech.zxy*cong*.35;float bk=mix(b*length(mA[0].xyz),b2*length(mB[0].xyz),e);
+  vec3 O=mix(P,Q,e)+lech*cong*vec3(5.,3.4,4.);vec3 A=mix(X,Y,e)+lech.zxy*cong*.35;float bk=mix(abs(b)*length(mA[0].xyz),abs(b2)*length(mB[0].xyz),e);vLa=mix(step(b,0.),step(b2,0.),e);
   vHo=mix(step(s,0.),step(s2,0.),e);vS=mix(abs(s)*sA,abs(s2)*sB,e)*(1.-.35*cong);
   if(uChon>=0.&&uB==1){float k=floor(float(i)/float(uN)*5.);vS*=mix(1.,k==uChon?1.9:.42,uSoC*e);}
   vec3 u=O-A,v=O+A;float m=position.y*.5+.5;vec3 g=mix(u,v,m);float z=max(.05,-g.z);
-  float px=bk/z*uPx;float nho=max(px,.62);vS*=mix(px/nho,1.,.45);float w=nho*z/uPx;float K=1.+min(5.,8./nho);K=min(K,6.);
-  vec3 dir=normalize(A+vec3(1e-5));vec3 ben=normalize(cross(dir,normalize(g)));g+=ben*position.x*w*K+dir*position.y*w*.5;
+  float px=bk/z*uPx;float nho=max(px,.62);vS*=mix(px/nho,1.,.45);float w=nho*z/uPx;float K=min(1.+min(5.,8./nho),6.);if(vLa>.5)K=1.;
+  vec3 dir=normalize(A+vec3(1e-5));vec3 ben=normalize(cross(dir,normalize(g)));g+=ben*position.x*w*K+dir*position.y*w*.5*(1.-vLa);
   vQ=vec2(position.x*K,position.y);vPx=nho;vL=length(A)/w;vR=r2;vY=O.y+(position.y)*length(A);
   vS*=smoothstep(uXa.y,uXa.x,z)*smoothstep(.35,2.6,z);gl_Position=projectionMatrix*vec4(g,1.);if(vS<.004)gl_Position=vec4(2.,2.,2.,1.);}`
 const FS = /* glsl */`
-precision highp float; uniform float t,uMo,uSong; uniform vec3 uKhung; varying vec2 vQ; varying float vS,vHo,vPx,vL,vY,vR;
+precision highp float; uniform float t,uMo,uSong; uniform vec3 uKhung; varying vec2 vQ; varying float vS,vHo,vPx,vL,vY,vR,vLa;
 void main(){float u=abs(vQ.x),v=abs(vQ.y);float day=smoothstep(2.,7.,vPx);
   float mep=smoothstep(1.,1.-1.4/max(vPx,1.4),u);float ong=mix(1.,.10+.9*pow(clamp(u,0.,1.),4.),day);
   float mat=exp(-(1.-v)*max(4.,vL*.35))*day;                       // vòng sáng ở mắt tre
   float quang=exp(-max(u-1.,0.)*mix(1.15,.8,day))*(1.-mep)*mix(.30,.16,day);
   float chay=pow(max(0.,1.-abs(fract(vY*.09-t*(.05+.09*vR)+vR*7.)-.5)*2.),42.)*uSong;   // tín hiệu chạy dọc thân tre
   float I=(mep*(ong+mat*1.4)+quang)*vS*(1.+chay*3.5);float cuoi=smoothstep(1.,.985,v);
+  if(vLa>.5){float q=vQ.y*.5+.5,rg=pow(q,.5)*pow(1.-q,.85)/.418,aa=1.3/max(vPx,1.3);   // lá: thon, rộng nhất gần cuống, có gân giữa và mép sáng
+    float tr=smoothstep(rg+aa*.5,rg-aa,u),gan=smoothstep(aa*1.1+.03,0.,u)*(1.-q*.7),me=smoothstep(rg-aa*2.6-.12,rg-aa*.3,u)*tr;float nua=vQ.x>0.?1.:.66;
+    I=vS*tr*(nua*(.26+.34*q)+gan*.75+me*.4*day);cuoi=1.;mep=tr*.75;}
   vec3 lam=mix(vec3(.07,.24,.95),vec3(.38,.66,1.),smoothstep(.05,.55,vS)),c=mix(lam,vec3(.86,.94,1.),smoothstep(.45,1.15,vS*(1.+chay))*mep);
   c=mix(c,vec3(1.,.69,.25),vHo);float ngoai=smoothstep(uKhung.x,uKhung.x+uKhung.z,gl_FragCoord.y)*(1.-smoothstep(uKhung.y-uKhung.z,uKhung.y,gl_FragCoord.y));   // chỉ sáng trong khung của trạm, không lấn sang đoạn đọc chữ
   gl_FragColor=vec4(c*I*cuoi*uMo*ngoai,0.);}`
 
 export function moLuyTre(canvas, { nhe, tinh }) {
   const r = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, powerPreference: 'high-performance', stencil: false, depth: false }); r.setClearColor(0, 0)
-  const N = nhe ? 4200 : 7000, F = DANG.length, cao = Math.ceil(N * 2 * F / (RONG_TX * 2)), dl = new Float32Array(RONG_TX * 2 * cao * 4), xong = new Set()
+  const N = nhe ? 5200 : 9500, F = DANG.length, cao = Math.ceil(N * 2 * F / (RONG_TX * 2)), dl = new Float32Array(RONG_TX * 2 * cao * 4), xong = new Set()
   const tx = new THREE.DataTexture(dl, RONG_TX * 2, cao, THREE.RGBAFormat, THREE.FloatType); tx.minFilter = tx.magFilter = THREE.NearestFilter; tx.generateMipmaps = false
   const nap = d => { if (xong.has(d)) return; xong.add(d); dl.set(xep(d, N), d * N * 8); tx.needsUpdate = true }
   const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 1, -1, 0, 1, 1, 0, -1, 1, 0]), 3)); g.setIndex([0, 1, 2, 0, 2, 3]); g.instanceCount = N

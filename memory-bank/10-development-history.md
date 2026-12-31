@@ -37,3 +37,18 @@
 **Đã sửa theo nhận xét:** ánh sáng chỉ nằm trong khung của từng cảnh, chữ mục lục lớn hơn, các thẻ thẳng hàng, không tách từ ghép.
 **Không theo:** đổi logo MISA sang bản không nền trắng, bỏ chữ viết tay trong tiêu đề. Cả hai là của bản in.
 **Kiểm tra:** chữ và nền ở mọi trang đạt chuẩn ở hai cỡ màn hình. Bảy nhãn trong vòng tròn của bài "MISA tiên phong phát triển AI Agent" bị phép đo báo nhầm vì là chữ SVG; tính từ màu nền thì đạt 4,8 đến 10.
+
+### 6. Mười bốn cải tiến sau khi xem bản demo (31/12/2026)
+
+**Yêu cầu:** banner ra dáng quảng cáo; bài viết trình bày như e-magazine, căn đều, ảnh trong khung số; logo gốc; bỏ chữ "Trang in"; đầu trang không giật; chân trang nhỏ; tre có lá; giãn dòng tựa đề; nền vi mạch; nút dẫn về trang sản phẩm; phần kết có mascot và nhân viên áo vàng cùng thông điệp 2027; biểu tượng trang là logo MISA; ảnh chia sẻ; dê số có số năm.
+
+**Đã làm:** đủ 14 điểm. Cách tổ chức xem tệp 06.
+
+**Quyết định:**
+- Dê ghi số **2027**, không phải 2026 như tin nhắn: Đinh Mùi là năm 2027, trùng với số báo và thông điệp.
+- Nhân viên ở phần kết là nhân vật dựng, không phải người thật, để không thay đổi hình ảnh của ai.
+- Nút của iGOV Giáo dục dẫn về https://igov.misa.vn/ như trang quảng cáo in. Menu misa.vn mục Giáo dục lại dẫn về https://emis.misa.vn/.
+
+**Phối hợp:** Codex vẽ nhân vật, cảnh banner, dê, nền ảnh chia sẻ (`cong-cu/ve-moi.py`). Antigravity không vẽ được vì lệnh cần quyền bị từ chối.
+
+**Why:** góp ý trực tiếp của người phụ trách.

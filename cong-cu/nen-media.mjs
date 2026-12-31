@@ -3,7 +3,7 @@ import fs from 'node:fs/promises'; import { existsSync } from 'node:fs'; import 
 sharp.concurrency(1); const RA = 'cong/anh', KQ = {}; await fs.mkdir(RA, { recursive: true }); await fs.mkdir('src/media', { recursive: true })
 const ds = []
 for (const d of ['anh', 've']) for (const f of await fs.readdir('media-goc/' + d)) if (/\.(jpg|png|webp)$/.test(f)) ds.push([f.replace(/\.\w+$/, ''), `media-goc/${d}/${f}`])
-const RONG = ma => /^qc-p/.test(ma) ? [900, 1500] : ma === 'bia-canh' ? [1400, 2600] : /^(nen-|cm-)/.test(ma) ? [800, 1536] : ma === 'chu-trelang' ? [800, 1800] : [480, 960, 1600, 2400]
+const RONG = ma => /^qc-p/.test(ma) ? [900, 1500] : ma === 'bia-canh' ? [1400, 2600] : /^(nen-|cm-)/.test(ma) ? [800, 1536] : /^(ao-|nv-(nam|nu)\d)/.test(ma) ? [260, 520] : /^logo-/.test(ma) ? [240, 900, 1800] : /^qc-canh/.test(ma) ? [800, 1536] : ma === 'chu-trelang' ? [800, 1800] : [480, 960, 1600, 2400]
 let goc = 0, ra = 0; const t0 = Date.now()
 async function lam([ma, tep]) {
   const b = await fs.readFile(tep); goc += b.length; const h = createHash('sha1').update(b).update('v2').digest('hex').slice(0, 8), m = await sharp(b).metadata()
@@ -13,7 +13,7 @@ async function lam([ma, tep]) {
   KQ[ma] = { w: m.width, h: m.height, b: h, co, ...(mo ? { mo } : {}) }
   for (const w of co) for (const d of ['avif', 'webp']) {
     const p = `${RA}/${ma}-${h}-${w}.${d}`
-    if (!existsSync(p)) { const s = sharp(b).resize({ width: w, withoutEnlargement: true }); await (d === 'avif' ? s.avif({ quality: /^(nen-|cm-)/.test(ma) ? 62 : 56, effort: 4 }) : s.webp({ quality: 78, effort: 4, smartSubsample: true })).toFile(p) }
+    if (!existsSync(p)) { const s = sharp(b).resize({ width: w, withoutEnlargement: true }); await (d === 'avif' ? s.avif({ quality: /^(nen-|qc-canh|de-so|logo-)/.test(ma) ? 64 : 56, effort: 4 }) : s.webp({ quality: 78, effort: 4, smartSubsample: true })).toFile(p) }
     ra += (await fs.stat(p)).size
   }
 }

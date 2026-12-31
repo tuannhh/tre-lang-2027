@@ -1,5 +1,5 @@
-import './giao-dien/nen.css'; import './giao-dien/bia.css'; import './giao-dien/bai.css'; import './giao-dien/so-do.css'
-import Lenis from 'lenis'; import gsap from 'gsap'; import { de } from './canh.js'; import { moNghe } from './nghe.js'; import ANH from './media/anh.json'
+import './giao-dien/nen.css'; import './giao-dien/khung-so.css'; import './giao-dien/bia.css'; import './giao-dien/bai.css'; import './giao-dien/so-do.css'; import './giao-dien/quang-cao.css'; import './giao-dien/ket.css'
+import Lenis from 'lenis'; import gsap from 'gsap'; import { de } from './canh.js'; import { moNghe } from './nghe.js'; import { moMach } from './mach.js'; import ANH from './media/anh.json'
 const $ = (s, g = document) => g.querySelector(s), $$ = (s, g = document) => [...g.querySelectorAll(s)], HTML = document.documentElement
 const tinh = matchMedia('(prefers-reduced-motion:reduce)').matches, cham = matchMedia('(pointer:coarse)').matches, nhe = cham || innerWidth < 900 || (navigator.hardwareConcurrency || 8) <= 4
 const coGL = (() => { try { return !!document.createElement('canvas').getContext('webgl2') } catch { return false } })()
@@ -14,8 +14,10 @@ const bao = (() => { let t; return s => { const b = $('.bao'); b.textContent = s
 /* ---------- từng trang ---------- */
 let don = []
 function hienDan() {
-  const ds = $$('.tb,.ld-o,.qc-chu>*,.qc-anh,.mm-chu>*,.thu-chu>*,.noi>*:not(.so-do),.hst-chu>*,.chia-bia>*,.da-tindau,.vh-dai,.ks-lua,.tiep a').filter(e => e.getBoundingClientRect().top > innerHeight * .92); if (tinh) return
-  ds.forEach(e => { e.classList.add('hien'); const i = [...e.parentElement.children].indexOf(e); if (!e.closest('.noi')) e.style.setProperty('--tre', Math.min(i, 5) * .07 + 's') })
+  const ds = $$('.tb,.ld-o,.qc-chu>*,.mm-chu>*,.thu-chu>*,.chu-chay>*,.chuong-dau>*,.dau-rieng,.mo-bai>*,blockquote,.noi>:is(.tin-o,.nguoi-o,.the-ds,.bang,.so-lieu,.chuyen-kh,.hop,.shine,h2,h3),.hst-chu>*,.da-tindau,.vh-dai,.ks-lua,.tiep a').filter(e => e.getBoundingClientRect().top > innerHeight * .92); if (tinh) return
+  const kh = $$('.noi .hinh,.noi .bo-luoi').filter(e => e.getBoundingClientRect().top > innerHeight * .92); kh.forEach(e => e.classList.add('mo-khung'))
+  const ik = new IntersectionObserver(x => x.forEach(({ target: e, isIntersecting: b, boundingClientRect: r }) => { if (!b && r.top > 0) return; ik.unobserve(e); e.classList.add('ra'); setTimeout(() => e.classList.remove('mo-khung', 'ra'), 1500) }), { rootMargin: '0px 0px -14% 0px' }); kh.forEach(e => ik.observe(e)); don.push(() => ik.disconnect())
+  ds.forEach(e => { e.classList.add('hien'); const i = [...e.parentElement.children].indexOf(e); if (!e.closest('.noi') || e.closest('.chuong-dau')) e.style.setProperty('--tre', Math.min(i, 5) * .07 + 's') })
   const io = new IntersectionObserver(x => x.forEach(({ target: e, isIntersecting: b, boundingClientRect: r }) => { if (b || r.top < 0) { e.classList.add('ra'); io.unobserve(e); setTimeout(() => { e.classList.remove('hien', 'ra'); e.style.removeProperty('--tre') }, 1700) } }), { rootMargin: '0px 0px -7% 0px' }); ds.forEach(e => io.observe(e)); don.push(() => io.disconnect())
 }
 function demSo() {
@@ -48,13 +50,35 @@ function bia() {
   addEventListener('scroll', f, { passive: true }); f(); const di = e => { if (e.pointerType === 'touch' || scrollY > innerHeight) return; b.style.setProperty('--mx', (e.clientX / innerWidth * 2 - 1).toFixed(3)); b.style.setProperty('--my', (e.clientY / innerHeight * 2 - 1).toFixed(3)) }; if (!tinh) addEventListener('pointermove', di, { passive: true })
   $$('[data-cay]').forEach(a => { const n = +a.dataset.cay; for (const s of ['pointerenter', 'focus']) a.addEventListener(s, () => tre?.chon(n)); for (const s of ['pointerleave', 'blur']) a.addEventListener(s, () => tre?.chon(-1)) }); don.push(() => { removeEventListener('scroll', f); removeEventListener('pointermove', di); dienBia = () => {} })
 }
-function dauTrang() { const h = $('.dt'), mo = $('#mo'), dau = $('.dau'); let cu = scrollY; const f = () => { const y = scrollY, bai = document.body.classList.contains('trang-bai'), het = mo ? mo.offsetHeight - 90 : dau ? dau.offsetHeight - 80 : 0; h.classList.toggle('dac', y > het || document.body.classList.contains('trang-loi') && y > 10); h.classList.toggle('giau', y > cu + 4 && y > (bai ? 220 : het)); if (Math.abs(y - cu) > 4) cu = y }; addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f)); h.classList.remove('giau') }
+/** Thanh đầu trang luôn đứng yên; chỉ hiện nền khi đã rời đầu trang. */
+function dauTrang() { const h = $('.dt'); let cu = null; const f = () => { const d = scrollY > 40; if (d !== cu) h.classList.toggle('dac', cu = d) }; addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f)) }
+/** Hiệu ứng chỉ chạy khi phần đó nằm trong màn hình; banner lệch lớp theo cuộn và chuột; khung ảnh nghiêng theo chuột. */
+function song() {
+  if (tinh) return; const io = new IntersectionObserver(x => x.forEach(e => e.target.classList.toggle('song', e.isIntersecting)), { rootMargin: '-4% 0px -4% 0px' }); $$('.khung,[data-qc],.ket,.thu-de').forEach(e => { if (!e.closest('.bo-tuong') || !nhe) io.observe(e) })
+  const q = $$('[data-qc]'), f = () => { for (const e of q) if (e.classList.contains('song')) { const b = e.getBoundingClientRect(); e.style.setProperty('--cu', ((b.top + b.height / 2 - innerHeight / 2) / innerHeight).toFixed(3)) } }; addEventListener('scroll', f, { passive: true }); f()
+  let ng = null; const di = e => { if (e.pointerType === 'touch') return; const n = e.target.closest?.('.nghieng,[data-qc]'); if (ng && ng !== n) { ng.style.setProperty('--rx', 0); ng.style.setProperty('--ry', 0) } ng = n; if (!n) return; const b = n.getBoundingClientRect(), x = ((e.clientX - b.left) / b.width * 2 - 1).toFixed(3), y = ((e.clientY - b.top) / b.height * 2 - 1).toFixed(3); if (n.matches('[data-qc]')) n.style.setProperty('--mx', x); else { n.style.setProperty('--rx', x); n.style.setProperty('--ry', y) } }
+  if (!cham) addEventListener('pointermove', di, { passive: true }); don.push(() => { io.disconnect(); removeEventListener('scroll', f); removeEventListener('pointermove', di) })
+}
+/** Trích dẫn lớn: từng chữ sáng lên theo nhịp cuộn. */
+function trichDan() {
+  if (tinh) return; const ds = $$('[data-chu-sang]').map(p => { const t = p.textContent.split(/( )/); p.textContent = ''; const w = []; for (const c of t) { if (c === ' ') { p.append(' '); continue } const i = document.createElement('span'); i.className = 'w'; i.textContent = c; p.append(i); w.push(i) } return { p, w, n: -1 } }); if (!ds.length) return
+  const f = () => { for (const d of ds) { const b = d.p.getBoundingClientRect(); if (b.top > innerHeight * 1.2 || b.bottom < -200) { if (b.bottom < -200 && d.n < d.w.length) { d.w.forEach(e => e.classList.add('s')); d.n = d.w.length } continue } const p = (innerHeight * .86 - b.top) / (b.height + innerHeight * .26), n = Math.max(d.n, Math.min(d.w.length, Math.ceil(p * d.w.length))); if (n !== d.n) { d.w.forEach((e, i) => e.classList.toggle('s', i < n)); d.n = n } } }
+  addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f))
+}
+/** Phần kết: thông điệp 2027 nổ ra từ giữa rồi xếp thành hai dòng; rê chuột thì chữ nhô lên, bấm thì nổ lại. */
+function ket() {
+  const k = $('.ket'); if (!k || tinh) return; const h = $('h2', k), chu = []; h.setAttribute('aria-label', h.textContent.replace(/\s+/g, ' '))
+  $$('.k2', h).forEach(d => { const t = d.textContent; d.textContent = ''; d.setAttribute('aria-hidden', 'true'); t.split(' ').forEach((w, i) => { if (i) d.append(' '); const u = document.createElement('span'); u.className = 'tu'; for (const c of w) { const e = document.createElement('span'); e.className = 'ch'; e.textContent = c; u.append(e); chu.push(e) } d.append(u) }) })
+  const no = () => { const b = h.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height * .6; chu.forEach(e => { e.style.transition = 'none' }); gsap.fromTo(chu, { x: (i, e) => { const r = e.getBoundingClientRect(); return cx - r.left - r.width / 2 }, y: (i, e) => cy - e.getBoundingClientRect().top - 30, scale: .1, opacity: 0, rotation: () => gsap.utils.random(-120, 120) }, { x: 0, y: 0, scale: 1, opacity: 1, rotation: 0, duration: 1.35, ease: 'expo.out', stagger: { each: .018, from: 'center' }, overwrite: true, onComplete() { chu.forEach(e => { e.style.transition = '' }); gsap.set(chu, { clearProps: 'transform,opacity' }) } }) }
+  k.classList.add('cho-ket'); gsap.set(chu, { opacity: 0 }); const io = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; io.disconnect(); k.classList.remove('cho-ket'); no() }, { threshold: .28 }); io.observe(k)
+  h.addEventListener('pointermove', e => { const c = e.target.closest('.ch'); if (!c || e.pointerType === 'touch') return; c.classList.add('nang'); clearTimeout(c._t); c._t = setTimeout(() => c.classList.remove('nang'), 420) }); h.addEventListener('click', no); don.push(() => { io.disconnect(); gsap.killTweensOf(chu) })
+}
 function zalo() {
   const n = $$('.zalo-share-button'); if (!n.length) return; if (window.ZaloSocialSDK) { try { window.ZaloSocialSDK.reload() } catch { } return }
   if ($('#zalo-sdk')) return; const nap = () => { if ($('#zalo-sdk')) return; const s = document.createElement('script'); s.id = 'zalo-sdk'; s.src = 'https://sp.zalo.me/plugins/sdk.js'; s.async = true; document.head.append(s) }
   addEventListener('load', () => setTimeout(nap, 2500), { once: true }); if (document.readyState === 'complete') setTimeout(nap, 2500); n.forEach(e => e.addEventListener('pointerenter', nap, { once: true }))
 }
-function vaoTrang() { hienDan(); demSo(); soDo(); tienDo(); bia(); truot(); dauTrang(); zalo(); batCanh() }
+function vaoTrang() { trichDan(); ket(); song(); hienDan(); demSo(); soDo(); tienDo(); bia(); truot(); dauTrang(); zalo(); batCanh() }
 /* ---------- chuyển trang ---------- */
 const kho = new Map(); let dangDi = 0
 const lay = p => { if (!kho.has(p)) kho.set(p, fetch(p).then(r => { if (!r.ok) throw r.status; return r.text() }).catch(e => { kho.delete(p); throw e })); return kho.get(p) }
@@ -91,5 +115,5 @@ addEventListener('popstate', e => { if (location.pathname === duongCu) { if (loc
 addEventListener('pagehide', () => history.replaceState({ y: scrollY }, ''))
 if (matchMedia('(hover:hover)').matches) document.addEventListener('pointerover', e => { const a = e.target.closest('a'); if (a && cung(a) && a.pathname !== location.pathname) lay(a.pathname).catch(() => { }) }, { passive: true })
 const TEN = Object.fromEntries($$('#muc-luc li a').map(a => [a.pathname.split('/').pop(), a.textContent])); const nghe = moNghe({ cuon, tenBai: id => TEN[id] || 'Thư chúc Tết' })
-const y0 = history.state?.y; vaoTrang(); if (location.hash) requestAnimationFrame(() => toiNeo(location.hash, true)); else if (y0) cuon(y0, true)
+moMach($('#mach'), { tinh, nhe }); const y0 = history.state?.y; vaoTrang(); if (location.hash) requestAnimationFrame(() => toiNeo(location.hash, true)); else if (y0) cuon(y0, true)
 document.fonts?.ready.then(() => { lenis?.resize(); if (location.hash && scrollY < 5) toiNeo(location.hash, true) })

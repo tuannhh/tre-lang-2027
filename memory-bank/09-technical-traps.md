@@ -35,3 +35,15 @@
 **Triệu chứng:** đoạn lặng ra câu "hãy đăng ký kênh".
 **Nguyên nhân:** đặc tính của mô hình, không phải lỗi giọng đọc.
 **Cách xử lý:** chỉ dùng mốc Whisper khi độ khớp trên 0,96, còn lại dùng `khop-nhanh.py`.
+
+## 7. Tựa đề đè lên chữ trên điện thoại
+
+**Triệu chứng:** tựa đề phần tụt xuống, chồng lên đoạn văn.
+**Nguyên nhân:** `top: 112px` đặt cho `position: sticky` vẫn có tác dụng khi đổi sang `relative`.
+**Bài học:** đổi kiểu neo ở cỡ nhỏ thì đặt lại cả `top`.
+
+## 8. Thanh đầu trang giật khi cuộn
+
+**Triệu chứng:** thanh ẩn hiện liên tục khi lăn chuột.
+**Nguyên nhân:** ẩn hiện theo chiều cuộn, trong khi cuộn mượt đổi chiều rất nhỏ ở cuối mỗi lần lăn.
+**Cách xử lý:** thanh luôn cố định; chỉ đổi nền một lần khi qua 40px.

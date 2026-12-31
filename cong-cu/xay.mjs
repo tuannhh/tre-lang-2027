@@ -12,7 +12,8 @@ await fs.mkdir(RA + '/bai', { recursive: true }); await fs.mkdir(RA + '/og', { r
 // Ảnh chia sẻ 1200x630 cho từng bài
 const goc = ma => ['anh', 've'].flatMap(d => ['jpg', 'png'].map(e => `media-goc/${d}/${ma}.${e}`)).find(existsSync)
 await fs.mkdir('cong/og', { recursive: true })
-async function og(ten, ma) { const h = createHash('sha1').update(readFileSync(goc(ma))).digest('hex').slice(0, 6), p = `cong/og/${ten}-${h}.jpg`; if (!existsSync(p)) { const n = /^(chu-tich|tong-giam-doc|pho-)/.test(ma); await sharp(goc(ma)).resize(1200, 630, { fit: 'cover', position: n ? 'top' : 'attention' }).flatten({ background: '#fff' }).jpeg({ quality: 82, mozjpeg: true }).toFile(p) } await fs.copyFile(p, `${RA}/og/${ten}-${h}.jpg`); return `/og/${ten}-${h}.jpg` }
+async function og(ten, ma) { const v = `media-goc/chia-se/${ten}.jpg`; if (existsSync(v)) { const h = createHash('sha1').update(readFileSync(v)).digest('hex').slice(0, 6); await fs.copyFile(v, `${RA}/og/${ten}-${h}.jpg`); return `/og/${ten}-${h}.jpg` }
+  const h = createHash('sha1').update(readFileSync(goc(ma))).digest('hex').slice(0, 6), p = `cong/og/${ten}-${h}.jpg`; if (!existsSync(p)) { const n = /^(chu-tich|tong-giam-doc|pho-)/.test(ma); await sharp(goc(ma)).resize(1200, 630, { fit: 'cover', position: n ? 'top' : 'attention' }).flatten({ background: '#fff' }).jpeg({ quality: 82, mozjpeg: true }).toFile(p) } await fs.copyFile(p, `${RA}/og/${ten}-${h}.jpg`); return `/og/${ten}-${h}.jpg` }
 const ogBia = existsSync('media-goc/ve/og-bia.jpg') ? await og('trang-bia', 'og-bia') : await og('trang-bia', 'bia-canh')
 const ghi = []
 ghi.push([RA + '/index.html', trang({ than: dungBia(), ten: 'Tre Làng – Số Tết Đinh Mùi 2027 | Tập đoàn MISA', mota: 'Bứt tốc trong kỷ nguyên Agentic AI. Bản tin Tre Làng của Tập đoàn MISA, số Tết Đinh Mùi 2027.', duongDan: '/', hinh: ogBia, lop: 'trang-bia', tep })])
@@ -25,5 +26,5 @@ for (const [ma, a] of Object.entries(ANH)) if (/^(qc-p|bia-|chu-tre|nen-)/.test(
 for (const f of await fs.readdir(RA + '/anh')) if (!dung.has(f)) await fs.rm(`${RA}/anh/${f}`)
 await Promise.all([...dung].map(f => existsSync(`${RA}/anh/${f}`) || fs.copyFile('cong/anh/' + f, `${RA}/anh/${f}`)))
 for (const d of ['giong']) if (existsSync('cong/' + d)) await fs.cp('cong/' + d, RA + '/' + d, { recursive: true, filter: f => !f.endsWith('desktop.ini') })
-await fs.copyFile('src/media/icon.svg', RA + '/icon.svg'); await fs.copyFile('vercel.json', RA + '/vercel.json'); await fs.writeFile(RA + '/robots.txt', 'User-agent: *\nAllow: /\n')
+for (const f of ['favicon.ico', 'icon-180.png', 'icon-192.png']) await fs.copyFile('src/media/bieu-tuong/' + f, `${RA}/${f}`); await fs.copyFile('vercel.json', RA + '/vercel.json'); await fs.writeFile(RA + '/robots.txt', 'User-agent: *\nAllow: /\n')
 console.log(ghi.length, 'trang,', (n / 1e6).toFixed(2) + 'MB HTML,', dung.size, 'tệp ảnh,', ((Date.now() - t0) / 1000).toFixed(1) + 's')

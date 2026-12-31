@@ -1,5 +1,5 @@
 // Dựng từng khối nội dung của bài. data-i là số thứ tự khối, dùng để tô sáng đoạn đang được đọc.
-import { anh, icon, kd, kt, esc, tieuDe, duong } from './chu.js'
+import { ANH, anh, icon, kd, kt, esc } from './chu.js'
 const dam = (t, ds = []) => { let h = kd(t); for (const d of ds) h = h.replace(kd(d), `<strong>${kd(d)}</strong>`).replace(esc(d), `<strong>${esc(d)}</strong>`); return h }
 const chuthich = c => c ? `<figcaption>${kd(c)}</figcaption>` : ''
 const mo = (f, cap) => ` data-phong="${f}" data-chu="${esc(cap)}"`
@@ -59,8 +59,8 @@ export function khoi(x, i, b) {
     case 'lead': return `<p class="sapo"${d}>${kd(x.t)}</p>`
     case 'h': return `<h2${d} id="m${i}">${x.n ? `<span class="so-muc">${kt(x.n)}</span>` : ''}<span class="${x.dao ? 'lam' : 'cam'}">${kt(x.dao ? x.b : x.a)}</span>${(x.dao ? x.a : x.b) ? ` <span class="${x.dao ? 'cam' : 'lam'}">${kt(x.dao ? x.a : x.b)}</span>` : ''}</h2>`
     case 'h3': return `<h3${d} id="m${i}">${kt(x.t)}</h3>`
-    case 'img': { const c = x.kieu || 'rong'; return `<figure class="hinh ${c}"${d}><button class="khung"${mo(x.f, x.cap || x.alt)} aria-label="Phóng to ảnh">${anh(x.f, x.alt || x.cap, { co: 'rong' })}</button>${chuthich(x.cap)}</figure>` }
-    case 'q': return `<blockquote${d}><p>${kd(x.t)}</p>${x.by ? `<footer><b>${kd(x.by)}</b><span>${kd(x.vt)}</span></footer>` : ''}</blockquote>`
+    case 'img': { const c = x.kieu || 'rong'; return `<figure class="hinh ${c}"${d}><span class="khung-o nghieng"><button class="khung"${mo(x.f, x.cap || x.alt)} aria-label="Phóng to ảnh">${anh(x.f, x.alt || x.cap, { co: x.hep ? 'nua' : 'rong' })}</button><i class="khung-vach"></i></span>${chuthich(x.cap)}</figure>` }
+    case 'q': return `<blockquote${d} class="${x.t.length > 300 ? 'dai' : ''}"><p data-chu-sang>${kd(x.t)}</p>${x.by ? `<footer><b>${kd(x.by)}</b><span>${kd(x.vt)}</span></footer>` : ''}</blockquote>`
     case 'gal': return `<figure class="bo bo-${x.kieu}"${d}><div class="bo-luoi">${x.x.map((y, k) => `<button class="khung" style="--k:${k}"${mo(y.f, x.cap || y.cap || y.alt)} aria-label="Phóng to ảnh ${k + 1}">${anh(y.f, y.alt || y.cap || x.cap || '', { co: x.x.length > 3 ? 'ba' : 'nua' })}</button>`).join('')}</div>${chuthich(x.cap)}</figure>`
     case 'the': return `<ul class="the-ds${x.so ? ' co-so' : ''} n${x.x.length}"${d}>${x.x.map(([t, s, c], k) => `<li${x.so ? ` style="${mauO(BAC[k % 6])}"` : ''}>${x.so ? `<i>${k + 1}</i>` : icon(c)}<b>${kd(t)}</b><p>${kd(s)}</p></li>`).join('')}</ul>`
     case 'bang': return `<div class="bang"${d}>${x.ten ? `<h3>${kd(x.ten)}</h3>` : ''}<table><thead><tr><th scope="col">${kd(x.dau[0])}</th><th class="giua" scope="col">${x.dau[1] === 'VS' ? '<i class="vs">VS</i>' : `<span class="an">Tiêu chí</span>${icon('phai')}`}</th><th scope="col">${kd(x.dau[2])}</th></tr></thead><tbody>${x.x.map(h => `<tr><td data-dau="${esc(x.dau[0])}">${kd(h[0])}</td><th scope="row">${kd(h[1])}</th><td data-dau="${esc(x.dau[2])}">${kd(h[2])}</td></tr>`).join('')}</tbody></table></div>`
@@ -77,7 +77,41 @@ export function khoi(x, i, b) {
   }
   throw Error('Chưa có cách dựng khối ' + x.k)
 }
-/** Trạm quảng cáo: ảnh, chữ và đường dẫn đúng trang quảng cáo in; bấm "Xem trang in" để mở nguyên trang. */
+/* ---------- Bố cục kiểu tạp chí: chữ một bên, ảnh trong khung số neo một bên, xen trích dẫn lớn và ảnh tràn ---------- */
+const chuCo = ds => ds.reduce((n, e) => n + e.x.t.length, 0)
+export function boCuc(b) {
+  const ra = [], hang = b.noi.map((x, i) => ({ x, i })), laChu = e => e.x.k === 'p'; let dau = null, chay = [], soDoi = 0, soAnh = 0
+  const ve = e => khoi(e.x, e.i, b), layDau = () => { const h = dau; dau = null; return h ? ve(h) : '' }
+  const xa = () => {   // xả đoạn chữ đang gom
+    if (!chay.length) return; const h = chay.map(ve).join(''), n = chuCo(chay); chay = []
+    if (dau) ra.push(`<section class="chuong"><div class="chuong-dau">${layDau()}</div><div class="chu-chay">${h}</div></section>`)
+    else ra.push(`<div class="van chu-chay${n > 950 && n < 2300 ? ' hai-cot' : ''}">${h}</div>`)
+  }
+  const doi = (e, ds, truoc) => { const h = `<div class="doi-chu chu-chay">${layDau()}${ds.map(ve).join('')}</div>`; e.x.hep = true; const f = ve(e); delete e.x.hep; ra.push(`<section class="doi ${soDoi++ % 2 ? 'trai' : 'phai'}">${truoc ? h + f : f + h}</section>`) }
+  for (let j = 0; j < hang.length; j++) {
+    const e = hang[j], k = e.x.k
+    if (k === 'h' || k === 'h3') { xa(); if (dau) ra.push(layDau()); dau = e; continue }
+    if (laChu(e)) { chay.push(e); continue }
+    if (k === 'lead') { xa(); ra.push(`<div class="mo-bai">${layDau()}${ve(e)}</div>`); continue }
+    if (k === 'img') {
+      const a = ANH[e.x.f], ngang = a.w / a.h, rong = a.w >= 1600 && ngang > 1.25 && soAnh++ % 2 === 1
+      if (!rong) {
+        if (chuCo(chay) >= 420) { const ds = []; while (chay.length && chuCo(ds) < 640) ds.unshift(chay.pop()); if (chuCo(chay) < 200) ds.unshift(...chay.splice(0)); xa(); doi(e, ds, true); continue }
+        const ds = []; let n = j + 1; while (n < hang.length && laChu(hang[n]) && chuCo(ds) + chuCo(chay) < 640) ds.push(hang[n++]); if (chuCo(ds) + chuCo(chay) >= 380) { const t = chay.splice(0); if (t.length) { doi(e, [...t, ...ds], true) } else doi(e, ds, false); j = n - 1; continue }
+      }
+    }
+    xa(); if (dau) ra.push(`<div class="dau-rieng">${layDau()}</div>`); ra.push(ve(e))
+  }
+  xa(); if (dau) ra.push(layDau()); return ra.join('\n')
+}
+/* ---------- Banner quảng cáo: cảnh sản phẩm, nhân vật mascot nổi khỏi khung, thẻ lợi ích bay quanh ---------- */
+const QC = {
+  'ava-ban-hang': { ma: 'ava', m: '#a48bff', ic: ['chat', 'nhanh', 'sach', 'tim'] }, oneai: { ma: 'oneai', m: '#ff9a55', ic: ['o', 'viec', 'nguoi'] }, amis: { ma: 'amis', m: '#5cc0ff', ic: ['nao', 'tang'] },
+  ihos: { ma: 'ihos', m: '#45e0c8', ic: ['viec', 'kho', 'nhanh'] }, 'igov-edu': { ma: 'igov', m: '#5fe39a', ic: ['bat', 'hoc', 'nguoi', 'can'] }
+}
 export function quangCao(q, lop = '') {
-  return `<aside class="qc qc-${q.id} ${lop}" aria-label="Quảng cáo ${esc(q.ten)}"><span class="qc-nhan">Quảng cáo</span><div class="qc-anh">${anh(q.f, q.ten, { co: '(min-width:900px) 480px, 80vw' })}</div><div class="qc-chu"><h3>${kd(q.ten)}</h3>${q.phu ? `<b>${kd(q.phu)}</b>` : ''}<p>${kd(q.dong)}</p>${q.y.length ? `<ul>${q.y.map(t => `<li>${kd(t)}</li>`).join('')}</ul>` : ''}<div class="qc-nut">${q.url ? `<a class="nut" href="${q.url}" target="_blank" rel="noopener sponsored">${q.id === 'he-sinh-thai' ? 'Đến trang MISA' : 'Tìm hiểu thêm'} ${icon('ngoai')}</a>` : ''}<button class="nut vien" data-phong="${q.to}" data-chu="${esc(q.ten)}, trang ${q.trang} bản in">Xem trang in</button></div></div></aside>`
+  const c = QC[q.id], ten = kd(q.ten)
+  return `<aside class="qc qc-${q.id} ${lop}" style="--h:${c.m}" aria-label="Quảng cáo ${esc(q.ten)}" data-qc><div class="qc-canh">${anh('qc-canh-' + c.ma, '', { co: '(min-width:900px) 92vw, 150vw' })}<i class="qc-quet"></i><svg class="qc-vong" viewBox="0 0 600 600" aria-hidden="true"><ellipse cx="300" cy="300" rx="280" ry="92"/><ellipse class="chay" cx="300" cy="300" rx="280" ry="92" pathLength="100"/><ellipse cx="300" cy="300" rx="220" ry="250"/><ellipse class="chay c2" cx="300" cy="300" rx="220" ry="250" pathLength="100"/></svg></div>
+<div class="qc-nv">${anh('qc-nv-' + c.ma, `Nhân vật mascot giới thiệu ${q.ten}`, { co: '(min-width:900px) 40vw, 70vw' })}</div><span class="qc-nhan">Quảng cáo</span>
+<div class="qc-chu"><h3>${ten}</h3>${q.phu ? `<b>${kd(q.phu)}</b>` : ''}<p>${kd(q.dong)}</p>${q.y.length ? `<ul>${q.y.map((t, i) => `<li style="--k:${i}">${icon(c.ic[i] ?? 'sao')}<span>${kd(t)}</span></li>`).join('')}</ul>` : ''}<div class="qc-nut"><a class="nut" href="${q.url}" target="_blank" rel="noopener sponsored" aria-label="Tìm hiểu thêm về ${esc(q.ten)}">Tìm hiểu thêm ${icon('ngoai')}</a><button class="nut vien" data-phong="${q.to}" data-chu="${esc(q.ten)}">Xem chi tiết</button></div></div></aside>`
 }

@@ -1,0 +1,7 @@
+// Lăn chuột thật (lên xuống xen kẽ) rồi đo: thanh đầu trang có xê dịch hay đổi trạng thái không, nhịp khung hình. node thu/muot.mjs [đường dẫn] [m]
+import { moChrome, ngu } from './cdp.mjs'
+const [dd = '/', m] = process.argv.slice(2), c = await moChrome(m ? { W: 390, H: 844, m: true, dpr: 2 } : {}); await c.den('http://127.0.0.1:4327' + dd, 2500)
+await c.js(`(()=>{const h=document.querySelector('.dt');window.K={vt:new Set,lop:[],f:[],t:performance.now()};new MutationObserver(()=>K.lop.push(h.className+'@'+Math.round(scrollY))).observe(h,{attributes:true,attributeFilter:['class','style']});(function l(t){K.f.push(t-K.t);K.t=t;const b=h.getBoundingClientRect(),s=getComputedStyle(h);K.vt.add([b.top,b.height,s.opacity,s.transform].join());requestAnimationFrame(l)})(performance.now())})()`)
+const lan = async (n, d) => { for (let i = 0; i < n; i++) { await c.gui('Input.dispatchMouseEvent', { type: 'mouseWheel', x: 300, y: 400, deltaX: 0, deltaY: d }); await ngu(70) } }
+for (let v = 0; v < 9; v++) { await lan(22, 160); await lan(4, -110) } await ngu(600)
+console.log(dd, m || '', JSON.stringify(await c.js(`(()=>{const f=K.f.slice(5).sort((a,b)=>a-b),n=f.length;return {viTriThanh:[...K.vt],doiLop:K.lop,khung:n,trungVi:+f[n>>1].toFixed(1),p95:+f[n*.95|0].toFixed(1),p99:+f[n*.99|0].toFixed(1),y:Math.round(scrollY),cao:document.documentElement.scrollHeight}})()`)), c.loi.slice(0, 3)); await c.dong(); process.exit(0)
