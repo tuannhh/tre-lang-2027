@@ -16,7 +16,8 @@
 | `src/gl/luy-tre.js` | Vẽ và biến hình lũy tre theo vị trí cuộn |
 | `src/gl/lang-so.js` | Bìa: sân khấu, chữ "Tre Làng" dựng khối, chuyến bay qua làng số |
 | `src/gl/net-tre-lang.js` | Nét chữ của logo, sinh bằng `cong-cu/net-chu.py`, không sửa tay |
-| `src/gl/b300.js` | Bộ xử lý trong DGX B300: xoay tay ở trang bài, bung lớp theo cuộn ở trang bìa |
+| `src/gl/b300.js` | GPU B300: xoay tay ở trang bài; ở trang bìa đứng, xoay, bung theo đúng thông số trang Dấu ấn (`veCuon`) |
+| `src/canh-b300.js` | Cảnh B300 ở trang bìa: nhịp cuộn, xếp nhãn lợi ích, đường nối, số chạy |
 | `src/mach.js` | Nền vi mạch: một lớp đường mạch đứng yên, một lớp xung sáng chạy |
 | `src/giao-dien/mo-trang.css` | Bìa, cảnh lãnh đạo, mở chuyên mục, cảnh DGX, hành lang 15 tin |
 | `src/giao-dien/khung-so.css` | Khung số cho ảnh: viền sáng chạy, dải sáng lướt, mở như màn hình bật |
@@ -29,7 +30,10 @@
 2. **Làng số**: cuộn tiếp thì bay qua thành phố có tháp hình cây tre; ba nhịp Chính phủ số, Kinh tế số, Xã hội số, mỗi nhịp dẫn tới một bài in trên bìa.
 3. **Định hướng phát triển** (`lanhDao()`): bốn người cùng khung hình, rồi mỗi bài một màn hình, có câu trích nguyên văn, nút đọc, nút nghe, bốn nút chuyển nhanh.
 4. Thư chúc Tết, rồi từng chuyên mục (`chuyenMuc()`): tên mục, ảnh bài đinh nở ra tràn màn hình. Màn dọc hiện trọn ảnh để không xén người ở mép.
-5. Dấu ấn có thêm cảnh **DGX B300** bung lớp theo cuộn và **hành lang 15 tin** trôi ngang (máy tính); điện thoại vuốt ngang.
+5. Dấu ấn có thêm cảnh **DGX B300** bung lớp theo cuộn, mỗi lớp nối tới một lợi ích, và **hành lang 15 tin** trôi ngang (máy tính); điện thoại vuốt ngang.
+   - Mô hình `gpu-b300.js` và năm lợi ích (`LOI` trong `trang-bia.js`) lấy từ trang Dấu ấn MISA, mục 17. Đây là số NVIDIA công bố, không có trong bản in; luôn đi kèm ghi chú nguồn `GHI_NV`. Sửa số thì sửa cả hai trang.
+   - Nhãn tự xếp theo thứ tự lớp, không đè nhau. Màn dọc thì nhãn nằm phải, tiêu đề ở dưới, đoạn dẫn và nguồn chuyển xuống `.sieu-them`. Không có WebGL thì hiện ảnh thật và danh sách lợi ích.
+   - Lề trái phải của trang bìa: `--lv` = 8vw, từ khoảng 1860px trở lên canh theo khung 1560px, để tiêu đề không sát mép. Thanh đầu trang và banner quảng cáo giữ lề riêng.
 
 Vị trí mặt bục trong sân khấu là biến `--buc`; CSS và `lang-so.js` cùng đọc biến này.
 

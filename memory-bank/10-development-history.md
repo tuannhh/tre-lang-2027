@@ -83,3 +83,10 @@
 ### 9. Bỏ ảnh lãnh đạo khỏi banner chính (31/12/2026)
 **Yêu cầu:** banner chính chưa đưa hình ảnh các bài của ban lãnh đạo vào.
 **Đã làm:** bỏ bốn tấm ở hai bên bìa, phóng lớn chữ và nhóm nhân vật; điện thoại hiện thêm ba thông điệp. Bản có bốn tấm nằm ở commit 9da3253 nếu sau này cần dùng lại.
+
+### 10. Dời tiêu đề khỏi mép trái, đưa cảnh GPU B300 của trang Dấu ấn sang (31/12/2026)
+**Yêu cầu:** tiêu đề các phần dịch sang phải, không sát mép; cảnh B300 lấy lại từ trang Dấu ấn, kèm thông tin lợi ích.
+**Đã làm:**
+- Lề nội dung trang bìa tăng lên 8vw, áp dụng cho mọi phần nên các tiêu đề thẳng một hàng.
+- Cảnh B300 dùng lại góc nhìn, ánh sáng và năm nhãn lợi ích của trang Dấu ấn; tiêu đề và đoạn dẫn vẫn là của bài trong tạp chí.
+- Sửa lỗi có sẵn: máy tắt chuyển động thì ảnh mở mục đè lên tiêu đề phần dưới (`.mm` bị khóa `100svh` trong `bia.css`).

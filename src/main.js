@@ -38,12 +38,11 @@ function tienDo() {
   addEventListener('scroll', f, { passive: true }); f(); don.push(() => removeEventListener('scroll', f))
 }
 function truot() { $$('[data-truot]').forEach(b => b.onclick = () => { const t = $('.truot'); t.scrollBy({ left: b.dataset.truot * Math.min(t.clientWidth * .8, 860), behavior: 'smooth' }) }) }
-const R300 = { x: 2.05 }
 let tre = null, luot = 0
 async function batCanh() {
   const l = ++luot; $$('canvas[data-canh]').forEach(c => { if (c.dataset.canh === 'de') don.push(de(c, { tinh })) })
   const b = $('[data-canh=b300]'); if (b && coGL) { const { moB300 } = await import('./gl/b300.js'); if (l === luot) don.push(moB300(b, { nhe })) }
-  const b2 = $('[data-canh=b300cuon]'); if (b2 && coGL) { const kh = b2.closest('.sieu'), em = v => v * v * (3 - 2 * v), { moB300 } = await import('./gl/b300.js'); if (l === luot) don.push(moB300(b2, { nhe, cuon: () => { const r = kh.getBoundingClientRect(), p = tinh ? .5 : Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight))), v = em(Math.min(1, Math.max(0, (p - .24) / .36))), doc = innerWidth / innerHeight < 1; return { bung: v * 1.7, xoay: -.9 + p * 2.5, nghieng: .12 - v * .16, x: doc ? 0 : R300.x, to: (doc ? .86 : 1) - v * .26 } } })) }
+  const kS = $('.sieu'); if (kS && coGL) { kS.classList.add('co-mh'); if (!tinh) kS.classList.add('dien'); import('./canh-b300.js').then(({ moSieu }) => l === luot && moSieu(kS, { nhe, tinh })).then(h => { if (!h) return; l === luot ? don.push(h) : h() }).catch(() => kS.classList.remove('co-mh', 'dien')) }
   const gl = $('#gl'); if (gl && coGL) try { const { moLuyTre } = await import('./gl/luy-tre.js'); if (l !== luot) return; const g = moLuyTre(gl, { nhe, tinh }); tre = g; window.__gioi = g; don.push(() => { g.huy(); tre = null }) } catch (e) { console.warn('Không dựng được cảnh 3D, dùng nền tĩnh', e); HTML.classList.remove('co-gl'); HTML.classList.add('khong-gl') }
 }
 /** Bìa 3D: cuộn thì chữ Tre Làng tách ra, máy quay lao vào làng số, bay qua ba khu rồi tới ban lãnh đạo. */
@@ -75,12 +74,11 @@ function lanhDao() {
 /** Mở chuyên mục: ảnh bài đinh nở từ tâm hình 3D ra tràn màn hình. Cảnh DGX B300 đổi chữ theo nhịp cuộn. Hành lang 15 tin trôi ngang. Thẻ so le trôi lệch nhịp. */
 function chuyenMuc() {
   if (tinh) return; const kep = (x, a, z) => Math.min(1, Math.max(0, (x - a) / (z - a))), em = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2, P = e => { const r = e.getBoundingClientRect(); return r.top > innerHeight || r.bottom < -80 ? null : Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight))) }
-  const mm = $$('.mm').map(e => ({ e, a: $('.mm-anh', e), i: $('.mm-anh img', e), c: $('.mm-chu', e), t: $('.mm-ten', e), b: $('.mm-bai', e), cy: +e.dataset.cy || 50 })); mm.forEach(x => x.e.classList.add('dien')); const s3 = $('.sieu'); s3?.classList.add('dien'); const hl = innerWidth > 900 && !cham ? $('.hl') : null, tr = hl && $('.truot', hl), va = hl && $('.hl-vach', hl); let xa = 0
+  const mm = $$('.mm').map(e => ({ e, a: $('.mm-anh', e), i: $('.mm-anh img', e), c: $('.mm-chu', e), t: $('.mm-ten', e), b: $('.mm-bai', e), cy: +e.dataset.cy || 50 })); mm.forEach(x => x.e.classList.add('dien')); const hl = innerWidth > 900 && !cham ? $('.hl') : null, tr = hl && $('.truot', hl), va = hl && $('.hl-vach', hl); let xa = 0
   const do_ = () => { if (!hl) return; hl.classList.add('dien'); xa = tr.scrollWidth - innerWidth; hl.style.height = innerHeight + xa * .86 + 'px' }; do_()
   const f = () => { const doc = innerWidth / innerHeight < 1
     for (const x of mm) { const p = P(x.e); if (p === null) continue; const v = em(kep(p, .2, .68)), cx = doc ? 50 : 72, cy = doc ? 32 : x.cy, w0 = doc ? 15 : 7, h0 = doc ? 7 : 11, T = (cy - h0) * (1 - v), D = (100 - cy - h0) * (1 - v), L = (cx - w0) * (1 - v), R = (100 - cx - w0) * (1 - v), g = 22 * (1 - v); x.b.style.visibility = p > .17 ? 'visible' : 'hidden'; x.a.style.opacity = kep(p, .17, .24)
       x.a.style.clipPath = `polygon(calc(${L}% + ${g}px) ${T}%,${100 - R}% ${T}%,${100 - R}% calc(${100 - D}% - ${g}px),calc(${100 - R}% - ${g}px) ${100 - D}%,${L}% ${100 - D}%,${L}% calc(${T}% + ${g}px))`; x.i.style.transform = `scale(${(1.3 - v * .3).toFixed(4)})`; x.c.style.opacity = (1 - kep(p, .34, .5)).toFixed(3); x.c.style.transform = `translate3d(${(-kep(p, .3, .52) * 9).toFixed(2)}vw,0,0)`; const t = kep(p, .64, .8); x.t.style.opacity = t.toFixed(3); x.t.style.transform = `translate3d(0,${((1 - t) * 46).toFixed(1)}px,0)` }
-    if (s3) { const p = P(s3); if (p !== null) { s3.style.setProperty('--c1', (1 - kep(p, .34, .42)).toFixed(3)); s3.style.setProperty('--c2', kep(p, .46, .56).toFixed(3)); s3.classList.toggle('sau', p > .44) } }
     if (hl) { const p = P(hl); if (p !== null) { tr.style.transform = `translate3d(${(-p * xa).toFixed(1)}px,0,0)`; va.style.setProperty('--v', p.toFixed(4)) } } }
   const r = () => { do_(); f() }; addEventListener('scroll', f, { passive: true }); addEventListener('resize', r); f(); document.fonts?.ready.then(r); don.push(() => { removeEventListener('scroll', f); removeEventListener('resize', r) })
 }
